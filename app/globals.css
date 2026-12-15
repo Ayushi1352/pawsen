@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Georgia, serif;
+
+  /* Pawsen theme: Warm ivory cream, soft almond linen, deep espresso charcoal, rich terracotta & botanical sage */
+  --color-ink: #1e1c1a;
+  --color-ink-deep: #141210;
+  --color-ink-card: #2a2724;
+  --color-ink-line: #3d3833;
+
+  /* Rich Warm Terracotta (primary brand actions, CTA, warm pet-care energy) */
+  --color-brand: #c4513b;
+  --color-brand-hover: #a8412e;
+  --color-brand-deep: #8c3322;
+  --color-brand-light: #f2a999;
+  --color-brand-soft: #fbece8;
+
+  /* Botanical Sage (secondary wellness accent, badges, urgent trust contrast) */
+  --color-coral: #2f5e4e;
+  --color-coral-deep: #23473b;
+  --color-coral-soft: #e6f0ec;
+
+  /* Status accents */
+  --color-ok: #257a52;
+  --color-ok-soft: #e4f3eb;
+  --color-urgent: #d44236;
+  --color-gold: #df9a26;
+
+  /* Text */
+  --color-text: #26221f;
+  --color-text-soft: #5c554e;
+  --color-text-muted: #7a7169;
+  --color-white: #ffffff;
+
+  /* Light text on deep espresso */
+  --color-chalk: #faf7f2;
+  --color-chalk-75: rgba(250, 247, 242, 0.78);
+  --color-chalk-55: rgba(250, 247, 242, 0.56);
+  --color-chalk-30: rgba(250, 247, 242, 0.28);
+  --color-chalk-14: rgba(250, 247, 242, 0.14);
+  --color-chalk-7: rgba(250, 247, 242, 0.07);
+
+  /* Backgrounds & borders */
+  --color-bg-main: #fcf9f4;
+  --color-bg-tint: #f3ede4;
+  --color-bg-card: #ffffff;
+  --color-bg-backdrop: #e6dfd4;
+  --color-border: #e6dfd4;
+  --color-border-strong: #ccc2b3;
+
+  /* Shadows & overlays */
+  --color-shadow-soft: rgba(30, 28, 26, 0.06);
+  --color-shadow: rgba(30, 28, 26, 0.12);
+  --color-overlay: rgba(20, 18, 16, 0.65);
+  --color-shade: rgba(20, 18, 16, 0.9);
+  --color-shade-mid: rgba(20, 18, 16, 0.68);
+  --color-shade-soft: rgba(20, 18, 16, 0.3);
+  --color-shade-clear: rgba(20, 18, 16, 0);
+  --color-brand-12: rgba(196, 81, 59, 0.13);
+  --color-brand-30: rgba(196, 81, 59, 0.35);
+  --color-glass: rgba(252, 249, 244, 0.94);
+  --color-ink-92: rgba(30, 28, 26, 0.92);
+  --color-ink-deep-95: rgba(20, 18, 16, 0.95);
+  --color-black-25: rgba(0, 0, 0, 0.22);
+}
