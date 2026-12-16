@@ -13,16 +13,19 @@ type Props = {
 export const Blogs = ({ data, tone = "tint" }: Props) => {
   if (!data) return null;
   const [featured, ...rest] = data.items.slice(0, 3);
+  const viewAllButton = (
+    <Link href={data.viewAllUrl} className={`${lightOutlineButtonClass} ${buttonSize} shrink-0`}>
+      {data.viewAllText}
+      <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4 lg:size-[1.25rem]`} />
+    </Link>
+  );
 
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
       <div className={container}>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
-          <Link href="/blog" className={`${lightOutlineButtonClass} ${buttonSize} shrink-0 self-start lg:self-end`}>
-            Explore All Articles
-            <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4 lg:size-[1.25rem]`} />
-          </Link>
+          <div className="hidden lg:block lg:self-end">{viewAllButton}</div>
         </div>
 
         <div className="mt-7 grid gap-5 lg:mt-[2.8rem] lg:gap-[2rem]">
@@ -37,6 +40,8 @@ export const Blogs = ({ data, tone = "tint" }: Props) => {
             </ul>
           )}
         </div>
+
+        <div className="mt-6 flex justify-center lg:hidden">{viewAllButton}</div>
       </div>
     </section>
   );

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useState, type ReactNode } from "react";
 import { Icon } from "@/components/ui/Icon";
 
 type Props = {
@@ -9,6 +9,7 @@ type Props = {
 };
 
 export const ScrollToTop = ({ children, label = "Back to top" }: Props) => {
+  const [round, setRound] = useState(0);
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -18,9 +19,24 @@ export const ScrollToTop = ({ children, label = "Back to top" }: Props) => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = (event.target as Element | null)?.closest?.("a[href]");
+      if (!(link instanceof HTMLAnchorElement) || link.target === "_blank") return;
+      const url = new URL(link.href, window.location.href);
+      if (url.origin !== window.location.origin || url.pathname !== window.location.pathname || url.search !== window.location.search || url.hash) return;
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: "instant" });
+      setRound((value) => value + 1);
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
+
   return (
     <>
-      {children}
+      <Fragment key={round}>{children}</Fragment>
       <button
         type="button"
         aria-label={label}

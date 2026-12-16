@@ -5,13 +5,13 @@ import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { LegalContent } from "@/components/sections/LegalContent";
 
 const data = rawData as PawsenTemplateData;
-export const metadata: Metadata = data.common.breadcrumbs.privacy.seo;
+export const metadata: Metadata = data.common.privacyBreadcrumb.seo;
 
 export default function PrivacyPolicyPage() {
   return (
     <main className="flex-1">
-      <Breadcrumb data={data.common.breadcrumbs.privacy} globalUI={data.common.globalUI} />
-      <LegalContent data={data.categories.PetAnimalCare.sections.Legal.privacy} />
+      <Breadcrumb data={data.common.privacyBreadcrumb} globalUI={data.common.globalUI} />
+      <LegalContent data={data.categories.PetAnimalCare.sections.LegalContent.variants.PawsenPrivacy1} />
     </main>
   );
 }

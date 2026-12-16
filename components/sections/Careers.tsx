@@ -21,18 +21,18 @@ export const Careers = ({ data, tone = "main" }: Props) => {
           {data.roles.map((role) => (
             <li key={role.id} className={`${cardClass} flex flex-col justify-between p-5 lg:p-[2.2rem]`}>
               <div>
-                <div className="flex flex-wrap items-center gap-2 font-sans text-[0.74rem] font-bold uppercase tracking-[0.1em] lg:text-[0.92rem]">
+                <div className="flex flex-wrap items-center gap-2 font-sans text-[0.82rem] font-bold uppercase tracking-[0.1em] lg:text-[1.02rem]">
                   <span className="rounded-full bg-[var(--color-brand-soft)] px-3 py-1 text-[var(--color-brand)]">{role.department}</span>
                   <span className="rounded-full bg-[var(--color-bg-tint)] px-3 py-1 text-[var(--color-ink)]">{role.type}</span>
                 </div>
-                <h3 className="mt-3 font-display text-[1.28rem] font-semibold text-[var(--color-ink)] lg:text-[1.75rem]">{role.title}</h3>
-                <p className="mt-1 flex items-center gap-1.5 font-sans text-[0.84rem] text-[var(--color-text-muted)] lg:text-[1.02rem]">
+                <h3 className="mt-3 font-display text-[1.18rem] font-semibold text-[var(--color-ink)] sm:text-[1.32rem] lg:text-[1.95rem]">{role.title}</h3>
+                <p className="mt-1 flex items-center gap-1.5 font-sans text-[0.86rem] text-[var(--color-text-muted)] sm:text-[0.92rem] lg:text-[1.14rem]">
                   <Icon name="PiMapPin" className="size-4 text-[var(--color-coral)]" />
                   {role.location}
                 </p>
-                <p className="mt-2.5 font-sans text-[0.9rem] leading-[1.6] text-[var(--color-text-soft)] lg:text-[1.08rem]">{role.summary}</p>
+                <p className="mt-2.5 font-sans text-[0.9rem] leading-[1.6] text-[var(--color-text-soft)] sm:text-[0.96rem] lg:text-[1.22rem]">{role.summary}</p>
               </div>
-              <Link href="/contact-us" className={`${buttonClass} ${buttonSize} mt-5 w-fit`}>
+              <Link href={data.applyUrl} className={`${buttonClass} ${buttonSize} mt-5 w-fit`}>
                 {data.applyText}
                 <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4`} />
               </Link>

@@ -23,12 +23,12 @@ export const Process = ({ data, tone = "main" }: Props) => {
                 <span className="grid size-11 place-items-center rounded-xl bg-[var(--color-brand-soft)] text-[var(--color-brand)] lg:size-[4.2rem]">
                   <Icon name={step.icon} className="size-5 lg:size-[2rem]" />
                 </span>
-                <span className="font-display text-[1.6rem] font-bold text-[var(--color-coral)] lg:text-[2.4rem]">{step.step}</span>
+                <span className="font-display text-[1.45rem] font-bold text-[var(--color-coral)] sm:text-[1.65rem] lg:text-[2.65rem]">{step.step}</span>
               </div>
-              <h3 className="mt-4 font-display text-[1.18rem] font-semibold text-[var(--color-ink)] lg:mt-[1.4rem] lg:text-[1.58rem]">
+              <h3 className="mt-4 font-display text-[1.15rem] font-semibold text-[var(--color-ink)] sm:text-[1.26rem] lg:mt-[1.4rem] lg:text-[1.75rem]">
                 {step.title}
               </h3>
-              <p className="mt-1.5 font-sans text-[0.88rem] leading-[1.6] text-[var(--color-text-soft)] lg:mt-[0.6rem] lg:text-[1.08rem] lg:leading-[1.65rem]">
+              <p className="mt-1.5 font-sans text-[0.9rem] leading-[1.6] text-[var(--color-text-soft)] sm:text-[0.96rem] lg:mt-[0.6rem] lg:text-[1.2rem] lg:leading-[1.82rem]">
                 {step.text}
               </p>
             </li>

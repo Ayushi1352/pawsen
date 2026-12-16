@@ -10,13 +10,13 @@ import { Team } from "@/components/sections/Team";
 import { Cta } from "@/components/sections/Cta";
 
 const data = rawData as PawsenTemplateData;
-export const metadata: Metadata = data.common.breadcrumbs.about.seo;
+export const metadata: Metadata = data.common.aboutBreadcrumb.seo;
 
 export default function AboutUsPage() {
   const s = data.categories.PetAnimalCare.sections;
   return (
     <main className="flex-1">
-      <Breadcrumb data={data.common.breadcrumbs.about} globalUI={data.common.globalUI} />
+      <Breadcrumb data={data.common.aboutBreadcrumb} globalUI={data.common.globalUI} />
       <AboutUs data={s.AboutUs.variants.PawsenAboutUs1} tone="main" showButton={false} />
       <Stats data={s.Stats.variants.PawsenStats1} />
       <Timeline data={s.Timeline.variants.PawsenTimeline1} tone="tint" />

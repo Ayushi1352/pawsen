@@ -20,26 +20,26 @@ export const BookingForm = ({ data, tone = "main" }: Props) => {
 
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
-      <div className={`${container} grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-start lg:gap-[4rem]`}>
-        <div className="min-w-0">
+      <div className={`${container} grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-stretch lg:gap-[4rem]`}>
+        <div className="flex min-w-0 flex-col">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
-          <ul className="mt-6 space-y-3.5 lg:mt-[2.2rem] lg:space-y-[1.2rem]">
+          <ul className="mt-5 grid flex-1 gap-3 lg:mt-[1.8rem] lg:auto-rows-fr lg:gap-[1rem]">
             {data.highlights.map((item) => (
-              <li key={item.id} className={`${cardClass} flex items-start gap-3.5 p-4 lg:p-[1.5rem]`}>
+              <li key={item.id} className={`${cardClass} flex min-w-0 items-center gap-3.5 p-4 lg:p-[1.5rem]`}>
                 <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand-soft)] text-[var(--color-brand)] lg:size-[3.8rem]">
                   <Icon name={item.icon} className="size-5 lg:size-[1.75rem]" />
                 </span>
-                <div>
-                  <h3 className="font-display text-[1.04rem] font-semibold text-[var(--color-ink)] lg:text-[1.35rem]">{item.title}</h3>
-                  <p className="mt-0.5 font-sans text-[0.86rem] leading-[1.55] text-[var(--color-text-soft)] lg:text-[1.04rem]">{item.text}</p>
+                <div className="min-w-0">
+                  <h3 className="font-display text-[1.06rem] font-semibold text-[var(--color-ink)] sm:text-[1.14rem] lg:text-[1.5rem]">{item.title}</h3>
+                  <p className="mt-0.5 font-sans text-[0.88rem] leading-[1.55] text-[var(--color-text-soft)] sm:text-[0.94rem] lg:text-[1.16rem]">{item.text}</p>
                 </div>
               </li>
             ))}
           </ul>
         </div>
 
-        <div className={`${cardClass} p-5 sm:p-7 lg:p-[2.8rem]`}>
+        <div className={`${cardClass} min-w-0 p-5 sm:p-7 lg:p-[2.8rem]`}>
           {submitted ? (
             <FormSuccess title={data.successTitle} text={data.successText} buttonText={data.anotherText} onReset={reset} />
           ) : (
@@ -61,7 +61,7 @@ export const BookingForm = ({ data, tone = "main" }: Props) => {
                 <SelectField id="book-slot" label={data.fields.slotLabel} options={data.fields.slotOptions} />
               </div>
               <TextareaField id="book-notes" label={data.fields.notesLabel} placeholder={data.fields.notesPlaceholder} />
-              <SubmitButton text={data.submitText} loading={submitting} />
+              <SubmitButton text={data.submitText} loadingText={data.sendingText} loading={submitting} />
             </form>
           )}
         </div>

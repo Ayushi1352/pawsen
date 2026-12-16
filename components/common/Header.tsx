@@ -53,7 +53,7 @@ export const Header = ({ data, company }: Props) => {
           scrolled ? "max-h-0 opacity-0" : "max-h-[3.2rem] opacity-100"
         }`}
       >
-        <div className={`flex h-[3.2rem] items-center gap-[2.8rem] font-sans text-[1.02rem] text-[var(--color-chalk-75)] ${barPadding}`}>
+        <div className={`flex h-[3.2rem] items-center gap-[2.8rem] font-sans text-[1.12rem] text-[var(--color-chalk-75)] ${barPadding}`}>
           {data.topBar.items.map((item) => {
             const content = (
               <>
@@ -62,7 +62,7 @@ export const Header = ({ data, company }: Props) => {
               </>
             );
             return item.url ? (
-              <a key={item.id} href={item.url} className="flex items-center gap-[0.6rem] transition-colors hover:text-[var(--color-white)]">
+              <a key={item.id} href={item.url} className="flex items-center gap-[0.6rem] transition-colors hover:text-[var(--color-brand-light)]">
                 {content}
               </a>
             ) : (
@@ -73,10 +73,10 @@ export const Header = ({ data, company }: Props) => {
           })}
           <Link
             href={data.topBar.urgentUrl}
-            className="ml-auto flex items-center gap-[0.65rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-coral)]"
+            className="ml-auto flex items-center gap-[0.65rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-brand-light)]"
           >
-            <span aria-hidden="true" className="size-[0.55rem] rounded-full bg-[var(--color-coral)]" />
-            <Icon name={data.topBar.urgentIcon} className="size-[1.3rem] text-[var(--color-coral)]" />
+            <span aria-hidden="true" className="size-[0.55rem] rounded-full bg-[var(--color-brand-light)]" />
+            <Icon name={data.topBar.urgentIcon} className="size-[1.3rem] text-[var(--color-brand-light)]" />
             {data.topBar.urgentText}
           </Link>
         </div>
@@ -100,15 +100,15 @@ export const Header = ({ data, company }: Props) => {
                   <Link
                     href={link.url}
                     aria-current={current && link.url === pathname ? "page" : undefined}
-                    className={`relative flex items-center whitespace-nowrap px-[0.95rem] py-[0.9rem] font-sans text-[1.14rem] font-semibold leading-none transition-colors duration-200 ${
+                    className={`group relative flex items-center whitespace-nowrap px-[0.95rem] py-[0.9rem] font-sans text-[1.26rem] font-semibold leading-none transition-colors duration-200 ${
                       current ? "text-[var(--color-brand)]" : "text-[var(--color-ink)] hover:text-[var(--color-brand)]"
                     }`}
                   >
                     {link.label}
                     <span
                       aria-hidden="true"
-                      className={`absolute bottom-[0.25rem] left-[0.95rem] right-[0.95rem] h-[0.16rem] rounded-full bg-[var(--color-coral)] transition-transform duration-200 ${
-                        current ? "scale-x-100" : "scale-x-0"
+                      className={`absolute bottom-[0.25rem] left-[0.95rem] right-[0.95rem] h-[0.16rem] rounded-full transition-transform duration-200 ${
+                        current ? "scale-x-100 bg-[var(--color-coral)]" : "scale-x-0 bg-[var(--color-brand)] group-hover:scale-x-100"
                       }`}
                     />
                   </Link>
@@ -122,7 +122,7 @@ export const Header = ({ data, company }: Props) => {
           <Link
             href={data.buttonUrl}
             aria-current={pathname === data.buttonUrl ? "page" : undefined}
-            className={`${buttonClass} h-10 gap-2 rounded-full px-5 text-[0.86rem] max-sm:hidden lg:h-[4rem] lg:gap-[0.65rem] lg:px-[2rem] lg:text-[1.12rem]`}
+            className={`${buttonClass} h-10 gap-2 rounded-full px-5 text-[0.94rem] max-sm:hidden lg:h-[4rem] lg:gap-[0.65rem] lg:px-[2rem] lg:text-[1.22rem]`}
           >
             {data.buttonText}
             <Icon name="PiArrowRightBold" className={`${buttonArrow} size-3.5 lg:size-[1.25rem]`} />
@@ -133,7 +133,7 @@ export const Header = ({ data, company }: Props) => {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={data.openMenuLabel}
-            className="grid size-10 place-items-center rounded-full border border-[var(--color-border-strong)] bg-[var(--color-bg-card)] text-[var(--color-ink)] transition-colors hover:border-[var(--color-brand)] hover:text-[var(--color-brand)] lg:hidden"
+            className="grid size-10 place-items-center rounded-full border border-[var(--color-border-strong)] bg-[var(--color-bg-card)] text-[var(--color-ink)] transition-colors hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)] hover:text-[var(--color-white)] lg:hidden"
           >
             <Icon name="PiListBold" className="size-5" />
           </button>
@@ -172,12 +172,12 @@ export const Header = ({ data, company }: Props) => {
                 href={link.url}
                 onClick={close}
                 aria-current={pathname === link.url ? "page" : undefined}
-                className={`group flex items-center gap-3 py-3 font-display text-[1.12rem] font-semibold transition-colors ${
+                className={`group flex items-center gap-3 py-3 font-display text-[1.22rem] font-semibold transition-colors ${
                   isCurrent(link.url, pathname) ? "text-[var(--color-brand-light)]" : "text-[var(--color-chalk)] hover:text-[var(--color-brand-light)]"
                 }`}
               >
                 {link.label}
-                <Icon name="PiArrowUpRightBold" className="ml-auto size-4 text-[var(--color-coral)] transition-transform group-hover:rotate-45" />
+                <Icon name="PiArrowUpRightBold" className="ml-auto size-4 text-[var(--color-brand-light)] transition-transform group-hover:rotate-45" />
               </Link>
             </li>
           ))}
@@ -191,9 +191,9 @@ export const Header = ({ data, company }: Props) => {
           <Link
             href={data.topBar.urgentUrl}
             onClick={close}
-            className="flex items-center justify-center gap-2 font-sans text-[0.88rem] font-semibold text-[var(--color-chalk)] hover:text-[var(--color-coral)]"
+            className="flex items-center justify-center gap-2 font-sans text-[0.88rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-brand-light)]"
           >
-            <Icon name={data.topBar.urgentIcon} className="size-4 text-[var(--color-coral)]" />
+            <Icon name={data.topBar.urgentIcon} className="size-4 text-[var(--color-brand-light)]" />
             {data.topBar.urgentText}
           </Link>
         </div>

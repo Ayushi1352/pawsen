@@ -14,6 +14,20 @@ type Props = {
 export const SpecialtyOverview = ({ data, tone = "main", reverse = false }: Props) => {
   if (!data) return null;
 
+  const actionButtons = (
+    <>
+      <Link href={data.primaryButton.url} className={`${buttonClass} ${buttonSize} max-[400px]:w-full`}>
+        {data.primaryButton.text}
+        <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4 lg:size-[1.3rem]`} />
+      </Link>
+      {data.secondaryButton && (
+        <Link href={data.secondaryButton.url} className={`${lightOutlineButtonClass} ${buttonSize} max-[400px]:w-full`}>
+          {data.secondaryButton.text}
+        </Link>
+      )}
+    </>
+  );
+
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
       <div className={container}>
@@ -24,26 +38,16 @@ export const SpecialtyOverview = ({ data, tone = "main", reverse = false }: Prop
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:mt-[2rem] lg:gap-[1.2rem]">
               {data.facts.map((fact) => (
                 <div key={fact.id} className={`${cardClass} p-3.5 lg:p-[1.25rem]`}>
-                  <dt className="flex items-center gap-1.5 font-sans text-[0.74rem] font-bold uppercase tracking-[0.08em] text-[var(--color-text-muted)] lg:text-[0.9rem]">
+                  <dt className="flex items-center gap-1.5 font-sans text-[0.82rem] font-bold uppercase tracking-[0.08em] text-[var(--color-text-muted)] lg:text-[1rem]">
                     <Icon name={fact.icon} className="size-3.5 text-[var(--color-brand)] lg:size-[1.2rem]" />
                     {fact.label}
                   </dt>
-                  <dd className="mt-1 font-display text-[1.15rem] font-bold text-[var(--color-ink)] lg:text-[1.55rem]">{fact.value}</dd>
+                  <dd className="mt-1 font-display text-[1.28rem] font-bold text-[var(--color-ink)] lg:text-[1.72rem]">{fact.value}</dd>
                 </div>
               ))}
             </dl>
 
-            <div className="mt-6 flex flex-wrap gap-3 lg:mt-[2.2rem]">
-              <Link href={data.primaryButton.url} className={`${buttonClass} ${buttonSize}`}>
-                {data.primaryButton.text}
-                <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4 lg:size-[1.3rem]`} />
-              </Link>
-              {data.secondaryButton && (
-                <Link href={data.secondaryButton.url} className={`${lightOutlineButtonClass} ${buttonSize}`}>
-                  {data.secondaryButton.text}
-                </Link>
-              )}
-            </div>
+            <div className="hidden lg:mt-[2.2rem] lg:flex lg:flex-wrap lg:gap-3">{actionButtons}</div>
           </div>
 
           <div className={`min-w-0 ${reverse ? "lg:order-1" : ""}`}>
@@ -61,18 +65,18 @@ export const SpecialtyOverview = ({ data, tone = "main", reverse = false }: Prop
                   <Icon name={item.icon} className="size-5 lg:size-[1.7rem]" />
                 </span>
                 <div>
-                  <h3 className="font-display text-[1.04rem] font-semibold text-[var(--color-ink)] lg:text-[1.38rem]">{item.title}</h3>
-                  <p className="mt-1 font-sans text-[0.86rem] leading-[1.55] text-[var(--color-text-soft)] lg:text-[1.04rem]">{item.text}</p>
+                  <h3 className="font-display text-[1.08rem] font-semibold text-[var(--color-ink)] sm:text-[1.16rem] lg:text-[1.54rem]">{item.title}</h3>
+                  <p className="mt-1 font-sans text-[0.9rem] leading-[1.58] text-[var(--color-text-soft)] sm:text-[0.95rem] lg:text-[1.16rem]">{item.text}</p>
                 </div>
               </li>
             ))}
           </ul>
 
           <div className={`${cardClass} p-5 lg:p-[2rem]`}>
-            <h3 className="font-display text-[1.2rem] font-semibold text-[var(--color-ink)] lg:text-[1.6rem]">{data.checklistTitle}</h3>
+            <h3 className="font-display text-[1.16rem] font-semibold text-[var(--color-ink)] sm:text-[1.28rem] lg:text-[1.78rem]">{data.checklistTitle}</h3>
             <ul className="mt-3 space-y-2.5 lg:mt-[1.2rem]">
               {data.checklist.map((line) => (
-                <li key={line} className="flex items-start gap-2.5 font-sans text-[0.9rem] leading-snug text-[var(--color-text-soft)] lg:text-[1.08rem]">
+                <li key={line} className="flex items-start gap-2.5 font-sans text-[0.9rem] leading-snug text-[var(--color-text-soft)] sm:text-[0.96rem] lg:text-[1.2rem]">
                   <Icon name="PiCheckCircleFill" className="mt-0.5 size-4 shrink-0 text-[var(--color-ok)] lg:size-[1.35rem]" />
                   <span>{line}</span>
                 </li>
@@ -80,6 +84,8 @@ export const SpecialtyOverview = ({ data, tone = "main", reverse = false }: Prop
             </ul>
           </div>
         </div>
+
+        <div className="mt-7 flex flex-wrap justify-center gap-3 lg:hidden">{actionButtons}</div>
       </div>
     </section>
   );

@@ -6,13 +6,13 @@ import { ServiceAreas } from "@/components/sections/ServiceAreas";
 import { Cta } from "@/components/sections/Cta";
 
 const data = rawData as PawsenTemplateData;
-export const metadata: Metadata = data.common.breadcrumbs.serviceAreas.seo;
+export const metadata: Metadata = data.common.serviceAreasBreadcrumb.seo;
 
 export default function ServiceAreasPage() {
   const s = data.categories.PetAnimalCare.sections;
   return (
     <main className="flex-1">
-      <Breadcrumb data={data.common.breadcrumbs.serviceAreas} globalUI={data.common.globalUI} />
+      <Breadcrumb data={data.common.serviceAreasBreadcrumb} globalUI={data.common.globalUI} />
       <ServiceAreas data={s.ServiceAreas.variants.PawsenServiceAreas1} tone="main" />
       <Cta data={s.Cta.variants.PawsenCta1} tone="tint" />
     </main>

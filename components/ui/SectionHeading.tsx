@@ -18,17 +18,17 @@ export const SectionHeading = ({ label, title, titleHighlight, text, align = "le
       <SectionLabel label={label} dark={dark} />
       <h2
         data-reveal
-        className={`mt-2.5 text-balance font-display text-[1.75rem] font-semibold leading-[1.15] tracking-[-0.02em] sm:text-[2.1rem] lg:mt-[1rem] lg:text-[3.5rem] lg:leading-[1.12] ${
+        className={`mt-2.5 text-balance font-display text-[clamp(1.45rem,5.1vw,1.75rem)] font-semibold leading-[1.15] tracking-[-0.02em] sm:text-[2.15rem] lg:mt-[1rem] lg:text-[3.9rem] lg:leading-[1.1] ${
           dark ? "text-[var(--color-white)]" : "text-[var(--color-ink)]"
         }`}
       >
         {title}{" "}
-        <span className={`italic ${dark ? "text-[var(--color-brand-light)]" : "text-[var(--color-brand)]"}`}>{titleHighlight}</span>
+        <span className={dark ? "text-[var(--color-brand-light)]" : "text-[var(--color-brand)]"}>{titleHighlight}</span>
       </h2>
       {text && (
         <p
           data-reveal
-          className={`mt-3 font-sans text-[0.95rem] leading-[1.65] lg:mt-[1.2rem] lg:text-[1.22rem] lg:leading-[1.95rem] ${
+          className={`mt-3 font-sans text-[0.9rem] leading-[1.6] sm:text-[1rem] lg:mt-[1.2rem] lg:text-[1.38rem] lg:leading-[2.1rem] ${
             dark ? "text-[var(--color-chalk-75)]" : "text-[var(--color-text-soft)]"
           }`}
         >

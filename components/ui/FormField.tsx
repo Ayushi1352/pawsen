@@ -9,11 +9,11 @@ type InputProps = {
 };
 
 export const TextField = ({ id, label, type = "text", placeholder, required = true }: InputProps) => (
-  <div>
+  <div className="min-w-0">
     <label htmlFor={id} className={fieldLabel}>
       {label}
     </label>
-    <input id={id} name={id} type={type} placeholder={placeholder} required={required} className={fieldClass} />
+    <input id={id} name={id} type={type} placeholder={placeholder} required={required} className={`${fieldClass} max-w-full`} />
   </div>
 );
 
@@ -24,11 +24,11 @@ type SelectProps = {
 };
 
 export const SelectField = ({ id, label, options }: SelectProps) => (
-  <div>
+  <div className="min-w-0">
     <label htmlFor={id} className={fieldLabel}>
       {label}
     </label>
-    <select id={id} name={id} className={fieldClass} defaultValue={options[0] ?? ""}>
+    <select id={id} name={id} className={`${fieldClass} max-w-full truncate`} defaultValue={options[0] ?? ""}>
       {options.map((opt) => (
         <option key={opt} value={opt}>
           {opt}
@@ -46,10 +46,10 @@ type TextareaProps = {
 };
 
 export const TextareaField = ({ id, label, placeholder, rows = 4 }: TextareaProps) => (
-  <div>
+  <div className="min-w-0">
     <label htmlFor={id} className={fieldLabel}>
       {label}
     </label>
-    <textarea id={id} name={id} rows={rows} placeholder={placeholder} className={fieldClass} />
+    <textarea id={id} name={id} rows={rows} placeholder={placeholder} className={`${fieldClass} max-w-full`} />
   </div>
 );

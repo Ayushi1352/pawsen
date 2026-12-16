@@ -17,13 +17,7 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
       <div className={container}>
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-[var(--color-border)] bg-[var(--color-bg-card)] px-4 py-2 font-sans text-[0.85rem] font-semibold text-[var(--color-ink)] lg:px-[1.6rem] lg:py-[0.8rem] lg:text-[1.08rem]">
-            <Icon name="PiStarFill" className="size-4 text-[var(--color-gold)] lg:size-[1.4rem]" />
-            {data.ratingSummary}
-          </p>
-        </div>
+        <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
         <ul className="mt-7 grid gap-5 sm:grid-cols-2 lg:mt-[2.8rem] lg:grid-cols-3 lg:gap-[2rem]">
           {items.map((item, index) => (
@@ -33,16 +27,16 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
                 <Icon name="PiQuotesFill" className="size-6 text-[var(--color-brand-soft)] lg:size-[2.4rem]" />
               </div>
 
-              <blockquote className="mt-3.5 flex-1 font-sans text-[0.94rem] leading-[1.65] text-[var(--color-text)] lg:mt-[1.4rem] lg:text-[1.15rem] lg:leading-[1.82rem]">
+              <blockquote className="mt-3.5 flex-1 font-sans text-[0.92rem] leading-[1.6] text-[var(--color-text)] sm:text-[0.98rem] lg:mt-[1.4rem] lg:text-[1.28rem] lg:leading-[1.98rem]">
                 “{item.quote}”
               </blockquote>
 
               <div className="mt-4 flex items-center justify-between gap-3 border-t border-[var(--color-border)] pt-3.5 lg:mt-[1.6rem] lg:pt-[1.2rem]">
-                <div>
-                  <p className="font-display text-[1rem] font-semibold text-[var(--color-ink)] lg:text-[1.32rem]">{item.name}</p>
-                  <p className="font-sans text-[0.8rem] text-[var(--color-text-muted)] lg:text-[0.98rem]">{item.petInfo}</p>
+                <div className="min-w-0">
+                  <p className="font-display text-[1.04rem] font-semibold text-[var(--color-ink)] sm:text-[1.12rem] lg:text-[1.46rem]">{item.name}</p>
+                  <p className="font-sans text-[0.82rem] text-[var(--color-text-muted)] sm:text-[0.88rem] lg:text-[1.1rem]">{item.petInfo}</p>
                 </div>
-                <span className="rounded-full bg-[var(--color-brand-soft)] px-2.5 py-1 font-sans text-[0.72rem] font-bold text-[var(--color-brand)] lg:px-[1rem] lg:py-[0.35rem] lg:text-[0.92rem]">
+                <span className="shrink-0 whitespace-nowrap rounded-full bg-[var(--color-brand-soft)] px-2.5 py-1 font-sans text-[0.8rem] font-bold text-[var(--color-brand)] lg:px-[1rem] lg:py-[0.35rem] lg:text-[1.02rem]">
                   {item.service}
                 </span>
               </div>

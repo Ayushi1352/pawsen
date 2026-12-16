@@ -60,8 +60,8 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
                   </span>
                 </div>
                 <div className="p-4 lg:p-[1.6rem]">
-                  <h3 className="font-display text-[1.12rem] font-semibold text-[var(--color-ink)] lg:text-[1.48rem]">{item.title}</h3>
-                  <p className="mt-1 font-sans text-[0.86rem] text-[var(--color-text-soft)] lg:text-[1.04rem]">{item.caption}</p>
+                  <h3 className="font-display text-[1.14rem] font-semibold text-[var(--color-ink)] sm:text-[1.24rem] lg:text-[1.65rem]">{item.title}</h3>
+                  <p className="mt-1 font-sans text-[0.88rem] text-[var(--color-text-soft)] sm:text-[0.94rem] lg:text-[1.16rem]">{item.caption}</p>
                 </div>
               </button>
             </li>
@@ -81,15 +81,15 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
               </div>
               <div className="flex items-center justify-between gap-4 p-4 text-[var(--color-chalk)] sm:px-6">
                 <div>
-                  <p className="font-display text-[1.15rem] font-semibold lg:text-[1.6rem]">{active.title}</p>
-                  <p className="font-sans text-[0.86rem] text-[var(--color-chalk-75)] lg:text-[1.05rem]">{active.caption}</p>
+                  <p className="font-display text-[1.28rem] font-semibold lg:text-[1.78rem]">{active.title}</p>
+                  <p className="font-sans text-[0.94rem] text-[var(--color-chalk-75)] lg:text-[1.16rem]">{active.caption}</p>
                 </div>
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
                     aria-label={data.prevLabel}
                     onClick={() => setActiveIndex((activeIndex - 1 + items.length) % items.length)}
-                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] hover:bg-[var(--color-brand)]"
+                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] transition-colors hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)]"
                   >
                     <Icon name="PiArrowLeftBold" className="size-4" />
                   </button>
@@ -97,7 +97,7 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
                     type="button"
                     aria-label={data.nextLabel}
                     onClick={() => setActiveIndex((activeIndex + 1) % items.length)}
-                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] hover:bg-[var(--color-brand)]"
+                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] transition-colors hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)]"
                   >
                     <Icon name="PiArrowRightBold" className="size-4" />
                   </button>
@@ -105,7 +105,7 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
                     type="button"
                     aria-label={data.closeLabel}
                     onClick={() => setActiveIndex(null)}
-                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] hover:bg-[var(--color-coral)]"
+                    className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] transition-colors hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)]"
                   >
                     <Icon name="PiXBold" className="size-4" />
                   </button>

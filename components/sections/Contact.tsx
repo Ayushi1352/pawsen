@@ -21,26 +21,26 @@ export const Contact = ({ data, company, tone = "main" }: Props) => {
 
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
-      <div className={`${container} grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-start lg:gap-[4rem]`}>
-        <div className="min-w-0">
+      <div className={`${container} grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-stretch lg:gap-[4rem]`}>
+        <div className="flex min-w-0 flex-col">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
-          <ul className="mt-6 space-y-3.5 lg:mt-[2.2rem] lg:space-y-[1.2rem]">
+          <ul className="mt-4 grid flex-1 gap-2.5 sm:grid-cols-2 lg:mt-[1.6rem] lg:grid-cols-1 lg:grid-rows-4 lg:gap-[0.85rem]">
             {company.contactItems.map((item) => (
-              <li key={item.id} className={`${cardClass} flex items-start gap-4 p-4 lg:p-[1.5rem]`}>
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-[var(--color-brand-soft)] text-[var(--color-brand)] lg:size-[4rem]">
-                  <Icon name={item.icon} className="size-5 lg:size-[1.8rem]" />
+              <li key={item.id} className={`${cardClass} flex items-center gap-3.5 p-3.5 lg:px-[1.4rem] lg:py-[1rem]`}>
+                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand-soft)] text-[var(--color-brand)] lg:size-[3.5rem]">
+                  <Icon name={item.icon} className="size-4 lg:size-[1.6rem]" />
                 </span>
                 <div className="min-w-0">
-                  <p className="font-sans text-[0.74rem] font-bold uppercase tracking-[0.12em] text-[var(--color-text-muted)] lg:text-[0.92rem]">
+                  <p className="font-sans text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[var(--color-text-muted)] lg:text-[0.94rem]">
                     {item.title}
                   </p>
                   {item.url ? (
-                    <a href={item.url} className="mt-0.5 block whitespace-pre-line font-display text-[1.05rem] font-semibold text-[var(--color-ink)] hover:text-[var(--color-brand)] lg:text-[1.35rem]">
+                    <a href={item.url} className="mt-0.5 block whitespace-pre-line font-display text-[1.06rem] font-semibold leading-snug text-[var(--color-ink)] transition-colors duration-200 hover:text-[var(--color-brand)] lg:text-[1.28rem] lg:leading-[1.35]">
                       {item.lines.join("\n")}
                     </a>
                   ) : (
-                    <p className="mt-0.5 whitespace-pre-line font-display text-[1.05rem] font-semibold text-[var(--color-ink)] lg:text-[1.35rem]">
+                    <p className="mt-0.5 whitespace-pre-line font-display text-[1.06rem] font-semibold leading-snug text-[var(--color-ink)] lg:text-[1.28rem] lg:leading-[1.35]">
                       {item.lines.join("\n")}
                     </p>
                   )}
@@ -50,9 +50,9 @@ export const Contact = ({ data, company, tone = "main" }: Props) => {
           </ul>
         </div>
 
-        <div className={`${cardClass} p-5 sm:p-7 lg:p-[2.8rem]`}>
-          <h3 className="font-display text-[1.45rem] font-semibold text-[var(--color-ink)] lg:text-[2.1rem]">{data.formTitle}</h3>
-          <p className="mt-1 font-sans text-[0.9rem] text-[var(--color-text-soft)] lg:text-[1.08rem]">{data.formSubtitle}</p>
+        <div className={`${cardClass} min-w-0 p-5 sm:p-7 lg:p-[2.8rem]`}>
+          <h3 className="font-display text-[1.22rem] font-semibold text-[var(--color-ink)] sm:text-[1.45rem] lg:text-[2.32rem]">{data.formTitle}</h3>
+          <p className="mt-1 font-sans text-[0.9rem] text-[var(--color-text-soft)] sm:text-[0.96rem] lg:text-[1.2rem]">{data.formSubtitle}</p>
 
           <div className="mt-5 lg:mt-[2rem]">
             {submitted ? (
@@ -69,7 +69,7 @@ export const Contact = ({ data, company, tone = "main" }: Props) => {
                 </div>
                 <SelectField id="contact-service" label={data.fields.serviceLabel} options={data.fields.serviceOptions} />
                 <TextareaField id="contact-message" label={data.fields.messageLabel} placeholder={data.fields.messagePlaceholder} />
-                <SubmitButton text={data.submitText} loading={submitting} />
+                <SubmitButton text={data.submitText} loadingText={data.sendingText} loading={submitting} />
               </form>
             )}
           </div>

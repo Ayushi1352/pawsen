@@ -2,48 +2,41 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import rawData from "@/data/templates.json";
 import type { PawsenTemplateData } from "@/types/templates.types";
+import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { ServiceOverview } from "@/components/sections/ServiceOverview";
 import { RelatedServices } from "@/components/sections/RelatedServices";
 import { Cta } from "@/components/sections/Cta";
 
-const data = rawData as PawsenTemplateData;
-const services = data.categories.PetAnimalCare.sections.Services.variants.PawsenServices1;
+// One common detail page for every service: every card links to /services/service-details, the only slug.
+export const metadata: Metadata = { ...(rawData as PawsenTemplateData).common.serviceDetailBreadcrumb.seo };
+
+/** The slugs of the cards' links in templates.json; any other slug is a 404 */
+const slugs = slugsOf((rawData as PawsenTemplateData).categories.PetAnimalCare.sections.Services.variants.PawsenServices1.items);
 
 export function generateStaticParams() {
-  return services.items.map((item) => ({ slug: item.slug }));
+  return slugs.map((slug) => ({ slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export default async function ServiceDetailsPage({ params }: PageProps<"/services/[slug]">) {
   const { slug } = await params;
-  const service = services.items.find((i) => i.slug === slug);
-  return {
-    title: service ? service.title : data.common.breadcrumbs.serviceDetail.seo.title,
-    description: service ? service.summary : data.common.breadcrumbs.serviceDetail.seo.description,
-  };
-}
+  if (!slugs.includes(slug)) notFound();
 
-export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
-  const service = services.items.find((i) => i.slug === slug);
-  if (!service) notFound();
+  const templateData: PawsenTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalCare?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
 
-  const breadcrumb = {
-    ...data.common.breadcrumbs.serviceDetail,
-    title: service.title,
-    paths: [
-      { id: "home", label: "Home", url: "/" },
-      { id: "services", label: "Services", url: "/services" },
-      { id: "current", label: service.title },
-    ],
-  };
+  const servicesData = sectionData.Services.variants.PawsenServices1;
+  const service = servicesData.items[0];
+  if (!service) return null;
 
   return (
     <main className="flex-1">
-      <Breadcrumb data={breadcrumb} globalUI={data.common.globalUI} />
-      <ServiceOverview service={service} bookText={services.bookText} />
-      <RelatedServices items={services.items} currentSlug={slug} detailsText={services.detailsText} tone="tint" />
-      <Cta data={data.categories.PetAnimalCare.sections.Cta.variants.PawsenCta1} tone="main" />
+      <Breadcrumb data={commonData.serviceDetailBreadcrumb} globalUI={commonData.globalUI} />
+      <ServiceOverview service={service} data={servicesData} />
+      <RelatedServices data={servicesData} currentId={service.id} tone="tint" />
+      <Cta data={sectionData.Cta.variants.PawsenCta1} tone="main" />
     </main>
   );
 }

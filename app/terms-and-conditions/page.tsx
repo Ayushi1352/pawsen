@@ -5,13 +5,13 @@ import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { LegalContent } from "@/components/sections/LegalContent";
 
 const data = rawData as PawsenTemplateData;
-export const metadata: Metadata = data.common.breadcrumbs.terms.seo;
+export const metadata: Metadata = data.common.termsBreadcrumb.seo;
 
 export default function TermsAndConditionsPage() {
   return (
     <main className="flex-1">
-      <Breadcrumb data={data.common.breadcrumbs.terms} globalUI={data.common.globalUI} />
-      <LegalContent data={data.categories.PetAnimalCare.sections.Legal.terms} />
+      <Breadcrumb data={data.common.termsBreadcrumb} globalUI={data.common.globalUI} />
+      <LegalContent data={data.categories.PetAnimalCare.sections.LegalContent.variants.PawsenTerms1} />
     </main>
   );
 }

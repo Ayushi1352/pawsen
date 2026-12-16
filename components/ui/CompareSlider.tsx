@@ -48,10 +48,10 @@ export const CompareSlider = ({
         <Image src={beforeImage} alt={beforeImageAlt} fill sizes="(min-width: 1024px) 46vw, 94vw" className="object-cover" />
       </div>
 
-      <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-[var(--color-ink-92)] px-3 py-1 font-sans text-[0.72rem] font-bold uppercase tracking-[0.12em] text-[var(--color-white)] lg:left-[1.6rem] lg:top-[1.6rem] lg:px-[1.2rem] lg:py-[0.45rem] lg:text-[0.95rem]">
+      <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-[var(--color-ink-92)] px-3 py-1 font-sans text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[var(--color-white)] lg:left-[1.6rem] lg:top-[1.6rem] lg:px-[1.2rem] lg:py-[0.45rem] lg:text-[1.05rem]">
         {beforeLabel}
       </span>
-      <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-[var(--color-brand)] px-3 py-1 font-sans text-[0.72rem] font-bold uppercase tracking-[0.12em] text-[var(--color-white)] lg:right-[1.6rem] lg:top-[1.6rem] lg:px-[1.2rem] lg:py-[0.45rem] lg:text-[0.95rem]">
+      <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-[var(--color-brand)] px-3 py-1 font-sans text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[var(--color-white)] lg:right-[1.6rem] lg:top-[1.6rem] lg:px-[1.2rem] lg:py-[0.45rem] lg:text-[1.05rem]">
         {afterLabel}
       </span>
 

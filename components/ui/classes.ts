@@ -20,24 +20,29 @@ export const radius = "rounded-2xl lg:rounded-[1.6rem]";
 export const cardClass = `border border-[var(--color-border)] bg-[var(--color-bg-card)] shadow-[0_6px_24px_var(--color-shadow-soft)] lg:border-[0.0625rem] ${radius}`;
 
 /** Form labels and inputs */
-export const fieldLabel = "mb-2 block font-sans text-[0.85rem] font-semibold text-[var(--color-ink)] lg:mb-[0.7rem] lg:text-[1.12rem]";
+export const fieldLabel = "mb-2 block font-sans text-[0.94rem] font-semibold text-[var(--color-ink)] lg:mb-[0.7rem] lg:text-[1.24rem]";
 
 export const fieldClass =
-  "block w-full min-w-0 rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-bg-main)] px-4 py-3 font-sans text-[0.94rem] text-[var(--color-text)] outline-none transition-[border-color,box-shadow,background-color] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-brand)] focus:bg-[var(--color-white)] focus:shadow-[0_0_0_3px_var(--color-brand-12)] lg:rounded-[0.9rem] lg:border-[0.0625rem] lg:px-[1.5rem] lg:py-[1.05rem] lg:text-[1.16rem]";
-
-export const darkFieldClass =
-  "block w-full min-w-0 rounded-xl border border-[var(--color-chalk-14)] bg-[var(--color-chalk-7)] px-4 py-3 font-sans text-[0.94rem] text-[var(--color-chalk)] outline-none transition-[border-color,box-shadow] placeholder:text-[var(--color-chalk-55)] focus:border-[var(--color-brand-light)] lg:rounded-[0.9rem] lg:border-[0.0625rem] lg:px-[1.5rem] lg:py-[1.05rem] lg:text-[1.16rem]";
+  "block w-full min-w-0 rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-bg-main)] px-4 py-3 font-sans text-[1.02rem] text-[var(--color-text)] outline-none transition-[border-color,box-shadow,background-color] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-brand)] focus:bg-[var(--color-white)] focus:shadow-[0_0_0_3px_var(--color-brand-12)] lg:rounded-[0.9rem] lg:border-[0.0625rem] lg:px-[1.5rem] lg:py-[1.05rem] lg:text-[1.28rem]";
 
 /** Shared button dimensions */
-export const buttonSize = "h-11 gap-2 rounded-full px-6 text-[0.9rem] lg:h-[4.3rem] lg:gap-[0.75rem] lg:px-[2.4rem] lg:text-[1.15rem]";
+export const buttonSize = "h-11 gap-2 rounded-full px-6 text-[0.98rem] lg:h-[4.3rem] lg:gap-[0.75rem] lg:px-[2.4rem] lg:text-[1.26rem]";
+
+/** Shared button base layout & interaction states */
+const baseButton =
+  "group inline-flex items-center justify-center whitespace-nowrap font-sans font-semibold transition-colors duration-200 disabled:cursor-wait disabled:opacity-80";
 
 /** Primary Apothecary Teal pill button */
 export const buttonClass =
-  "group inline-flex items-center justify-center whitespace-nowrap bg-[var(--color-brand)] font-sans font-semibold text-[var(--color-white)] transition-colors duration-200 hover:bg-[var(--color-brand-hover)] disabled:cursor-wait disabled:opacity-80";
+  `${baseButton} bg-[var(--color-brand)] text-[var(--color-white)] hover:bg-[var(--color-ink)]`;
 
-/** Coral secondary accent button */
+/** Primary brand pill button on dark ink cards/sections */
+export const darkSurfaceButtonClass =
+  `${baseButton} bg-[var(--color-brand)] text-[var(--color-white)] hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]`;
+
+/** Burnished Amber secondary accent button */
 export const coralButtonClass =
-  "group inline-flex items-center justify-center whitespace-nowrap bg-[var(--color-coral)] font-sans font-semibold text-[var(--color-white)] transition-colors duration-200 hover:bg-[var(--color-coral-deep)] disabled:cursor-wait disabled:opacity-80";
+  "group inline-flex items-center justify-center whitespace-nowrap bg-[var(--color-ink)] font-sans font-semibold text-[var(--color-white)] transition-colors duration-200 hover:bg-[var(--color-white)] hover:text-[var(--color-ink)] disabled:cursor-wait disabled:opacity-80";
 
 /** Outlined button on dark ink surfaces */
 export const outlineButtonClass =
@@ -49,17 +54,17 @@ export const darkButtonClass =
 
 /** Outlined button on light backgrounds */
 export const lightOutlineButtonClass =
-  "group inline-flex items-center justify-center whitespace-nowrap border border-[var(--color-border-strong)] bg-[var(--color-bg-card)] font-sans font-semibold text-[var(--color-ink)] transition-colors duration-200 hover:border-[var(--color-brand)] hover:text-[var(--color-brand)] lg:border-[0.0625rem]";
+  "group inline-flex items-center justify-center whitespace-nowrap border border-[var(--color-border-strong)] bg-[var(--color-bg-card)] font-sans font-semibold text-[var(--color-ink)] transition-colors duration-200 hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)] hover:text-[var(--color-white)] lg:border-[0.0625rem]";
 
 /** Subtle arrow slide */
 export const buttonArrow = "shrink-0 transition-transform duration-200 group-hover:translate-x-1";
 
 /** Filter pills */
 export const pillClass = (selected: boolean) =>
-  `shrink-0 whitespace-nowrap rounded-full border px-5 py-2 font-sans text-[0.86rem] font-semibold transition-colors lg:border-[0.0625rem] lg:px-[2.2rem] lg:py-[0.95rem] lg:text-[1.12rem] ${
+  `shrink-0 whitespace-nowrap rounded-full border px-5 py-2 font-sans text-[0.94rem] font-semibold transition-colors lg:border-[0.0625rem] lg:px-[2.2rem] lg:py-[0.95rem] lg:text-[1.24rem] ${
     selected
       ? "border-[var(--color-brand)] bg-[var(--color-brand)] text-[var(--color-white)]"
-      : "border-[var(--color-border-strong)] bg-[var(--color-bg-card)] text-[var(--color-ink)] hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]"
+      : "border-[var(--color-border-strong)] bg-[var(--color-bg-card)] text-[var(--color-ink)] hover:border-[var(--color-brand)] hover:bg-[var(--color-brand-soft)] hover:text-[var(--color-brand)]"
   }`;
 
 export const pillRow = "-mx-4 flex gap-2.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0 lg:gap-[1rem] [&::-webkit-scrollbar]:hidden";

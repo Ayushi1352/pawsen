@@ -121,6 +121,11 @@ export interface FooterData {
   contactIds: string[];
   bottomLinks: LinkItem[];
   copyrightText: string;
+  poweredBy?: {
+    prefix: string;
+    label: string;
+    url: string;
+  };
 }
 
 export interface BreadcrumbPath {
@@ -216,6 +221,17 @@ export interface ServicesData extends HeadingData {
   allLabel: string;
   detailsText: string;
   bookText: string;
+  bookUrl: string;
+  viewAllText: string;
+  viewAllUrl: string;
+  relatedLabel: string;
+  relatedTitle: string;
+  relatedTitleHighlight: string;
+  inclusionsTitle: string;
+  summaryTitle: string;
+  durationLabel: string;
+  feeLabel: string;
+  speciesLabel: string;
   categories: OptionItem[];
   items: ServiceItem[];
 }
@@ -304,6 +320,20 @@ export interface CaseItem {
 export interface CasesData extends HeadingData {
   allLabel: string;
   readMoreLabel: string;
+  viewAllText: string;
+  viewAllUrl: string;
+  backToText: string;
+  backToUrl: string;
+  detailLabels: {
+    patientLabel: string;
+    speciesLabel: string;
+    timelineLabel: string;
+    assessmentTitle: string;
+    treatmentTitle: string;
+    outcomeTitle: string;
+    buttonText: string;
+    buttonUrl: string;
+  };
   categories: OptionItem[];
   items: CaseItem[];
 }
@@ -329,7 +359,6 @@ export interface ReviewItem {
 }
 
 export interface TestimonialsData extends HeadingData {
-  ratingSummary: string;
   items: ReviewItem[];
 }
 
@@ -353,6 +382,11 @@ export interface BlogPost {
 export interface BlogsData extends HeadingData {
   allLabel: string;
   readMoreLabel: string;
+  viewAllText: string;
+  viewAllUrl: string;
+  takeawaysTitle: string;
+  buttonText: string;
+  buttonUrl: string;
   categories: OptionItem[];
   items: BlogPost[];
 }
@@ -381,8 +415,6 @@ export interface TeamMember {
   id: string;
   name: string;
   role: string;
-  credentials: string;
-  specialty: string;
   image: string;
   imageAlt: string;
   bio: string;
@@ -414,6 +446,7 @@ export interface ContactPageData extends HeadingData {
   formTitle: string;
   formSubtitle: string;
   submitText: string;
+  sendingText: string;
   successTitle: string;
   successText: string;
   anotherText: string;
@@ -435,6 +468,7 @@ export interface ContactPageData extends HeadingData {
 
 export interface BookingPageData extends HeadingData {
   submitText: string;
+  sendingText: string;
   successTitle: string;
   successText: string;
   anotherText: string;
@@ -482,6 +516,7 @@ export interface CareerRole {
 
 export interface CareersData extends HeadingData {
   applyText: string;
+  applyUrl: string;
   roles: CareerRole[];
 }
 
@@ -505,8 +540,6 @@ export interface LegalSectionItem {
 }
 
 export interface LegalPageData extends HeadingData {
-  updatedLabel: string;
-  updatedDate: string;
   sections: LegalSectionItem[];
 }
 
@@ -525,6 +558,7 @@ export interface NewsletterData extends HeadingData {
   emailLabel: string;
   placeholder: string;
   buttonText: string;
+  sendingText: string;
   note: string;
   successTitle: string;
   successText: string;
@@ -557,16 +591,58 @@ export interface NotFoundData {
   imageAlt: string;
 }
 
-export interface PawsenTemplateData {
-  common: {
-    theme: ThemeData;
-    metadata: SiteMetadataData;
-    company: CompanyData;
-    globalUI: GlobalUIData;
-    Footer: FooterData;
-    breadcrumbs: Record<string, BreadcrumbData>;
-    notFound: NotFoundData;
+export interface TemplateComponentEntry {
+  key: string;
+  component: string;
+}
+
+export interface TemplateComponentsData {
+  "template-1": {
+    shared: {
+      Header: string;
+      Footer: string;
+    };
+    pages: Record<string, { components: TemplateComponentEntry[] }>;
   };
+}
+
+export interface PawsenCommonData {
+  theme: ThemeData;
+  metadata: SiteMetadataData;
+  globalUI: GlobalUIData;
+  company: CompanyData;
+  aboutBreadcrumb: BreadcrumbData;
+  servicesBreadcrumb: BreadcrumbData;
+  serviceDetailBreadcrumb: BreadcrumbData;
+  veterinaryCareBreadcrumb: BreadcrumbData;
+  emergencyCareBreadcrumb: BreadcrumbData;
+  groomingSpaBreadcrumb: BreadcrumbData;
+  petBoardingBreadcrumb: BreadcrumbData;
+  petTrainingBreadcrumb: BreadcrumbData;
+  nutritionPharmacyBreadcrumb: BreadcrumbData;
+  petAdoptionBreadcrumb: BreadcrumbData;
+  wellnessPlansBreadcrumb: BreadcrumbData;
+  howItWorksBreadcrumb: BreadcrumbData;
+  facilitiesBreadcrumb: BreadcrumbData;
+  caseDetailBreadcrumb: BreadcrumbData;
+  teamBreadcrumb: BreadcrumbData;
+  galleryBreadcrumb: BreadcrumbData;
+  testimonialsBreadcrumb: BreadcrumbData;
+  serviceAreasBreadcrumb: BreadcrumbData;
+  faqBreadcrumb: BreadcrumbData;
+  blogBreadcrumb: BreadcrumbData;
+  blogDetailBreadcrumb: BreadcrumbData;
+  bookAppointmentBreadcrumb: BreadcrumbData;
+  contactBreadcrumb: BreadcrumbData;
+  careersBreadcrumb: BreadcrumbData;
+  privacyBreadcrumb: BreadcrumbData;
+  termsBreadcrumb: BreadcrumbData;
+  sitemapBreadcrumb: BreadcrumbData;
+  Footer: FooterData;
+}
+
+export interface PawsenTemplateData {
+  common: PawsenCommonData;
   categories: {
     PetAnimalCare: {
       sections: {
@@ -594,12 +670,27 @@ export interface PawsenTemplateData {
         Newsletter: { variants: { PawsenNewsletter1: NewsletterData } };
         Timeline: { variants: { PawsenTimeline1: TimelineData } };
         Values: { variants: { PawsenValues1: ValuesData } };
-        Legal: {
-          privacy: LegalPageData;
-          terms: LegalPageData;
+        SpecialtyOverview: {
+          variants: {
+            PawsenVetCare1: FeaturePageSectionData;
+            PawsenEmergencyCare1: FeaturePageSectionData;
+            PawsenGroomingSpa1: FeaturePageSectionData;
+            PawsenPetBoarding1: FeaturePageSectionData;
+            PawsenPetTraining1: FeaturePageSectionData;
+            PawsenNutritionPharmacy1: FeaturePageSectionData;
+            PawsenPetAdoption1: FeaturePageSectionData;
+            PawsenFacilities1: FeaturePageSectionData;
+          };
         };
-        SpecialtyPages: Record<string, FeaturePageSectionData>;
+        LegalContent: {
+          variants: {
+            PawsenPrivacy1: LegalPageData;
+            PawsenTerms1: LegalPageData;
+          };
+        };
+        NotFound: { variants: { PawsenNotFound1: NotFoundData } };
       };
+      templateComponents: TemplateComponentsData;
     };
   };
 }

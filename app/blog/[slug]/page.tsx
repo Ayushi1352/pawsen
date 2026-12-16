@@ -2,48 +2,41 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import rawData from "@/data/templates.json";
 import type { PawsenTemplateData } from "@/types/templates.types";
+import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { BlogDetail } from "@/components/sections/BlogDetail";
 import { Blogs } from "@/components/sections/Blogs";
 import { Cta } from "@/components/sections/Cta";
 
-const data = rawData as PawsenTemplateData;
-const blogsData = data.categories.PetAnimalCare.sections.Blogs.variants.PawsenBlogs1;
+// One common detail page for every article: every card links to /blog/blog-details, the only slug.
+export const metadata: Metadata = { ...(rawData as PawsenTemplateData).common.blogDetailBreadcrumb.seo };
+
+/** The slugs of the cards' links in templates.json; any other slug is a 404 */
+const slugs = slugsOf((rawData as PawsenTemplateData).categories.PetAnimalCare.sections.Blogs.variants.PawsenBlogs1.items);
 
 export function generateStaticParams() {
-  return blogsData.items.map((item) => ({ slug: item.slug }));
+  return slugs.map((slug) => ({ slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export default async function BlogDetailsPage({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;
-  const post = blogsData.items.find((i) => i.slug === slug);
-  return {
-    title: post ? post.title : data.common.breadcrumbs.blogDetail.seo.title,
-    description: post ? post.excerpt : data.common.breadcrumbs.blogDetail.seo.description,
-  };
-}
+  if (!slugs.includes(slug)) notFound();
 
-export default async function BlogDetailPage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
-  const post = blogsData.items.find((i) => i.slug === slug);
-  if (!post) notFound();
+  const templateData: PawsenTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalCare?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
 
-  const breadcrumb = {
-    ...data.common.breadcrumbs.blogDetail,
-    title: post.title,
-    paths: [
-      { id: "home", label: "Home", url: "/" },
-      { id: "blog", label: "Journal", url: "/blog" },
-      { id: "current", label: post.category },
-    ],
-  };
+  const blogsData = sectionData.Blogs.variants.PawsenBlogs1;
+  const post = blogsData.items[0];
+  if (!post) return null;
 
   return (
     <main className="flex-1">
-      <Breadcrumb data={breadcrumb} globalUI={data.common.globalUI} />
-      <BlogDetail post={post} />
+      <Breadcrumb data={commonData.blogDetailBreadcrumb} globalUI={commonData.globalUI} />
+      <BlogDetail post={post} data={blogsData} />
       <Blogs data={blogsData} tone="tint" />
-      <Cta data={data.categories.PetAnimalCare.sections.Cta.variants.PawsenCta1} tone="main" />
+      <Cta data={sectionData.Cta.variants.PawsenCta1} tone="main" />
     </main>
   );
 }

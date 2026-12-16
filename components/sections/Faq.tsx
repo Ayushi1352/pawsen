@@ -38,7 +38,7 @@ export const Faq = ({ data, tone = "main", filterable = false, limit }: Props) =
           )}
         </div>
 
-        <ul className="space-y-3 lg:space-y-[1.1rem]">
+        <ul className="min-w-0 space-y-3 lg:space-y-[1.1rem]">
           {items.map((item) => {
             const open = openId === item.id;
             return (
@@ -49,7 +49,7 @@ export const Faq = ({ data, tone = "main", filterable = false, limit }: Props) =
                   onClick={() => setOpenId(open ? null : item.id)}
                   className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left lg:px-[2rem] lg:py-[1.5rem]"
                 >
-                  <span className="font-display text-[1.06rem] font-semibold leading-snug text-[var(--color-ink)] lg:text-[1.42rem]">
+                  <span className="font-display text-[1.06rem] font-semibold leading-snug text-[var(--color-ink)] sm:text-[1.18rem] lg:text-[1.58rem]">
                     {item.question}
                   </span>
                   <span
@@ -61,7 +61,7 @@ export const Faq = ({ data, tone = "main", filterable = false, limit }: Props) =
                   </span>
                 </button>
                 {open && (
-                  <div className="border-t border-[var(--color-border)] px-5 pb-4 pt-3 font-sans text-[0.92rem] leading-[1.65] text-[var(--color-text-soft)] lg:px-[2rem] lg:pb-[1.6rem] lg:pt-[1.1rem] lg:text-[1.12rem] lg:leading-[1.78rem]">
+                  <div className="border-t border-[var(--color-border)] px-5 pb-4 pt-3 font-sans text-[0.9rem] leading-[1.6] text-[var(--color-text-soft)] sm:text-[0.96rem] lg:px-[2rem] lg:pb-[1.6rem] lg:pt-[1.1rem] lg:text-[1.24rem] lg:leading-[1.92rem]">
                     {item.answer}
                   </div>
                 )}

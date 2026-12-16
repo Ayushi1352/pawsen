@@ -3,10 +3,13 @@ import type { PawsenTemplateData } from "@/types/templates.types";
 import { NotFound as NotFoundSection } from "@/components/sections/NotFound";
 
 export default function NotFound() {
-  const data = (rawData as PawsenTemplateData).common.notFound;
+  const templateData: PawsenTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalCare?.sections;
+  if (!sectionData) return null;
+
   return (
-    <main className="flex-1">
-      <NotFoundSection data={data} />
+    <main className="flex flex-1 flex-col">
+      <NotFoundSection data={sectionData.NotFound?.variants?.PawsenNotFound1} />
     </main>
   );
 }

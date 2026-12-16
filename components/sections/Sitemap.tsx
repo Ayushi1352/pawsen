@@ -23,16 +23,16 @@ export const Sitemap = ({ data }: Props) => {
                 <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)] text-[var(--color-white)] lg:size-[4rem]">
                   <Icon name={group.icon} className="size-5 lg:size-[1.8rem]" />
                 </span>
-                <h2 className="font-display text-[1.28rem] font-semibold text-[var(--color-ink)] lg:text-[1.75rem]">{group.title}</h2>
+                <h2 className="font-display text-[1.2rem] font-semibold text-[var(--color-ink)] sm:text-[1.35rem] lg:text-[1.95rem]">{group.title}</h2>
               </div>
               <ul className="mt-3 space-y-1 lg:mt-[1.2rem]">
                 {group.links.map((link) => (
                   <li key={link.id}>
                     <Link
                       href={link.url}
-                      className="group flex items-center gap-2 py-1.5 font-sans text-[0.92rem] font-semibold text-[var(--color-ink)] transition-colors hover:text-[var(--color-brand)] lg:py-[0.55rem] lg:text-[1.12rem]"
+                      className="group flex items-center gap-2 py-1.5 font-sans text-[0.92rem] font-semibold text-[var(--color-ink)] transition-colors hover:text-[var(--color-brand)] sm:text-[0.98rem] lg:py-[0.55rem] lg:text-[1.24rem]"
                     >
-                      <Icon name="PiArrowUpRightBold" className="size-3.5 text-[var(--color-coral)] transition-transform duration-200 group-hover:rotate-45 lg:size-[1.2rem]" />
+                      <Icon name="PiArrowUpRightBold" className="size-3.5 text-[var(--color-coral)] transition-all duration-200 group-hover:rotate-45 group-hover:text-[var(--color-brand)] lg:size-[1.2rem]" />
                       {link.label}
                     </Link>
                   </li>

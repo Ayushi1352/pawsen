@@ -42,10 +42,10 @@ export const Newsletter = ({ data, tone = "tint" }: Props) => {
                   placeholder={data.placeholder}
                   className={`${fieldClass} sm:flex-1`}
                 />
-                <SubmitButton text={data.buttonText} loading={submitting} full={false} />
+                <SubmitButton text={data.buttonText} loadingText={data.sendingText} loading={submitting} full={false} />
               </form>
             )}
-            <p className="mt-3 flex items-center gap-2 font-sans text-[0.8rem] text-[var(--color-text-muted)] lg:mt-[1.1rem] lg:text-[1rem]">
+            <p className="mt-3 flex items-center gap-2 font-sans text-[0.88rem] text-[var(--color-text-muted)] lg:mt-[1.1rem] lg:text-[1.12rem]">
               <Icon name="PiShieldCheck" className="size-4 shrink-0 text-[var(--color-brand)] lg:size-[1.35rem]" />
               {data.note}
             </p>

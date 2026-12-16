@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { Poppins } from "next/font/google";
 import rawData from "@/data/templates.json";
 import type { PawsenTemplateData, LinkItem } from "@/types/templates.types";
 import { Header } from "@/components/common/Header";
@@ -9,19 +9,11 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
-  fallback: ["Georgia", "serif"],
-  variable: "--font-fraunces",
-});
-
-const jakarta = Plus_Jakarta_Sans({
+const poppins = Poppins({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   fallback: ["Arial", "sans-serif"],
-  variable: "--font-jakarta",
+  variable: "--font-poppins",
 });
 
 const templateData = rawData as PawsenTemplateData;
@@ -43,13 +35,13 @@ export const metadata: Metadata = {
   description: commonData.metadata.description,
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang={commonData.metadata.lang}
       style={fontVariables}
       data-scroll-behavior="smooth"
-      className={`${fraunces.variable} ${jakarta.variable} h-full text-[16px] lg:text-[length:min(15.5px,calc(100vw/124))] scroll-smooth antialiased [&_:where(a[href],button:not(:disabled),select,summary,label[for],[role=button])]:cursor-pointer motion-reduce:scroll-auto motion-reduce:[&_*]:!duration-[0.01ms] motion-reduce:[&_*]:![animation-play-state:paused]`}
+      className={`${poppins.variable} h-full text-[16px] lg:text-[length:min(15.5px,calc(100vw/124))] scroll-smooth antialiased [&_:where(a[href],button:not(:disabled),select,summary,label[for],[role=button])]:cursor-pointer motion-reduce:scroll-auto motion-reduce:[&_*]:!duration-[0.01ms] motion-reduce:[&_*]:![animation-play-state:paused]`}
     >
       <body className="min-h-full bg-[var(--color-bg-backdrop)] font-sans text-[var(--color-text)] selection:bg-[var(--color-brand)] selection:text-[var(--color-white)]">
         {/*

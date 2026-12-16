@@ -2,8 +2,8 @@
   "common": {
     "theme": {
       "fonts": {
-        "primary": "var(--font-jakarta), Arial, sans-serif",
-        "display": "var(--font-fraunces), Georgia, serif"
+        "primary": "var(--font-poppins), Arial, sans-serif",
+        "display": "var(--font-poppins), Arial, sans-serif"
       }
     },
     "metadata": {
@@ -11,6 +11,13 @@
       "description": "AAHA-accredited veterinary hospital, fear-free grooming spa, climate-controlled pet suites, behavioral training, and 24/7 urgent triage in Portland.",
       "lang": "en",
       "siteName": "Pawsen Pet Wellness"
+    },
+    "globalUI": {
+      "breadcrumbLabel": "Breadcrumb",
+      "breadcrumbSeparatorIcon": "PiCaretRightBold",
+      "breadcrumbImage": "/images/common/breadcrumb-sanctuary.jpg",
+      "breadcrumbImageAlt": "Sunlit garden courtyard at Pawsen Veterinary & Pet Sanctuary",
+      "scrollToTopLabel": "Back to top"
     },
     "company": {
       "logo": "/images/logo/pawsen-logo.svg",
@@ -22,257 +29,701 @@
         {
           "id": "address",
           "icon": "PiMapPin",
-          "title": "Sanctuary & Hospital",
-          "lines": ["742 NW Alderbrook Lane", "Portland, OR 97209"],
+          "title": "Address",
+          "lines": [
+            "1234 Maple Avenue",
+            "Austin, TX 78701"
+          ],
           "url": "/service-areas"
         },
         {
           "id": "phone",
           "icon": "PiPhoneCall",
-          "title": "Clinic & Triage Desk",
-          "lines": ["+1 (503) 555-0194", "24/7 Urgent Line Available"],
-          "url": "tel:+15035550194"
+          "title": "Call Our Experts",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
         },
         {
           "id": "email",
           "icon": "PiEnvelopeSimple",
-          "title": "Care Concierge",
-          "lines": ["care@pawsenpetwellness.com", "Records & Transfers Desk"],
-          "url": "mailto:care@pawsenpetwellness.com"
+          "title": "Write To Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
         },
         {
           "id": "hours",
           "icon": "PiClock",
           "title": "Hospital Hours",
-          "lines": ["Mon–Sat: 7:30 AM – 8:00 PM", "Sun & Holidays: Urgent Triage"]
+          "lines": [
+            "Mon–Sat: 7:30 AM – 8:00 PM",
+            "Sun & Holidays: Urgent Triage"
+          ]
         }
       ]
     },
-    "globalUI": {
-      "breadcrumbLabel": "Breadcrumb",
-      "breadcrumbSeparatorIcon": "PiCaretRightBold",
-      "breadcrumbImage": "/images/common/breadcrumb-sanctuary.jpg",
-      "breadcrumbImageAlt": "Sunlit garden courtyard at Pawsen Veterinary & Pet Sanctuary",
-      "scrollToTopLabel": "Back to top"
+    "aboutBreadcrumb": {
+      "title": "About",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "About"
+        }
+      ],
+      "seo": {
+        "title": "About",
+        "description": "Meet our Fear-Free certified veterinarians, modern hospital philosophy, and holistic care approach."
+      }
+    },
+    "servicesBreadcrumb": {
+      "title": "Services",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Services"
+        }
+      ],
+      "seo": {
+        "title": "Services",
+        "description": "Preventive medicine, surgery, dental care, grooming spa, boarding suites, and exotic pet medicine."
+      }
+    },
+    "serviceDetailBreadcrumb": {
+      "title": "Service Details",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "url": "/services"
+        },
+        {
+          "id": "current",
+          "label": "Service Details"
+        }
+      ],
+      "seo": {
+        "title": "Service Details",
+        "description": "Detailed overview, species coverage, duration, and inclusions for our veterinary and sanctuary services."
+      }
+    },
+    "veterinaryCareBreadcrumb": {
+      "title": "Veterinary Care",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Veterinary Care"
+        }
+      ],
+      "seo": {
+        "title": "Veterinary Care",
+        "description": "Comprehensive wellness exams, digital radiology, ultrasound, dentistry, and soft-tissue surgery."
+      }
+    },
+    "emergencyCareBreadcrumb": {
+      "title": "Emergency Care",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Emergency Care"
+        }
+      ],
+      "seo": {
+        "title": "Emergency Care",
+        "description": "Immediate veterinary stabilization, oxygen therapy, toxin management, and continuous ICU monitoring."
+      }
+    },
+    "groomingSpaBreadcrumb": {
+      "title": "Grooming & Spa",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Grooming & Spa"
+        }
+      ],
+      "seo": {
+        "title": "Grooming & Spa",
+        "description": "One-on-one low-stress baths, hydro-massage, breed styling, and dermatology coat therapy."
+      }
+    },
+    "petBoardingBreadcrumb": {
+      "title": "Boarding & Spa",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Boarding & Spa"
+        }
+      ],
+      "seo": {
+        "title": "Boarding & Spa",
+        "description": "Quiet sound-insulated canine suites, sunny cat sunrooms, live webcam check-ins, and vet supervision."
+      }
+    },
+    "petTrainingBreadcrumb": {
+      "title": "Pet Training",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Pet Training"
+        }
+      ],
+      "seo": {
+        "title": "Pet Training",
+        "description": "Force-free puppy socialization, leash manners, recall reliability, and veterinary-assisted anxiety care."
+      }
+    },
+    "nutritionPharmacyBreadcrumb": {
+      "title": "Nutrition & Pharmacy",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Nutrition & Pharmacy"
+        }
+      ],
+      "seo": {
+        "title": "Nutrition & Pharmacy",
+        "description": "Customized therapeutic meal plans, allergy diets, and compounded veterinary prescriptions."
+      }
+    },
+    "petAdoptionBreadcrumb": {
+      "title": "Adoption",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Adoption"
+        }
+      ],
+      "seo": {
+        "title": "Adoption",
+        "description": "Adopt fully vaccinated, microchipped, and behaviorally assessed dogs, cats, and small mammals."
+      }
+    },
+    "wellnessPlansBreadcrumb": {
+      "title": "Plans",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Plans"
+        }
+      ],
+      "seo": {
+        "title": "Plans",
+        "description": "Predictable monthly memberships covering unlimited exams, core vaccines, dental cleanings, and diagnostics."
+      }
+    },
+    "howItWorksBreadcrumb": {
+      "title": "How It Works",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "How It Works"
+        }
+      ],
+      "seo": {
+        "title": "How It Works",
+        "description": "From digital pre-visit stress profiling to warm pheromone suites and transparent post-visit care summaries."
+      }
+    },
+    "facilitiesBreadcrumb": {
+      "title": "Facilities",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Facilities"
+        }
+      ],
+      "seo": {
+        "title": "Facilities",
+        "description": "Species-separate waiting lounges, acoustic isolation wards, surgical theaters, and shaded garden play yards."
+      }
+    },
+    "caseDetailBreadcrumb": {
+      "title": "Adoption Details",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "adoption",
+          "label": "Adoption",
+          "url": "/adoption"
+        },
+        {
+          "id": "current",
+          "label": "Adoption Details"
+        }
+      ],
+      "seo": {
+        "title": "Adoption Details",
+        "description": "Detailed veterinary assessment, rescue rehabilitation, and adoption milestones."
+      }
+    },
+    "teamBreadcrumb": {
+      "title": "Team",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Team"
+        }
+      ],
+      "seo": {
+        "title": "Team",
+        "description": "Meet our board-certified doctors, fear-free technicians, certified master groomers, and behaviorists."
+      }
+    },
+    "galleryBreadcrumb": {
+      "title": "Gallery",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Gallery"
+        }
+      ],
+      "seo": {
+        "title": "Gallery",
+        "description": "Photos of our patients, spa transformations, quiet cat suites, and sunny garden courtyards."
+      }
+    },
+    "testimonialsBreadcrumb": {
+      "title": "Testimonials",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Testimonials"
+        }
+      ],
+      "seo": {
+        "title": "Testimonials",
+        "description": "Verified 5-star reviews from Portland dog, cat, rabbit, and avian families."
+      }
+    },
+    "serviceAreasBreadcrumb": {
+      "title": "Service Areas",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Service Areas"
+        }
+      ],
+      "seo": {
+        "title": "Service Areas",
+        "description": "Portland metro neighborhoods served by our hospital and mobile home-visit veterinary team."
+      }
+    },
+    "faqBreadcrumb": {
+      "title": "FAQ",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "FAQ"
+        }
+      ],
+      "seo": {
+        "title": "FAQ",
+        "description": "Answers on vaccinations, boarding requirements, emergency triage, grooming, and wellness plans."
+      }
+    },
+    "blogBreadcrumb": {
+      "title": "Journal",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Journal"
+        }
+      ],
+      "seo": {
+        "title": "Journal",
+        "description": "Evidence-based veterinary guides on pet nutrition, dental hygiene, senior mobility, and calm behavior."
+      }
+    },
+    "blogDetailBreadcrumb": {
+      "title": "Journal Details",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Journal",
+          "url": "/journal"
+        },
+        {
+          "id": "current",
+          "label": "Journal Details"
+        }
+      ],
+      "seo": {
+        "title": "Journal Article",
+        "description": "Practical advice written by Pawsen Veterinary & Pet Sanctuary doctors."
+      }
+    },
+    "bookAppointmentBreadcrumb": {
+      "title": "Book a Visit",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Book a Visit"
+        }
+      ],
+      "seo": {
+        "title": "Book a Visit",
+        "description": "Reserve a same-day veterinary checkup, grooming spa session, or overnight boarding suite."
+      }
+    },
+    "contactBreadcrumb": {
+      "title": "Contact",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Contact"
+        }
+      ],
+      "seo": {
+        "title": "Contact",
+        "description": "Call, email, or visit Pawsen Veterinary & Pet Sanctuary in Portland."
+      }
+    },
+    "careersBreadcrumb": {
+      "title": "Careers",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Careers"
+        }
+      ],
+      "seo": {
+        "title": "Careers",
+        "description": "Open veterinary, licensed technician, grooming stylist, and guest concierge roles at Pawsen."
+      }
+    },
+    "privacyBreadcrumb": {
+      "title": "Privacy Policy",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Privacy Policy"
+        }
+      ],
+      "seo": {
+        "title": "Privacy Policy",
+        "description": "How Pawsen protects pet parent contact details and veterinary medical records."
+      }
+    },
+    "termsBreadcrumb": {
+      "title": "Terms & Conditions",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Terms & Conditions"
+        }
+      ],
+      "seo": {
+        "title": "Terms & Conditions",
+        "description": "Appointment scheduling, boarding vaccination standards, and cancellation terms."
+      }
+    },
+    "sitemapBreadcrumb": {
+      "title": "Sitemap",
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "current",
+          "label": "Sitemap"
+        }
+      ],
+      "seo": {
+        "title": "Sitemap",
+        "description": "Browse all 29 pages across clinical medicine, spa, boarding, adoption, and client resources."
+      }
     },
     "Footer": {
-      "description": "Calm, evidence-led veterinary medicine paired with fear-free grooming, boutique boarding suites, and lifelong nutrition guidance.",
+      "description": "Fear-free veterinary medicine, botanical spa, and boarding suites in Portland.",
       "socialLabel": "Follow Pawsen Pet Wellness",
       "socialLinks": [
-        { "id": "ig", "icon": "PiInstagramLogo", "label": "Instagram", "url": "https://instagram.com" },
-        { "id": "fb", "icon": "PiFacebookLogo", "label": "Facebook", "url": "https://facebook.com" },
-        { "id": "yt", "icon": "PiYoutubeLogo", "label": "YouTube", "url": "https://youtube.com" },
-        { "id": "li", "icon": "PiLinkedinLogo", "label": "LinkedIn", "url": "https://linkedin.com" }
+        {
+          "id": "ig",
+          "icon": "PiInstagramLogo",
+          "label": "Instagram",
+          "url": "https://instagram.com"
+        },
+        {
+          "id": "fb",
+          "icon": "PiFacebookLogo",
+          "label": "Facebook",
+          "url": "https://facebook.com"
+        },
+        {
+          "id": "yt",
+          "icon": "PiYoutubeLogo",
+          "label": "YouTube",
+          "url": "https://youtube.com"
+        },
+        {
+          "id": "li",
+          "icon": "PiLinkedinLogo",
+          "label": "LinkedIn",
+          "url": "https://linkedin.com"
+        }
       ],
       "extraLinks": [
-        { "id": "veterinary-care", "label": "Veterinary Care", "url": "/veterinary-care" },
-        { "id": "emergency-care", "label": "24/7 Emergency", "url": "/emergency-care" },
-        { "id": "grooming-spa", "label": "Grooming & Spa", "url": "/grooming-spa" },
-        { "id": "pet-boarding", "label": "Pet Boarding", "url": "/pet-boarding" },
-        { "id": "pet-training", "label": "Pet Training", "url": "/pet-training" },
-        { "id": "nutrition-pharmacy", "label": "Nutrition & Pharmacy", "url": "/nutrition-pharmacy" },
-        { "id": "how-it-works", "label": "How It Works", "url": "/how-it-works" },
-        { "id": "facilities", "label": "Our Facilities", "url": "/facilities" },
-        { "id": "cases", "label": "Patient Cases", "url": "/cases" },
-        { "id": "team", "label": "Veterinary Team", "url": "/team" },
-        { "id": "gallery", "label": "Photo Gallery", "url": "/gallery" },
-        { "id": "testimonials", "label": "Pet Parent Reviews", "url": "/testimonials" },
-        { "id": "service-areas", "label": "Service Areas", "url": "/service-areas" },
-        { "id": "faq", "label": "FAQ", "url": "/faq" },
-        { "id": "careers", "label": "Careers", "url": "/careers" },
-        { "id": "privacy-policy", "label": "Privacy Policy", "url": "/privacy-policy" },
-        { "id": "terms-and-conditions", "label": "Terms & Policies", "url": "/terms-and-conditions" },
-        { "id": "sitemap", "label": "Site Directory", "url": "/sitemap" }
+        {
+          "id": "how-it-works",
+          "label": "How It Works",
+          "url": "/how-it-works"
+        },
+        {
+          "id": "team",
+          "label": "Team",
+          "url": "/team"
+        },
+        {
+          "id": "testimonials",
+          "label": "Testimonials",
+          "url": "/testimonials"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ",
+          "url": "/faq"
+        },
+        {
+          "id": "careers",
+          "label": "Careers",
+          "url": "/careers"
+        },
+        {
+          "id": "service-preventive",
+          "label": "Preventive Wellness",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "service-dental",
+          "label": "Dentistry & Surgery",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "service-grooming",
+          "label": "Grooming & Skin Spa",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "service-boarding",
+          "label": "Suites & Daycare",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "service-training",
+          "label": "Training & Behavior",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "service-exotic",
+          "label": "Exotic & Avian Care",
+          "url": "/services/service-details"
+        },
+        {
+          "id": "gallery",
+          "label": "Gallery",
+          "url": "/gallery"
+        }
       ],
       "linkGroups": [
         {
-          "id": "medical",
-          "title": "Clinical Care",
-          "linkIds": ["veterinary-care", "emergency-care", "services", "nutrition-pharmacy", "wellness-plans", "service-areas"]
-        },
-        {
-          "id": "sanctuary",
-          "title": "Sanctuary & Stay",
-          "linkIds": ["grooming-spa", "pet-boarding", "pet-training", "pet-adoption", "facilities", "gallery"]
+          "id": "quick-links",
+          "title": "Quick Links",
+          "linkIds": [
+            "home",
+            "about-us",
+            "services",
+            "wellness-plans",
+            "blog",
+            "contact-us"
+          ]
         },
         {
           "id": "practice",
-          "title": "About Pawsen",
-          "linkIds": ["about-us", "team", "cases", "how-it-works", "testimonials", "careers"]
+          "title": "Explore",
+          "linkIds": [
+            "how-it-works",
+            "testimonials",
+            "gallery",
+            "team",
+            "faq",
+            "careers"
+          ]
+        },
+        {
+          "id": "services-list",
+          "title": "Services",
+          "linkIds": [
+            "service-preventive",
+            "service-dental",
+            "service-grooming",
+            "service-boarding",
+            "service-training",
+            "service-exotic"
+          ]
         }
       ],
-      "contactTitle": "Visit & Urgent Line",
-      "contactIds": ["address", "phone", "email", "hours"],
-      "bottomLinks": [
-        { "id": "privacy", "label": "Privacy Policy", "url": "/privacy-policy" },
-        { "id": "terms", "label": "Terms & Vaccination Policy", "url": "/terms-and-conditions" },
-        { "id": "sitemap", "label": "All 29 Pages", "url": "/sitemap" }
+      "contactTitle": "Contact Us",
+      "contactIds": [
+        "address",
+        "phone",
+        "email"
       ],
-      "copyrightText": "© 2026 Pawsen Veterinary & Pet Sanctuary. All rights reserved."
-    },
-    "breadcrumbs": {
-      "about": {
-        "title": "A Calmer Standard of Pet Care",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "About Us" }],
-        "seo": { "title": "About Pawsen Sanctuary", "description": "Meet our Fear-Free certified veterinarians, modern hospital philosophy, and holistic care approach." }
-      },
-      "services": {
-        "title": "Veterinary, Spa & Boarding Services",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Services" }],
-        "seo": { "title": "Pet Services", "description": "Preventive medicine, surgery, dental care, grooming spa, boarding suites, and exotic pet medicine." }
-      },
-      "serviceDetail": {
-        "title": "Service Protocol & Care Details",
-        "paths": [
-          { "id": "home", "label": "Home", "url": "/" },
-          { "id": "services", "label": "Services", "url": "/services" },
-          { "id": "current", "label": "Details" }
-        ],
-        "seo": { "title": "Service Details", "description": "Detailed overview, species coverage, duration, and inclusions for our veterinary and sanctuary services." }
-      },
-      "veterinaryCare": {
-        "title": "Preventive & Diagnostic Veterinary Medicine",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Veterinary Care" }],
-        "seo": { "title": "Veterinary Care", "description": "Comprehensive wellness exams, digital radiology, ultrasound, dentistry, and soft-tissue surgery." }
-      },
-      "emergencyCare": {
-        "title": "24/7 Urgent & Critical Pet Triage",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Emergency Care" }],
-        "seo": { "title": "24/7 Emergency Vet Care", "description": "Immediate veterinary stabilization, oxygen therapy, toxin management, and continuous ICU monitoring." }
-      },
-      "groomingSpa": {
-        "title": "Fear-Free Grooming & Coat Therapy Spa",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Grooming & Spa" }],
-        "seo": { "title": "Pet Grooming Spa", "description": "One-on-one low-stress baths, hydro-massage, breed styling, and dermatology coat therapy." }
-      },
-      "petBoarding": {
-        "title": "Climate-Controlled Boarding Suites & Daycare",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Pet Boarding" }],
-        "seo": { "title": "Luxury Pet Boarding", "description": "Quiet sound-insulated canine suites, sunny cat sunrooms, live webcam check-ins, and vet supervision." }
-      },
-      "petTraining": {
-        "title": "Positive Behavioral & Puppy Training",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Pet Training" }],
-        "seo": { "title": "Pet Training", "description": "Force-free puppy socialization, leash manners, recall reliability, and veterinary-assisted anxiety care." }
-      },
-      "nutritionPharmacy": {
-        "title": "Clinical Pet Nutrition & In-House Pharmacy",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Nutrition & Pharmacy" }],
-        "seo": { "title": "Pet Nutrition & Pharmacy", "description": "Customized therapeutic meal plans, allergy diets, and compounded veterinary prescriptions." }
-      },
-      "petAdoption": {
-        "title": "Rescue Partnerships & Ethical Pet Adoption",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Pet Adoption" }],
-        "seo": { "title": "Pet Adoption", "description": "Adopt fully vaccinated, microchipped, and behaviorally assessed dogs, cats, and small mammals." }
-      },
-      "wellnessPlans": {
-        "title": "Annual & Monthly Preventive Wellness Plans",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Wellness Plans" }],
-        "seo": { "title": "Pet Wellness Plans", "description": "Predictable monthly memberships covering unlimited exams, core vaccines, dental cleanings, and diagnostics." }
-      },
-      "howItWorks": {
-        "title": "How a Fear-Free Visit Works",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "How It Works" }],
-        "seo": { "title": "How It Works", "description": "From digital pre-visit stress profiling to warm pheromone suites and transparent post-visit care summaries." }
-      },
-      "facilities": {
-        "title": "Inside Our Hospital & Pet Sanctuary",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Our Facilities" }],
-        "seo": { "title": "Facilities Tour", "description": "Species-separate waiting lounges, acoustic isolation wards, surgical theaters, and shaded garden play yards." }
-      },
-      "cases": {
-        "title": "Patient Recovery & Adoption Stories",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Patient Cases" }],
-        "seo": { "title": "Patient Case Studies", "description": "Real outcomes across orthopedic recovery, dental restoration, rescue rehabilitation, and dermatology care." }
-      },
-      "caseDetail": {
-        "title": "Patient Clinical Case Study",
-        "paths": [
-          { "id": "home", "label": "Home", "url": "/" },
-          { "id": "cases", "label": "Cases", "url": "/cases" },
-          { "id": "current", "label": "Story" }
-        ],
-        "seo": { "title": "Case Study Detail", "description": "Detailed veterinary assessment, treatment protocol, and recovery milestones." }
-      },
-      "team": {
-        "title": "Our Veterinarians & Care Specialists",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Team" }],
-        "seo": { "title": "Veterinary Team", "description": "Meet our board-certified doctors, fear-free technicians, certified master groomers, and behaviorists." }
-      },
-      "gallery": {
-        "title": "Life at Pawsen Sanctuary",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Gallery" }],
-        "seo": { "title": "Pet Gallery", "description": "Photos of our patients, spa transformations, quiet cat suites, and sunny garden courtyards." }
-      },
-      "testimonials": {
-        "title": "Stories from Loving Pet Parents",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Reviews" }],
-        "seo": { "title": "Pet Parent Testimonials", "description": "Verified 5-star reviews from Portland dog, cat, rabbit, and avian families." }
-      },
-      "serviceAreas": {
-        "title": "Neighborhoods & Home-Visit Zones",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Service Areas" }],
-        "seo": { "title": "Service Areas", "description": "Portland metro neighborhoods served by our hospital and mobile home-visit veterinary team." }
-      },
-      "faq": {
-        "title": "Frequently Asked Questions",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "FAQ" }],
-        "seo": { "title": "FAQ", "description": "Answers on vaccinations, boarding requirements, emergency triage, grooming, and wellness plans." }
-      },
-      "blog": {
-        "title": "Pawsen Pet Health & Wellness Journal",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Journal" }],
-        "seo": { "title": "Pet Care Journal", "description": "Evidence-based veterinary guides on pet nutrition, dental hygiene, senior mobility, and calm behavior." }
-      },
-      "blogDetail": {
-        "title": "Veterinary Journal Article",
-        "paths": [
-          { "id": "home", "label": "Home", "url": "/" },
-          { "id": "blog", "label": "Journal", "url": "/blog" },
-          { "id": "current", "label": "Article" }
-        ],
-        "seo": { "title": "Journal Article", "description": "Practical advice written by Pawsen Veterinary & Pet Sanctuary doctors." }
-      },
-      "bookAppointment": {
-        "title": "Schedule a Visit, Spa or Suite",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Book Appointment" }],
-        "seo": { "title": "Book Appointment", "description": "Reserve a same-day veterinary checkup, grooming spa session, or overnight boarding suite." }
-      },
-      "contact": {
-        "title": "Reach Our Care Concierge Team",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Contact Us" }],
-        "seo": { "title": "Contact Us", "description": "Call, email, or visit Pawsen Veterinary & Pet Sanctuary in Portland." }
-      },
-      "careers": {
-        "title": "Careers in Compassionate Animal Care",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Careers" }],
-        "seo": { "title": "Careers", "description": "Open veterinary, licensed technician, grooming stylist, and guest concierge roles at Pawsen." }
-      },
-      "privacy": {
-        "title": "Privacy & Medical Records Policy",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Privacy Policy" }],
-        "seo": { "title": "Privacy Policy", "description": "How Pawsen protects pet parent contact details and veterinary medical records." }
-      },
-      "terms": {
-        "title": "Care Terms & Vaccination Guidelines",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Terms & Conditions" }],
-        "seo": { "title": "Terms & Conditions", "description": "Appointment scheduling, boarding vaccination standards, and cancellation terms." }
-      },
-      "sitemap": {
-        "title": "Complete Sanctuary Site Directory",
-        "paths": [{ "id": "home", "label": "Home", "url": "/" }, { "id": "current", "label": "Site Directory" }],
-        "seo": { "title": "Site Directory", "description": "Browse all 29 pages across clinical medicine, spa, boarding, adoption, and client resources." }
+      "bottomLinks": [
+        {
+          "id": "privacy",
+          "label": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "id": "terms",
+          "label": "Terms & Conditions",
+          "url": "/terms-and-conditions"
+        },
+        {
+          "id": "sitemap",
+          "label": "Sitemap",
+          "url": "/sitemap"
+        }
+      ],
+      "copyrightText": "© 2026 Pawsen Veterinary & Pet Sanctuary. All rights reserved.",
+      "poweredBy": {
+        "prefix": "Powered by",
+        "label": "Lestow",
+        "url": "https://lestow.com"
       }
-    },
-    "notFound": {
-      "code": "404",
-      "label": "Page Not Found",
-      "title": "This trail wandered off the leash",
-      "text": "The page you are looking for may have moved or been retired. Return home or book directly with our care concierge.",
-      "buttonText": "Return Home",
-      "buttonUrl": "/",
-      "image": "/images/common/cta-garden-dog.jpg",
-      "imageAlt": "Smiling Australian Shepherd waiting in the sunlit sanctuary courtyard"
     }
   },
   "categories": {
@@ -288,26 +739,71 @@
               "openMenuLabel": "Open navigation menu",
               "closeMenuLabel": "Close navigation menu",
               "navLinks": [
-                { "id": "home", "label": "Home", "url": "/" },
-                { "id": "about-us", "label": "About", "url": "/about-us" },
-                { "id": "services", "label": "Services", "url": "/services" },
-                { "id": "pet-boarding", "label": "Boarding & Spa", "url": "/pet-boarding" },
-                { "id": "wellness-plans", "label": "Plans", "url": "/wellness-plans" },
-                { "id": "pet-adoption", "label": "Adoption", "url": "/pet-adoption" },
-                { "id": "blog", "label": "Journal", "url": "/blog" },
-                { "id": "contact-us", "label": "Contact", "url": "/contact-us" }
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "id": "about-us",
+                  "label": "About",
+                  "url": "/about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "/services"
+                },
+                {
+                  "id": "pet-boarding",
+                  "label": "Boarding & Spa",
+                  "url": "/boarding-spa"
+                },
+                {
+                  "id": "wellness-plans",
+                  "label": "Plans",
+                  "url": "/plans"
+                },
+                {
+                  "id": "pet-adoption",
+                  "label": "Adoption",
+                  "url": "/adoption"
+                },
+                {
+                  "id": "blog",
+                  "label": "Journal",
+                  "url": "/journal"
+                },
+                {
+                  "id": "contact-us",
+                  "label": "Contact",
+                  "url": "/contact"
+                }
               ],
               "buttonText": "Book a Visit",
-              "buttonUrl": "/book-appointment",
+              "buttonUrl": "/book-a-visit",
               "topBar": {
                 "items": [
-                  { "id": "loc", "icon": "PiMapPin", "text": "742 NW Alderbrook Lane, Portland" },
-                  { "id": "tel", "icon": "PiPhoneCall", "text": "+1 (503) 555-0194", "url": "tel:+15035550194" },
-                  { "id": "hrs", "icon": "PiClock", "text": "Mon–Sat 7:30 AM – 8:00 PM" }
+                  {
+                    "id": "loc",
+                    "icon": "PiMapPin",
+                    "text": "1234 Maple Avenue, Austin, TX"
+                  },
+                  {
+                    "id": "tel",
+                    "icon": "PiPhoneCall",
+                    "text": "+1 0000000000",
+                    "url": "tel:+10000000000"
+                  },
+                  {
+                    "id": "hrs",
+                    "icon": "PiClock",
+                    "text": "Mon–Sat 7:30 AM – 8:00 PM"
+                  }
                 ],
                 "urgentText": "24/7 Urgent Vet Triage",
                 "urgentIcon": "PiSiren",
-                "urgentUrl": "/emergency-care"
+                "urgentUrl": "/book-a-visit"
               }
             }
           }
@@ -319,12 +815,33 @@
               "previousLabel": "Previous showcase",
               "nextLabel": "Next showcase",
               "showLabel": "Show slide {number}",
-              "primaryButton": { "text": "Book Appointment", "url": "/book-appointment" },
-              "secondaryButton": { "text": "24/7 Urgent Triage", "url": "/emergency-care" },
+              "primaryButton": {
+                "text": "Book Appointment",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Explore Services",
+                "url": "/services"
+              },
               "trustItems": [
-                { "id": "t1", "icon": "PiStarFill", "value": "4.9 / 5", "label": "1,840+ verified pet parent reviews" },
-                { "id": "t2", "icon": "PiStethoscope", "value": "14 Vets", "label": "Doctors, surgeons & exotic specialists" },
-                { "id": "t3", "icon": "PiCalendarCheck", "value": "Same-Day", "label": "Urgent & diagnostic exam openings" }
+                {
+                  "id": "t1",
+                  "icon": "PiStarFill",
+                  "value": "4.9 / 5",
+                  "label": "1,840+ verified pet parent reviews"
+                },
+                {
+                  "id": "t2",
+                  "icon": "PiStethoscope",
+                  "value": "14 Vets",
+                  "label": "Doctors, surgeons & exotic specialists"
+                },
+                {
+                  "id": "t3",
+                  "icon": "PiCalendarCheck",
+                  "value": "Same-Day",
+                  "label": "Urgent & diagnostic exam openings"
+                }
               ],
               "slides": [
                 {
@@ -332,27 +849,27 @@
                   "tag": "Fear-Free Veterinary Hospital",
                   "image": "/images/hero/hero-vet-exam.jpg",
                   "imageAlt": "Veterinarian gently examining a Golden Retriever on a warm oak clinic table",
-                  "title": "Veterinary care built around",
-                  "titleHighlight": "calm trust & science",
-                  "text": "Unhurried 40-minute appointments, species-separate lounges, and in-house diagnostics so your companion feels safe from nose to tail."
+                  "title": "Calm veterinary care",
+                  "titleHighlight": "built on warm trust",
+                  "text": "Unhurried 40-minute exams, quiet lounges, and on-site diagnostics built around calm care."
                 },
                 {
                   "id": "spa",
                   "tag": "Organic Hydro-Bath & Grooming Spa",
                   "image": "/images/hero/hero-grooming-spa.jpg",
                   "imageAlt": "Cavalier King Charles Spaniel wrapped in an oatmeal towel in a sunlit grooming spa",
-                  "title": "Restorative grooming spa",
+                  "title": "Gentle grooming spa",
                   "titleHighlight": "with zero cage drying",
-                  "text": "One-on-one botanical coat therapy, warm micro-bubble baths, and quiet hand-drying tailored for sensitive skin and nervous coats."
+                  "text": "One-on-one botanical coat therapy, micro-bubble baths, and quiet hand-drying for soft skin."
                 },
                 {
                   "id": "stay",
                   "tag": "Boutique Suites & Garden Play",
                   "image": "/images/hero/hero-cat-boarding.jpg",
                   "imageAlt": "British Shorthair cat relaxing on cream cushions inside a sunlit luxury timber suite",
-                  "title": "Sound-insulated suites",
-                  "titleHighlight": "with vet supervision",
-                  "text": "Climate-controlled canine rooms, sunlit multi-level cat sunrooms, live check-in updates, and on-site medical oversight every night."
+                  "title": "Quiet luxury suites",
+                  "titleHighlight": "with 24/7 vet care",
+                  "text": "Climate-controlled dog rooms, sunlit cat suites, photo updates, and on-site veterinary care."
                 }
               ]
             }
@@ -363,28 +880,37 @@
             "PawsenAboutUs1": {
               "id": "about",
               "label": "Our Sanctuary Philosophy",
-              "title": "Where clinical precision meets",
+              "title": "Clinical precision,",
               "titleHighlight": "gentle companionship",
-              "text": "Pawsen was founded to replace cold, hurried clinic visits with warm architectural spaces, quiet acoustic design, and deeply personal veterinary continuity.",
+              "text": "Pawsen was founded to replace cold, hurried clinic visits with warm architectural spaces, quiet acoustic design,.",
               "primaryImage": "/images/about/clinic-lounge.jpg",
               "primaryImageAlt": "Sunlit modern veterinary reception lounge with oak seating and Australian Shepherd",
               "secondaryImage": "/images/about/vet-kitten-portrait.jpg",
               "secondaryImageAlt": "Smiling veterinarian holding an orange tabby kitten near his shoulder",
-              "badge": { "value": "18+ Yrs", "label": "AAHA Excellence" },
+              "badge": {
+                "value": "18+ Yrs",
+                "label": "AAHA Excellence"
+              },
               "features": [
-                { "id": "f1", "icon": "PiHeart", "title": "Species-Separate Wings", "text": "Dedicated dog, cat, and exotic wings keep scents and sounds calm." },
-                { "id": "f2", "icon": "PiFirstAidKit", "title": "In-House Lab & Imaging", "text": "Same-hour blood panels, digital X-ray, and abdominal ultrasound." },
-                { "id": "f3", "icon": "PiBathtub", "title": "Zero-Stress Spa & Stay", "text": "Botanical grooming and suite boarding integrated with vet records." },
-                { "id": "f4", "icon": "PiShieldCheck", "title": "Radical Price Clarity", "text": "Written care estimates before any test or procedure begins." }
+                {
+                  "id": "f1",
+                  "icon": "PiHeart",
+                  "title": "Species-Separate Wings",
+                  "text": "Dedicated dog, cat, and exotic wings keep scents and sounds calm."
+                },
+                {
+                  "id": "f2",
+                  "icon": "PiFirstAidKit",
+                  "title": "In-House Lab & Imaging",
+                  "text": "Same-hour blood panels, digital X-ray, and abdominal ultrasound."
+                }
               ],
               "points": [
                 "AAHA Accredited Hospital",
-                "Fear-Free Certified Staff",
-                "24/7 Doctor On-Call Triage",
-                "Direct Insurance Filing"
+                "Fear-Free Certified Staff"
               ],
               "buttonText": "Meet Our Sanctuary",
-              "buttonUrl": "/about-us",
+              "buttonUrl": "/about",
               "founder": {
                 "initials": "CM",
                 "name": "Dr. Claire Mercer, DVM",
@@ -398,208 +924,187 @@
             "PawsenServices1": {
               "id": "services",
               "label": "Integrated Pet Care",
-              "title": "Every stage of life under",
+              "title": "Every life stage under",
               "titleHighlight": "one calm roof",
-              "text": "From annual nose-to-tail checkups and dental prophylaxis to luxury spa days and post-surgical rehabilitation.",
+              "text": "From annual nose-to-tail checkups and dental care to spa days and surgical recovery.",
               "allLabel": "All Services",
               "detailsText": "View Care Details",
               "bookText": "Book This Service",
+              "bookUrl": "/book-a-visit",
+              "viewAllText": "All Services",
+              "viewAllUrl": "/services",
+              "relatedLabel": "Explore More Care",
+              "relatedTitle": "Complementary",
+              "relatedTitleHighlight": "Services",
+              "inclusionsTitle": "What Is Included",
+              "summaryTitle": "Service Summary",
+              "durationLabel": "Duration",
+              "feeLabel": "Fee Range",
+              "speciesLabel": "Species",
               "categories": [
-                { "id": "medical", "label": "Medical & Dental" },
-                { "id": "wellness", "label": "Spa & Boarding" },
-                { "id": "specialty", "label": "Training & Exotics" }
+                {
+                  "id": "medical",
+                  "label": "Medical & Dental"
+                },
+                {
+                  "id": "wellness",
+                  "label": "Spa & Boarding"
+                },
+                {
+                  "id": "specialty",
+                  "label": "Training & Exotics"
+                }
               ],
               "items": [
                 {
                   "id": "preventive-medicine",
-                  "slug": "preventive-medicine",
+                  "slug": "service-details",
                   "category": "medical",
                   "icon": "PiStethoscope",
                   "image": "/images/hero/hero-vet-exam.jpg",
                   "imageAlt": "Veterinarian conducting a gentle nose-to-tail exam on a Golden Retriever",
                   "title": "Preventive Wellness & Vaccines",
-                  "summary": "40-minute annual checkups, titer-guided immunizations, parasite screening, and senior baseline panels.",
+                  "summary": "40-minute checkups, tailored vaccines, parasite screening, and senior baseline panels.",
                   "duration": "40 Mins",
                   "priceRange": "From $85",
-                  "url": "/services/preventive-medicine",
-                  "species": ["Dogs", "Cats"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Dogs",
+                    "Cats"
+                  ],
                   "overview": [
-                    "Every wellness appointment begins in a pheromone-diffused consultation room with low-slip oak benches and warm treats suited to your pet's diet.",
-                    "Our doctors review heart, lung, joint mobility, oral health, nutrition, and lifestyle risks before recommending only the vaccines and screenings your pet genuinely needs."
+                    "Every wellness visit begins in a calm, pheromone-diffused suite where our doctors review nutrition, mobility, and lifestyle risks before recommending only what your pet needs."
                   ],
                   "inclusions": [
                     "40-minute nose-to-tail physician exam",
                     "Tailored lifestyle vaccination & titer plan",
-                    "Parasite, heartworm & tick screening",
-                    "Written digital wellness & nutrition report"
+                    "Parasite, heartworm & tick screening"
                   ]
                 },
                 {
                   "id": "dental-surgery",
-                  "slug": "dental-surgery",
+                  "slug": "service-details",
                   "category": "medical",
                   "icon": "PiFirstAid",
                   "image": "/images/services/dental-care.jpg",
                   "imageAlt": "Modern veterinary dental suite and gentle surgical monitoring equipment",
-                  "title": "Digital Dentistry & Soft-Tissue Surgery",
-                  "summary": "Full-mouth dental radiography, ultrasonic scaling, laser therapy, and dedicated anesthesia nurses.",
+                  "title": "Digital Dentistry & Surgery",
+                  "summary": "Full-mouth dental X-rays, ultrasonic scaling, laser therapy, and dedicated monitoring.",
                   "duration": "Half Day",
                   "priceRange": "From $320",
-                  "url": "/services/dental-surgery",
-                  "species": ["Dogs", "Cats"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Dogs",
+                    "Cats"
+                  ],
                   "overview": [
-                    "Over 70% of pets develop hidden periodontal disease beneath the gumline by age three. We perform full-mouth digital dental X-rays on every cleaning.",
-                    "Each surgical patient has a dedicated licensed veterinary nurse monitoring ECG, capnography, blood pressure, and warm-air body temperature from induction through awake cuddles."
+                    "We perform full-mouth digital dental X-rays with every cleaning while a dedicated licensed nurse monitors heart rhythm, blood pressure, and body warmth throughout."
                   ],
                   "inclusions": [
                     "Pre-anesthetic blood chemistry & ECG screen",
                     "Full-mouth digital dental radiographs",
-                    "Ultrasonic scaling, polishing & pain control",
-                    "Warm recovery suite with text photo updates"
-                  ]
-                },
-                {
-                  "id": "diagnostics-imaging",
-                  "slug": "diagnostics-imaging",
-                  "category": "medical",
-                  "icon": "PiHeartbeat",
-                  "image": "/images/services/diagnostics-lab.jpg",
-                  "imageAlt": "Veterinary diagnostic imaging and gentle ultrasound checkup",
-                  "title": "In-House Lab, X-Ray & Ultrasound",
-                  "summary": "Rapid 15-minute hematology, board-reviewed digital radiography, and calm sedated-free ultrasound.",
-                  "duration": "30–60 Mins",
-                  "priceRange": "From $145",
-                  "url": "/services/diagnostics-imaging",
-                  "species": ["Dogs", "Cats", "Exotics"],
-                  "overview": [
-                    "When your pet isn't feeling well, waiting days for outside lab faxes adds needless anxiety. Our on-site reference lab delivers CBC, chemistry, urinalysis, and cytology in minutes.",
-                    "Padded positioning troughs and fear-free handling let us capture crystal-clear radiographs and echocardiograms calmly."
-                  ],
-                  "inclusions": [
-                    "15-minute in-house blood & urinalysis panels",
-                    "Low-dose high-definition digital X-rays",
-                    "Targeted abdominal & cardiac ultrasound",
-                    "Specialist radiologist tele-review within 2 hours"
+                    "Ultrasonic scaling, polishing & pain control"
                   ]
                 },
                 {
                   "id": "grooming-spa",
-                  "slug": "grooming-spa",
+                  "slug": "service-details",
                   "category": "wellness",
                   "icon": "PiBathtub",
                   "image": "/images/hero/hero-grooming-spa.jpg",
                   "imageAlt": "Cavalier King Charles Spaniel wrapped in an oatmeal towel in grooming spa",
                   "title": "Fear-Free Grooming & Skin Spa",
-                  "summary": "Hypoallergenic botanical shampoos, micro-bubble hydro-baths, nail dremeling, and quiet hand-drying.",
+                  "summary": "Botanical shampoos, micro-bubble hydro-baths, nail trimming, and quiet hand-drying.",
                   "duration": "90–120 Mins",
                   "priceRange": "From $95",
-                  "url": "/services/grooming-spa",
-                  "species": ["Dogs", "Cats"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Dogs",
+                    "Cats"
+                  ],
                   "overview": [
-                    "Our spa operates strictly by appointment with zero holding kennels and zero heated cage dryers. Each stylist works one-on-one with your dog or cat from bath to brush-out.",
-                    "Because our groomers collaborate directly with our veterinary dermatology team, medicated oatmeal and chlorhexidine soaks are seamlessly integrated for allergy-prone pets."
+                    "Our appointment-only spa uses zero holding cages or heated dryers, pairing one-on-one stylists with soothing botanical soaks designed alongside our dermatology team."
                   ],
                   "inclusions": [
                     "Warm micro-bubble botanical coat bath",
                     "Quiet velocity & hand-towel blow dry",
-                    "Ear cleansing, sanitary & paw pad trim",
-                    "Vet-grade soothing skin & coat balm"
+                    "Ear cleansing, sanitary & paw pad trim"
                   ]
                 },
                 {
                   "id": "luxury-boarding",
-                  "slug": "luxury-boarding",
+                  "slug": "service-details",
                   "category": "wellness",
                   "icon": "PiHouseLine",
                   "image": "/images/hero/hero-cat-boarding.jpg",
                   "imageAlt": "British Shorthair cat lounging inside a sunlit boutique timber suite",
-                  "title": "Boutique Suites & Supervised Daycare",
-                  "summary": "Acoustic glass-front suites, organic orthopedic beds, courtyard play sessions, and 24/7 vet access.",
+                  "title": "Boutique Suites & Daycare",
+                  "summary": "Acoustic glass-front suites, orthopedic bedding, play sessions, and 24/7 vet support.",
                   "duration": "Day / Night",
                   "priceRange": "From $75/nt",
-                  "url": "/services/luxury-boarding",
-                  "species": ["Dogs", "Cats"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Dogs",
+                    "Cats"
+                  ],
                   "overview": [
-                    "Designed like a quiet boutique hotel rather than a loud kennel, our canine and feline wings are acoustically isolated with hospital-grade HEPA fresh-air exchange.",
-                    "Guests enjoy three tailored courtyard play or cuddle sessions daily, custom meal prep, and evening photo journals sent directly to your phone."
+                    "Designed like a quiet boutique retreat, our sound-isolated dog and cat wings provide daily photo journals, custom meals, and direct access to on-site nurses."
                   ],
                   "inclusions": [
                     "Private radiant-heated suite & memory-foam bed",
                     "3 supervised courtyard play or enrichment sessions",
-                    "Custom diet & medication administration",
-                    "Daily evening report card with photos"
+                    "Custom diet & medication administration"
                   ]
                 },
                 {
                   "id": "behavioral-training",
-                  "slug": "behavioral-training",
+                  "slug": "service-details",
                   "category": "specialty",
                   "icon": "PiBone",
                   "image": "/images/services/puppy-training.jpg",
                   "imageAlt": "Happy puppy learning positive reinforcement cues with a certified trainer",
-                  "title": "Positive Training & Behavior Care",
-                  "summary": "Puppy kindergarten, leash manners, separation anxiety coaching, and cooperative vet handling.",
+                  "title": "Positive Training & Behavior",
+                  "summary": "Puppy classes, leash manners, separation coaching, and calm vet handling sessions.",
                   "duration": "60 Mins",
                   "priceRange": "From $110",
-                  "url": "/services/behavioral-training",
-                  "species": ["Dogs", "Puppies"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Dogs",
+                    "Puppies"
+                  ],
                   "overview": [
-                    "Our certified force-free trainers partner with our veterinarians so behavioral challenges—from leash reactivity to storm phobias—are addressed compassionately and medically.",
-                    "Small 4-dog puppy classes run in sanitized indoor courts alongside private one-on-one home or studio sessions."
+                    "Certified force-free trainers partner with our veterinary team to resolve leash reactivity, puppy manners, and storm anxiety using reward-based coaching."
                   ],
                   "inclusions": [
                     "Force-free reward-based curriculum",
                     "Cooperative nail & exam desensitization",
-                    "Private video homework & progress tracking",
-                    "Direct vet coordination for anxiety support"
+                    "Private video homework & progress tracking"
                   ]
                 },
                 {
                   "id": "exotic-avian-care",
-                  "slug": "exotic-avian-care",
+                  "slug": "service-details",
                   "category": "specialty",
                   "icon": "PiRabbit",
                   "image": "/images/services/exotic-pets.jpg",
                   "imageAlt": "Gentle exotic veterinarian checking a lop-eared bunny in a quiet consultation room",
-                  "title": "Rabbit, Avian & Exotic Medicine",
-                  "summary": "Specialized wellness, dental trimming, wing/beak care, and habitat nutrition for small companions.",
+                  "title": "Rabbit, Avian & Exotic Care",
+                  "summary": "Specialized wellness, dental trimming, wing and beak care, and habitat nutrition plans.",
                   "duration": "45 Mins",
                   "priceRange": "From $95",
-                  "url": "/services/exotic-avian-care",
-                  "species": ["Rabbits", "Birds", "Reptiles"],
+                  "url": "/services/service-details",
+                  "species": [
+                    "Rabbits",
+                    "Birds",
+                    "Reptiles"
+                  ],
                   "overview": [
-                    "Small mammals, birds, and reptiles mask illness instinctively and require specialized anesthesia and housing. Our dedicated quiet wing keeps predators and barking out of earshot.",
-                    "Dr. Priya Nair leads our exotic service with tailored herbivore dentistry, avian wellness panels, and enclosure humidity/diet consultations."
+                    "Small mammals, birds, and reptiles receive predator-free exam rooms, tailored habitat guidance, and specialized exotic anesthesia from experienced doctors."
                   ],
                   "inclusions": [
                     "Predator-free quiet examination suite",
                     "Molar trimming, beak & nail grooming",
-                    "Species-specific blood & fecal testing",
-                    "Habitat, lighting & foraging nutrition review"
-                  ]
-                },
-                {
-                  "id": "nutrition-pharmacy",
-                  "slug": "nutrition-pharmacy",
-                  "category": "medical",
-                  "icon": "PiLeaf",
-                  "image": "/images/services/nutrition-bowl.jpg",
-                  "imageAlt": "Fresh balanced pet nutrition bowl with salmon, pumpkin, and supplements",
-                  "title": "Clinical Nutrition & Pharmacy",
-                  "summary": "Renal, allergy, and weight-management meal formulation plus same-day compounded prescriptions.",
-                  "duration": "30 Mins",
-                  "priceRange": "From $65",
-                  "url": "/services/nutrition-pharmacy",
-                  "species": ["Dogs", "Cats", "Exotics"],
-                  "overview": [
-                    "Nutrition is daily medicine. Whether balancing a home-cooked diet, managing inflammatory bowel disease, or helping a senior dog reach lean joint-friendly weight, we build precise caloric plans.",
-                    "Our licensed in-house pharmacy stocks therapeutic diets and chicken- or tuna-flavored compounded liquids so dosing is effortless."
-                  ],
-                  "inclusions": [
-                    "Caloric & macronutrient diet formulation",
-                    "Food-allergy elimination trial guidance",
-                    "Flavored custom-compounded medications",
-                    "Auto-refill home delivery across Portland"
+                    "Species-specific blood & fecal testing"
                   ]
                 }
               ]
@@ -610,9 +1115,9 @@
           "variants": {
             "PawsenBeforeAfter1": {
               "label": "Coat & Comfort Restoration",
-              "title": "Gentle grooming that restores",
-              "titleHighlight": "comfort & coat health",
-              "text": "Drag the handle to compare a tangled, overgrown double coat before our 90-minute botanical micro-bubble bath and scissor finish.",
+              "title": "Gentle spa care for",
+              "titleHighlight": "healthy coats",
+              "text": "Drag the handle to compare a tangled, overgrown double coat before our 90-minute botanical micro-bubble.",
               "beforeLabel": "Arrival",
               "afterLabel": "After Spa",
               "beforeImage": "/images/compare/grooming-before.jpg",
@@ -622,9 +1127,21 @@
               "sliderLabel": "Compare before and after grooming",
               "caption": "Zero cage dryers • Organic oat & chamomile wash • Low-decibel hand drying",
               "metrics": [
-                { "id": "m1", "label": "Session Length", "value": "90 min" },
-                { "id": "m2", "label": "Cage Drying", "value": "0%" },
-                { "id": "m3", "label": "Skin Soothing", "value": "pH 6.8" }
+                {
+                  "id": "m1",
+                  "label": "Session Length",
+                  "value": "90 min"
+                },
+                {
+                  "id": "m2",
+                  "label": "Cage Drying",
+                  "value": "0%"
+                },
+                {
+                  "id": "m3",
+                  "label": "Skin Soothing",
+                  "value": "pH 6.8"
+                }
               ]
             }
           }
@@ -633,10 +1150,34 @@
           "variants": {
             "PawsenStats1": {
               "items": [
-                { "id": "s1", "value": 14800, "suffix": "+", "label": "Pets Cared For", "text": "Across medicine, dental, spa & stay" },
-                { "id": "s2", "value": 98, "suffix": "%", "label": "Low-Stress Score", "text": "Rated calm by returning pet parents" },
-                { "id": "s3", "value": 15, "suffix": "m", "label": "In-House Lab Turnaround", "text": "Same-visit blood & diagnostic clarity" },
-                { "id": "s4", "value": 24, "suffix": "/7", "label": "Triage Nurse Support", "text": "Direct phone & urgent stabilization" }
+                {
+                  "id": "s1",
+                  "value": 14800,
+                  "suffix": "+",
+                  "label": "Pets Cared For",
+                  "text": "Medicine, dental, spa & boarding"
+                },
+                {
+                  "id": "s2",
+                  "value": 98,
+                  "suffix": "%",
+                  "label": "Low-Stress Score",
+                  "text": "Rated calm by returning families"
+                },
+                {
+                  "id": "s3",
+                  "value": 15,
+                  "suffix": "m",
+                  "label": "Lab Turnaround",
+                  "text": "Same-visit blood & X-ray results"
+                },
+                {
+                  "id": "s4",
+                  "value": 24,
+                  "suffix": "/7",
+                  "label": "Nurse Support",
+                  "text": "Direct phone & urgent triage care"
+                }
               ]
             }
           }
@@ -645,14 +1186,38 @@
           "variants": {
             "PawsenProcess1": {
               "label": "Designed Around Your Pet",
-              "title": "Four calm steps from check-in",
+              "title": "Four calm steps",
               "titleHighlight": "to wagging tails",
-              "text": "Every detail of our workflow removes waiting-room friction and gives you unhurried time with your care team.",
+              "text": "Every detail removes waiting-room stress and gives you unhurried time with your care team.",
               "steps": [
-                { "id": "p1", "step": "01", "icon": "PiCalendarCheck", "title": "Pre-Visit Comfort Profile", "text": "Share favorite treats, triggers, and prior records online before arriving." },
-                { "id": "p2", "step": "02", "icon": "PiDoorOpen", "title": "Direct Suite Escort", "text": "Skip crowded lobbies—walk straight into a warm pheromone-diffused suite." },
-                { "id": "p3", "step": "03", "icon": "PiStethoscope", "title": "Unhurried 40-Min Exam", "text": "Doctor, technician, or stylist works at your pet's pace with transparent pricing." },
-                { "id": "p4", "step": "04", "icon": "PiFileText", "title": "Digital Care Roadmap", "text": "Leave with clear discharge notes, lab results, and direct messaging access." }
+                {
+                  "id": "p1",
+                  "step": "01",
+                  "icon": "PiCalendarCheck",
+                  "title": "Pre-Visit Comfort Profile",
+                  "text": "Share favorite treats, triggers, and prior records online before arriving."
+                },
+                {
+                  "id": "p2",
+                  "step": "02",
+                  "icon": "PiDoorOpen",
+                  "title": "Direct Suite Escort",
+                  "text": "Skip crowded lobbies and walk straight into a warm pheromone-diffused room."
+                },
+                {
+                  "id": "p3",
+                  "step": "03",
+                  "icon": "PiStethoscope",
+                  "title": "Unhurried 40-Min Exam",
+                  "text": "Your doctor or stylist works at your pet's pace with clear, calm guidance."
+                },
+                {
+                  "id": "p4",
+                  "step": "04",
+                  "icon": "PiClipboardText",
+                  "title": "Digital Care Roadmap",
+                  "text": "Receive clear written summaries, prescriptions, and care reminders online."
+                }
               ]
             }
           }
@@ -662,8 +1227,8 @@
             "PawsenPlans1": {
               "label": "Preventive Memberships",
               "title": "Simple plans for",
-              "titleHighlight": "year-round peace of mind",
-              "text": "Spread routine exams, vaccines, and diagnostic screenings into predictable payments with priority same-day scheduling.",
+              "titleHighlight": "year-round care",
+              "text": "Spread routine exams, vaccines, and screenings into predictable payments with priority access.",
               "currency": "$",
               "monthlyLabel": "Monthly",
               "yearlyLabel": "Annual",
@@ -671,7 +1236,7 @@
               "yearlyPeriod": "/ year",
               "saveLabel": "Save 15%",
               "popularLabel": "Most Popular",
-              "note": "No hidden enrollment fees • Pause or adjust anytime between puppies, adults, and seniors.",
+              "note": "No hidden enrollment fees • Pause or adjust anytime.",
               "plans": [
                 {
                   "id": "essential",
@@ -684,11 +1249,10 @@
                   "features": [
                     "Unlimited doctor wellness exams",
                     "Core annual vaccinations & titers",
-                    "Annual blood & parasite screening",
-                    "24/7 nurse triage chat & phone"
+                    "Annual blood & parasite screening"
                   ],
                   "buttonText": "Choose Essential",
-                  "buttonUrl": "/book-appointment"
+                  "buttonUrl": "/book-a-visit"
                 },
                 {
                   "id": "complete",
@@ -702,11 +1266,10 @@
                   "features": [
                     "Everything in Essential Wellness",
                     "Annual ultrasonic dental & X-rays",
-                    "2 fear-free hydro-bath spa sessions",
-                    "15% off boarding suites & pharmacy"
+                    "2 fear-free hydro-bath spa sessions"
                   ],
                   "buttonText": "Choose Complete Care",
-                  "buttonUrl": "/book-appointment"
+                  "buttonUrl": "/book-a-visit"
                 },
                 {
                   "id": "sanctuary",
@@ -719,11 +1282,10 @@
                   "features": [
                     "Coverage for two dogs or cats",
                     "Bi-annual senior lab & joint imaging",
-                    "2 complimentary boarding nights/year",
-                    "Priority home-visit vet access"
+                    "2 complimentary boarding nights/year"
                   ],
                   "buttonText": "Choose Sanctuary",
-                  "buttonUrl": "/book-appointment"
+                  "buttonUrl": "/book-a-visit"
                 }
               ]
             }
@@ -733,147 +1295,101 @@
           "variants": {
             "PawsenCases1": {
               "label": "Clinical & Rescue Outcomes",
-              "title": "Real recovery stories from",
-              "titleHighlight": "our treatment suites",
-              "text": "Explore how integrated diagnostics, gentle rehabilitation, and patient foster care change animal lives.",
+              "title": "Real recovery stories",
+              "titleHighlight": "from our suites",
+              "text": "Explore how integrated diagnostics, gentle rehabilitation, and patient foster care change animal.",
               "allLabel": "All Stories",
               "readMoreLabel": "Read Full Case",
+              "viewAllText": "Explore Adoption",
+              "viewAllUrl": "/adoption",
+              "backToText": "Back to Adoption",
+              "backToUrl": "/adoption",
+              "detailLabels": {
+                "patientLabel": "Patient",
+                "speciesLabel": "Species",
+                "timelineLabel": "Timeline",
+                "assessmentTitle": "Initial Assessment",
+                "treatmentTitle": "Care Protocol",
+                "outcomeTitle": "Recovery Outcome",
+                "buttonText": "Schedule a Consultation",
+                "buttonUrl": "/book-a-visit"
+              },
               "categories": [
-                { "id": "rehab", "label": "Rehab & Mobility" },
-                { "id": "dental", "label": "Dental & Medicine" },
-                { "id": "adoption", "label": "Rescue & Adoption" }
+                {
+                  "id": "rehab",
+                  "label": "Rehab & Mobility"
+                },
+                {
+                  "id": "dental",
+                  "label": "Dental & Medicine"
+                },
+                {
+                  "id": "adoption",
+                  "label": "Rescue & Adoption"
+                }
               ],
               "items": [
                 {
                   "id": "milo-mobility",
-                  "slug": "milo-mobility",
+                  "slug": "adoption-details",
                   "category": "rehab",
                   "species": "Dog",
                   "patientName": "Milo (7y Golden)",
                   "image": "/images/cases/case-mobility.jpg",
                   "imageAlt": "Golden Retriever joyfully trotting on grass during physical therapy recovery",
-                  "title": "Post-Cruciate Hydrotherapy & Laser Recovery",
-                  "summary": "Restoring full trail-running mobility in 10 weeks using underwater treadmill sessions and cold laser.",
+                  "title": "Post-Cruciate Hydrotherapy Recovery",
+                  "summary": "Restoring full mobility in 10 weeks with underwater treadmills and cold laser therapy.",
                   "outcome": "Full Gait Restored",
                   "duration": "10 Weeks",
-                  "url": "/cases/milo-mobility",
-                  "challenge": "Milo arrived reluctant to bear weight on his right hind limb following a cranial cruciate tear repair, alongside mild hip stiffness.",
-                  "treatment": "Dr. Marcus Vance designed a 10-week progressive underwater treadmill program paired with twice-weekly Class IV therapeutic laser and omega-3 joint nutrition.",
-                  "result": "By week ten, Milo regained 98% symmetrical muscle mass and returned to three-mile forest walks without discomfort.",
+                  "url": "/adoption/adoption-details",
+                  "challenge": "Milo arrived limping after cruciate surgery with stiff joints and reluctance to bear weight.",
+                  "treatment": "We combined twice-weekly underwater treadmill sessions, cold laser therapy, and guided home stretches.",
+                  "result": "By week ten Milo returned to pain-free trail walks with balanced rear-limb muscle tone.",
                   "highlights": [
                     "Zero opioid reliance after day four",
-                    "Buoyant warm hydrotherapy 2x weekly",
-                    "Custom home strength exercises for owners"
+                    "Buoyant warm hydrotherapy 2x weekly"
                   ]
                 },
                 {
                   "id": "maple-adoption",
-                  "slug": "maple-adoption",
+                  "slug": "adoption-details",
                   "category": "adoption",
                   "species": "Cat",
                   "patientName": "Maple (2y Tabby)",
                   "image": "/images/cases/case-adoption.jpg",
                   "imageAlt": "Rescued tabby cat curled happily with a family after rehabilitation",
-                  "title": "Shy Rescue Cat Socialization & Dental Care",
-                  "summary": "From an anxious shelter transfer with tooth resorption to a confident, affectionate family companion.",
+                  "title": "Shy Rescue Cat Socialization & Care",
+                  "summary": "Helping an anxious shelter cat recover from dental pain into a confident companion.",
                   "outcome": "Adopted Forever",
                   "duration": "5 Weeks",
-                  "url": "/cases/maple-adoption",
-                  "challenge": "Maple was surrendered underweight and hiding constantly due to painful feline resorptive dental lesions and ear mites.",
-                  "treatment": "Our dental suite resolved two painful lesions under full monitoring while behaviorists paired quiet timber suite enrichment with slow positive-reinforcement play.",
-                  "result": "Within three weeks post-dental, Maple gained 1.4 lbs, greeted visitors eagerly, and joined a loving home in Pearl District.",
+                  "url": "/adoption/adoption-details",
+                  "challenge": "Maple arrived as a fearful rescue hiding in corners with painful tooth resorption.",
+                  "treatment": "After gentle dental extractions and quiet foster socialization, she settled in comfortably.",
+                  "result": "Maple regained weight, enjoys chin scratches, and found a loving forever apartment home.",
                   "highlights": [
                     "Pain-free eating within 48 hours",
-                    "Feline-only quiet wing rehabilitation",
-                    "Full microchip & wellness plan transition"
+                    "Feline-only quiet wing rehabilitation"
                   ]
                 },
                 {
                   "id": "barnaby-allergy",
-                  "slug": "barnaby-allergy",
+                  "slug": "adoption-details",
                   "category": "dental",
                   "species": "Dog",
                   "patientName": "Barnaby (4y Frenchie)",
                   "image": "/images/hero/hero-grooming-spa.jpg",
                   "imageAlt": "Small spaniel relaxing after dermatological soothing bath",
-                  "title": "Chronic Skin Allergy & Micro-Bubble Relief",
-                  "summary": "Breaking an 18-month cycle of seasonal paw licking and ear flares through targeted dermatology and spa therapy.",
+                  "title": "Chronic Skin Allergy & Spa Relief",
+                  "summary": "Ending seasonal paw licking and ear flares with targeted dermatology and oat baths.",
                   "outcome": "Itch-Free Coat",
                   "duration": "6 Weeks",
-                  "url": "/cases/barnaby-allergy",
-                  "challenge": "Barnaby experienced recurring yeast ear infections and red paws every spring despite over-the-counter shampoos.",
-                  "treatment": "We combined an 8-week hydrolyzed novel-protein diet trial with bi-weekly botanical chlorhexidine micro-bubble spa soaks.",
-                  "result": "Skin redness cleared completely in six weeks, allowing Barnaby to sleep peacefully through the night without cones or scratching.",
+                  "url": "/adoption/adoption-details",
+                  "challenge": "Barnaby endured recurring red paws and chronic ear yeast flares every spring and fall.",
+                  "treatment": "Targeted allergy therapy paired with bi-weekly micro-bubble oat baths calmed his skin barrier.",
+                  "result": "His coat grew back thick and glossy with zero ear infections over the following year.",
                   "highlights": [
                     "Cytology-guided targeted ear care",
-                    "Zero harsh steroids required long-term",
-                    "Ongoing seasonal allergy prevention plan"
-                  ]
-                },
-                {
-                  "id": "pippin-exotic",
-                  "slug": "pippin-exotic",
-                  "category": "dental",
-                  "species": "Rabbit",
-                  "patientName": "Pippin (3y Holland Lop)",
-                  "image": "/images/services/exotic-pets.jpg",
-                  "imageAlt": "Exotic veterinarian gently inspecting a lop-eared rabbit",
-                  "title": "Exotic Molar Alignment & GI Stasis Recovery",
-                  "summary": "Rapid stabilization and gentle dental reshaping that restored happy hay-grazing for a dwarf rabbit.",
-                  "outcome": "Healthy Appetite",
-                  "duration": "2 Weeks",
-                  "url": "/cases/pippin-exotic",
-                  "challenge": "Pippin stopped eating Timothy hay overnight and showed early signs of painful molar spurs and slowed gut motility.",
-                  "treatment": "Within one hour of arrival in our quiet exotic suite, Pippin received warmed fluids, pain relief, and gentle micro-burr molar smoothing.",
-                  "result": "Pippin resumed munching fresh greens the same evening and remains thriving on a high-fiber forage diet.",
-                  "highlights": [
-                    "Predator-free silent recovery suite",
-                    "Specialized exotic anesthesia protocol",
-                    "Custom forage & dental check schedule"
-                  ]
-                },
-                {
-                  "id": "rover-senior",
-                  "slug": "rover-senior",
-                  "category": "rehab",
-                  "species": "Dog",
-                  "patientName": "Biscuit (11y Lab)",
-                  "image": "/images/common/why-care.jpg",
-                  "imageAlt": "Gentle veterinary nurse examining a senior chocolate Labrador",
-                  "title": "Senior Cardiac & Arthritis Comfort Program",
-                  "summary": "Tailored cardiology monitoring and monthly arthritis therapy giving a senior Labrador golden years.",
-                  "outcome": "Active Senior Life",
-                  "duration": "Ongoing",
-                  "url": "/cases/rover-senior",
-                  "challenge": "Biscuit developed a grade III heart murmur and struggled to climb stairs into his family's home.",
-                  "treatment": "Quarterly blood pressure and echocardiograms paired with monoclonal antibody arthritis injections and lean weight nutrition.",
-                  "result": "Biscuit now climbs the garden steps happily and enjoys daily morning beach strolls with stable heart readings.",
-                  "highlights": [
-                    "In-house echocardiogram monitoring",
-                    "Renal-safe monthly joint comfort care",
-                    "Home ramp & traction recommendations"
-                  ]
-                },
-                {
-                  "id": "daisy-puppy",
-                  "slug": "daisy-puppy",
-                  "category": "adoption",
-                  "species": "Dog",
-                  "patientName": "Daisy (5m Shepherd)",
-                  "image": "/images/services/puppy-training.jpg",
-                  "imageAlt": "Happy puppy practicing calm training manners with treats",
-                  "title": "Confidence Building & Cooperative Vet Prep",
-                  "summary": "Helping a timid rescue pup overcome nail-trimming fear through happy-visit play and reward training.",
-                  "outcome": "Confident & Social",
-                  "duration": "4 Weeks",
-                  "url": "/cases/daisy-puppy",
-                  "challenge": "Adopted from a rural shelter, Daisy froze whenever someone touched her paws or entered an exam room.",
-                  "treatment": "Four 20-minute 'happy visits' featuring peanut-butter lick mats, gentle paw touch games, and our trainer-vet team.",
-                  "result": "Daisy now trots enthusiastically into Pawsen's lobby and sits calmly for blood draws and nail trims.",
-                  "highlights": [
-                    "Zero restraint cooperative care",
-                    "Paired puppy socialization graduation",
-                    "Lifelong positive clinic association"
+                    "Zero harsh steroids required long-term"
                   ]
                 }
               ]
@@ -884,20 +1400,41 @@
           "variants": {
             "PawsenWhy1": {
               "label": "The Pawsen Difference",
-              "title": "Why 14,800+ companions",
-              "titleHighlight": "love walking through our doors",
-              "text": "Every protocol—from sound-absorbing timber ceilings to warm stethoscopes—is engineered to lower cortisol and elevate medical outcomes.",
+              "title": "Why companions love",
+              "titleHighlight": "visiting Pawsen",
+              "text": "Every protocol—from timber ceilings to warm stethoscopes—is built to lower stress.",
               "image": "/images/common/why-care.jpg",
               "imageAlt": "Veterinary nurse gently listening to a chocolate Labrador's heart",
               "chip": "Fear-Free Certified",
-              "badge": { "value": "< 5 min", "label": "Average lobby wait before private suite escort" },
+              "badge": {
+                "value": "< 5 min",
+                "label": "Average lobby wait before private suite escort"
+              },
               "items": [
-                { "id": "w1", "icon": "PiClockCountdown", "title": "40-Minute Appointments", "text": "Double the industry average so every question is answered thoroughly." },
-                { "id": "w2", "icon": "PiShieldCheck", "title": "Hospital-Grade HEPA Air", "text": "12 fresh-air exchanges hourly eliminate kennel odors and airborne pathogens." },
-                { "id": "w3", "icon": "PiStethoscope", "title": "Dedicated Doctor Continuity", "text": "Your companion sees the same primary doctor who knows their full history." },
-                { "id": "w4", "icon": "PiBathtub", "title": "Zero Cage Drying Ever", "text": "Hand-toweled and quiet low-heat blow-dried by certified fear-free stylists." },
-                { "id": "w5", "icon": "PiSiren", "title": "24/7 Live Nurse Triage", "text": "Reach a licensed veterinary nurse directly whenever nighttime worries arise." },
-                { "id": "w6", "icon": "PiHandshake", "title": "Direct Insurance Filing", "text": "We submit medical claims to Trupanion, Lemonade, Healthy Paws, and Nationwide." }
+                {
+                  "id": "w1",
+                  "icon": "PiClockCountdown",
+                  "title": "40-Minute Appointments",
+                  "text": "Double the industry average so every question is answered thoroughly."
+                },
+                {
+                  "id": "w2",
+                  "icon": "PiShieldCheck",
+                  "title": "Hospital-Grade HEPA Air",
+                  "text": "Twelve fresh-air exchanges hourly remove odors and airborne pathogens."
+                },
+                {
+                  "id": "w3",
+                  "icon": "PiStethoscope",
+                  "title": "Dedicated Doctor Continuity",
+                  "text": "Your companion sees the same primary doctor who knows their history."
+                },
+                {
+                  "id": "w5",
+                  "icon": "PiSiren",
+                  "title": "24/7 Live Nurse Triage",
+                  "text": "Reach a licensed veterinary nurse directly whenever nighttime worries arise."
+                }
               ]
             }
           }
@@ -906,58 +1443,33 @@
           "variants": {
             "PawsenTestimonials1": {
               "label": "Verified Pet Parent Voices",
-              "title": "Trusted by families who treat pets",
-              "titleHighlight": "like family",
-              "text": "Read why Portland dog, cat, and exotic guardians trust Pawsen with both joyful spa days and critical care.",
-              "ratingSummary": "4.9 ★ Average across 1,840+ Google & Yelp reviews",
+              "title": "Trusted by families",
+              "titleHighlight": "across town",
+              "text": "Read why local dog, cat, and exotic guardians trust Pawsen with both spa days and urgent care.",
               "items": [
                 {
                   "id": "r1",
                   "name": "Hannah Gallagher",
-                  "petInfo": "Guardian to Barnaby (Golden Retriever)",
+                  "petInfo": "Guardian to Barnaby (Golden)",
                   "service": "Vet & Dental",
                   "rating": 5,
-                  "quote": "Our Golden used to tremble at every clinic. At Pawsen he literally pulls us toward the door for treats and cuddles—and Dr. Mercer caught a cracked molar early."
+                  "quote": "Our Golden used to tremble at clinics, yet here he walks in for treats and calm care."
                 },
                 {
                   "id": "r2",
                   "name": "Devon & Maya Sato",
-                  "petInfo": "Guardians to Mochi (British Shorthair)",
+                  "petInfo": "Guardians to Mochi (Tabby)",
                   "service": "Cat Boarding",
                   "rating": 5,
-                  "quote": "Knowing our senior diabetic cat gets insulin right on schedule in a sunlit quiet cat suite with daily photo updates let us actually relax on our trip."
+                  "quote": "Our diabetic cat gets insulin on schedule in a quiet suite with daily photo updates."
                 },
                 {
                   "id": "r3",
                   "name": "Carlos Alvarez",
-                  "petInfo": "Guardian to Pepper (Mini Aussie)",
+                  "petInfo": "Guardian to Pepper (Aussie)",
                   "service": "Grooming Spa",
                   "rating": 5,
-                  "quote": "Elena's one-on-one grooming is unmatched. Pepper comes home smelling like chamomile with zero razor burn and a spring in her step."
-                },
-                {
-                  "id": "r4",
-                  "name": "Rachel Kim",
-                  "petInfo": "Guardian to Pippin (Holland Lop)",
-                  "service": "Exotic Care",
-                  "rating": 5,
-                  "quote": "Finding a genuinely knowledgeable rabbit vet felt impossible until Pawsen. Their silent exotic wing and rapid GI stasis response saved Pippin's life."
-                },
-                {
-                  "id": "r5",
-                  "name": "Owen & Priya Patel",
-                  "petInfo": "Guardians to Luna (Mixed Rescue)",
-                  "service": "Training & Wellness",
-                  "rating": 5,
-                  "quote": "The Complete Care plan paid for itself with Luna's annual dental alone, and the cooperative nail-trim coaching transformed our weekly routine."
-                },
-                {
-                  "id": "r6",
-                  "name": "Claire Whitfield",
-                  "petInfo": "Guardian to Teddy (Cavalier Spaniel)",
-                  "service": "24/7 Triage",
-                  "rating": 5,
-                  "quote": "When Teddy ate dark chocolate at 10 PM, a real nurse answered in two rings and had an exam suite ready before we pulled into the lot."
+                  "quote": "Elena's one-on-one spa care leaves our Mini Aussie relaxed, soft, and happy inside."
                 }
               ]
             }
@@ -968,155 +1480,94 @@
             "PawsenBlogs1": {
               "label": "Veterinary Insights",
               "title": "Practical guides from",
-              "titleHighlight": "our doctors & behaviorists",
-              "text": "Evidence-led articles on seasonal allergies, senior joint health, home nutrition, and stress-free travel.",
+              "titleHighlight": "our care team",
+              "text": "Evidence-led articles on seasonal allergies, senior joint health, and home nutrition.",
               "allLabel": "All Articles",
               "readMoreLabel": "Read Article",
+              "viewAllText": "Explore All Articles",
+              "viewAllUrl": "/journal",
+              "takeawaysTitle": "Key Vet Takeaways",
+              "buttonText": "Book a Vet Consultation",
+              "buttonUrl": "/book-a-visit",
               "categories": [
-                { "id": "nutrition", "label": "Nutrition" },
-                { "id": "health", "label": "Preventive Health" },
-                { "id": "behavior", "label": "Behavior & Spa" }
+                {
+                  "id": "nutrition",
+                  "label": "Nutrition"
+                },
+                {
+                  "id": "health",
+                  "label": "Preventive Health"
+                },
+                {
+                  "id": "behavior",
+                  "label": "Behavior & Spa"
+                }
               ],
               "items": [
                 {
                   "id": "balanced-bowl-guide",
-                  "slug": "balanced-bowl-guide",
+                  "slug": "blog-details",
                   "category": "nutrition",
                   "image": "/images/services/nutrition-bowl.jpg",
                   "imageAlt": "Healthy balanced dog food bowl with salmon and fresh vegetables",
-                  "title": "How to Transition Your Pet to Whole-Food & Therapeutic Nutrition Safely",
-                  "excerpt": "A vet-approved 10-day transition calendar, hydration tips for cats, and spotting hidden allergens in everyday kibble.",
+                  "title": "Whole-Food Diet Transition Guide",
+                  "excerpt": "A vet-approved 10-day diet transition plan with hydration tips and label-reading advice.",
                   "date": "Dec 04, 2026",
                   "readTime": "5 min read",
                   "author": "Dr. Claire Mercer, DVM",
                   "authorRole": "Medical Director",
-                  "url": "/blog/balanced-bowl-guide",
+                  "url": "/blog/blog-details",
                   "body": [
-                    "Switching diets abruptly is the most common reason pets develop sudden digestive upset, even when upgrading to higher-quality ingredients. A gradual 10-day blend gives gut microbiota time to adapt smoothly.",
-                    "Start days 1–3 with 75% familiar food and 25% new diet, move to 50/50 for days 4–6, and reach 100% by day 10. For cats, warming wet food slightly to body temperature unlocks natural aroma without synthetic flavorings.",
-                    "If your dog has recurrent ear infections or paw licking, resist rotating five proteins at once—work with your veterinarian on a single-protein elimination trial for true clarity."
+                    "Switching diets abruptly is the most common reason pets develop sudden digestive upset, even when upgrading to higher-quality ingredients.",
+                    "Start days 1–3 with 75% familiar food and 25% new diet, move to 50/50 for days 4–6, and reach 100% by day 10."
                   ],
                   "takeaways": [
                     "Follow a 10-day gradual ratio transition",
-                    "Prioritize moisture-rich meals for urinary & kidney health",
-                    "Verify AAFCO or board-certified nutritionist formulation"
+                    "Prioritize moisture-rich meals for urinary & kidney health"
                   ]
                 },
                 {
                   "id": "dental-health-signs",
-                  "slug": "dental-health-signs",
+                  "slug": "blog-details",
                   "category": "health",
                   "image": "/images/services/dental-care.jpg",
                   "imageAlt": "Veterinary dental cleaning and digital examination suite",
-                  "title": "Five Silent Signs of Dental Pain Dogs & Cats Hide Every Day",
-                  "excerpt": "Bad breath is never 'normal dog breath.' Learn how early sub-gingival X-rays prevent painful extractions.",
+                  "title": "5 Silent Signs of Pet Dental Pain",
+                  "excerpt": "Learn the subtle signs of dental discomfort and how early X-rays prevent painful decay.",
                   "date": "Nov 22, 2026",
                   "readTime": "4 min read",
                   "author": "Dr. Marcus Vance, DACVS",
                   "authorRole": "Lead Surgeon & Dentistry",
-                  "url": "/blog/dental-health-signs",
+                  "url": "/blog/blog-details",
                   "body": [
-                    "Animals continue eating even with fractured molars or root abscesses because survival instincts mask oral discomfort. Waiting until a pet stops eating means pain has been present for months.",
-                    "Watch for subtle cues: chewing exclusively on one side, dropping kibble mid-bite, pawing at the muzzle, or pulling away when stroked near the whiskers.",
-                    "Annual ultrasonic cleanings paired with full-mouth radiographs detect 40% more hidden lesions than visual exams alone."
+                    "Animals continue eating even with fractured molars or root abscesses because survival instincts mask oral discomfort.",
+                    "Watch for subtle cues: chewing on one side, dropping kibble mid-bite, pawing at the muzzle, or pulling away when stroked near the jaw."
                   ],
                   "takeaways": [
                     "Brush 3–4 times weekly with VOHC-approved enzymatic paste",
-                    "Avoid hard antlers or hooves that fracture carnassial teeth",
-                    "Schedule full-mouth dental X-rays once yearly after age three"
+                    "Avoid hard antlers or hooves that fracture carnassial teeth"
                   ]
                 },
                 {
                   "id": "fear-free-grooming",
-                  "slug": "fear-free-grooming",
+                  "slug": "blog-details",
                   "category": "behavior",
                   "image": "/images/hero/hero-grooming-spa.jpg",
                   "imageAlt": "Calm Cavalier Spaniel enjoying gentle brushing at Pawsen spa",
-                  "title": "Why Cage-Free One-on-One Grooming Prevents Salon Anxiety",
-                  "excerpt": "How quiet ambient acoustics, pheromone towels, and slow paw desensitization keep sensitive coats healthy.",
+                  "title": "Why Cage-Free Grooming Prevents Stress",
+                  "excerpt": "Discover how quiet rooms, pheromone towels, and staggered bookings keep pets calm.",
                   "date": "Nov 11, 2026",
                   "readTime": "4 min read",
                   "author": "Elena Rostova, CMG",
                   "authorRole": "Master Pet Stylist",
-                  "url": "/blog/fear-free-grooming",
+                  "url": "/blog/blog-details",
                   "body": [
-                    "Traditional high-volume grooming salons stack anxious dogs in drying cages next to loud clippers, turning routine hygiene into a stressful ordeal.",
-                    "At Pawsen Spa, appointments are staggered so every dog or cat receives uninterrupted one-on-one care with warm micro-bubble baths that lift trapped undercoat without harsh brushing.",
-                    "Start puppies with short 20-minute bath-and-brush introductions at 14 weeks so grooming feels like a warm spa ritual for life."
+                    "Traditional high-volume grooming salons stack anxious dogs in drying cages next to loud clippers, turning hygiene into a stressful ordeal.",
+                    "At Pawsen Spa, staggered appointments ensure every dog or cat receives quiet one-on-one care with soothing micro-bubble baths."
                   ],
                   "takeaways": [
                     "Brush long coats gently with a slicker & metal comb between baths",
-                    "Choose pH-balanced oat formulas over human shampoos",
-                    "Book shorter puppy intro sessions early"
-                  ]
-                },
-                {
-                  "id": "cat-boarding-prep",
-                  "slug": "cat-boarding-prep",
-                  "category": "behavior",
-                  "image": "/images/hero/hero-cat-boarding.jpg",
-                  "imageAlt": "British Shorthair cat relaxing on sunlit cushions in boarding suite",
-                  "title": "Preparing Your Indoor Cat for a Stress-Free Boutique Boarding Stay",
-                  "excerpt": "Scent-familiar blankets, carrier crate training, and vertical perches make travel separation gentle for cats.",
-                  "date": "Oct 28, 2026",
-                  "readTime": "5 min read",
-                  "author": "Dr. Priya Nair, DVM",
-                  "authorRole": "Feline & Exotic Specialist",
-                  "url": "/blog/cat-boarding-prep",
-                  "body": [
-                    "Cats are deeply territorial animals—sudden exposure to barking dogs or cold metal cages can trigger stress cystitis or appetite loss.",
-                    "Leaving your cat's hard-sided carrier open at home with cozy fleece weeks before travel removes carrier panic. Pack an unwashed t-shirt or favorite throw blanket so their private suite smells reassuringly like home."
-                  ],
-                  "takeaways": [
-                    "Keep carriers accessible at home year-round",
-                    "Pack familiar scent items and regular meals",
-                    "Choose feline-only acoustically separated boarding wings"
-                  ]
-                },
-                {
-                  "id": "exotic-rabbit-diet",
-                  "slug": "exotic-rabbit-diet",
-                  "category": "nutrition",
-                  "image": "/images/services/exotic-pets.jpg",
-                  "imageAlt": "Veterinarian examining a lop-eared rabbit",
-                  "title": "The 80-15-5 Rule: Building an Ideal Daily Diet for Pet Rabbits",
-                  "excerpt": "Why unlimited grass hay prevents both molar overgrowth and dangerous GI stasis in indoor bunnies.",
-                  "date": "Oct 14, 2026",
-                  "readTime": "4 min read",
-                  "author": "Dr. Priya Nair, DVM",
-                  "authorRole": "Feline & Exotic Specialist",
-                  "url": "/blog/exotic-rabbit-diet",
-                  "body": [
-                    "Unlike dogs and cats, a rabbit's teeth grow continuously throughout life. Unlimited Timothy or orchard grass hay provides the side-to-side chewing motion needed to wear molars evenly.",
-                    "Aim for 80% fresh grass hay, 15% leafy dark greens like romaine and cilantro, and just 5% high-fiber plain pellets—avoid seed or yogurt mixes altogether."
-                  ],
-                  "takeaways": [
-                    "Provide fresh Timothy or orchard hay 24/7",
-                    "Offer water in heavy ceramic crocks alongside bottles",
-                    "Contact a vet immediately if appetite pauses over 12 hours"
-                  ]
-                },
-                {
-                  "id": "senior-mobility-checklist",
-                  "slug": "senior-mobility-checklist",
-                  "category": "health",
-                  "image": "/images/cases/case-mobility.jpg",
-                  "imageAlt": "Golden Retriever walking joyfully outdoors after rehabilitation",
-                  "title": "Seven Home Adjustments That Keep Senior Dogs Comfortable & Mobile",
-                  "excerpt": "Simple traction runners, raised ceramic bowls, and early joint screening help senior dogs thrive past age ten.",
-                  "date": "Sep 30, 2026",
-                  "readTime": "5 min read",
-                  "author": "Dr. Marcus Vance, DACVS",
-                  "authorRole": "Lead Surgeon & Rehab",
-                  "url": "/blog/senior-mobility-checklist",
-                  "body": [
-                    "Slowing down isn't just 'getting old'—it is usually treatable osteoarthritis. Slick hardwood floors force sore hips to work twice as hard every time a dog stands up.",
-                    "Adding washable runner rugs along favorite hallways, elevating food bowls to shoulder height, and booking bi-annual senior lab panels catch treatable pain years earlier."
-                  ],
-                  "takeaways": [
-                    "Add non-slip runners on hardwood & tile paths",
-                    "Trim fur between paw pads for natural floor grip",
-                    "Ask about modern non-NSAID arthritis therapies"
+                    "Choose pH-balanced oat formulas over human shampoos"
                   ]
                 }
               ]
@@ -1129,49 +1580,52 @@
               "label": "Helpful Answers",
               "title": "Questions pet parents",
               "titleHighlight": "ask most often",
-              "text": "Clear answers on first visits, vaccination requirements, boarding suites, and 24/7 urgent triage.",
+              "text": "Clear answers on first visits, wellness plans, boarding suites, and 24/7 urgent care.",
               "allLabel": "All Topics",
               "categories": [
-                { "id": "vet", "label": "Vet Visits" },
-                { "id": "boarding", "label": "Boarding & Spa" },
-                { "id": "billing", "label": "Plans & Urgent" }
+                {
+                  "id": "vet",
+                  "label": "Vet Visits"
+                },
+                {
+                  "id": "boarding",
+                  "label": "Boarding & Spa"
+                },
+                {
+                  "id": "billing",
+                  "label": "Plans & Urgent"
+                }
               ],
               "items": [
                 {
                   "id": "q1",
                   "category": "vet",
                   "question": "How do you transfer my pet's prior medical records?",
-                  "answer": "Simply enter your previous clinic's name when booking online. Our care concierge requests and digitizes all vaccine histories, lab trends, and X-rays before your first visit."
+                  "answer": "Simply enter your previous clinic's name when booking online, and our concierge requests all charts and vaccine records before you arrive."
                 },
                 {
                   "id": "q2",
-                  "category": "vet",
-                  "question": "Do you treat cats, rabbits, and birds in separate rooms from dogs?",
-                  "answer": "Yes. Cats and small exotics have dedicated entrances, pheromone-calibrated lounges, and sound-isolated exam rooms with zero dog contact."
+                  "category": "billing",
+                  "question": "Can I switch or pause my wellness plan as my pet ages?",
+                  "answer": "Yes—you can upgrade, adjust, or pause your membership anytime between puppy, adult, and senior life stages with zero cancellation fees."
                 },
                 {
                   "id": "q3",
                   "category": "boarding",
                   "question": "What vaccinations are required for boarding or grooming?",
-                  "answer": "Dogs require current Rabies, DHPP, and Bordetella (plus Canine Influenza for group play). Cats require Rabies and FVRCP. Need boosters? We can update them during a quick wellness check prior to check-in."
+                  "answer": "Dogs require current Rabies, DHPP, and Bordetella vaccines, while cats need up-to-date Rabies and FVRCP records plus flea prevention."
                 },
                 {
                   "id": "q4",
-                  "category": "boarding",
-                  "question": "Can you board pets that need insulin or daily heart medication?",
-                  "answer": "Absolutely. Unlike standard kennels, our boarding suites are inside an accredited veterinary hospital—licensed nurses handle insulin, oral meds, and special diets seamlessly."
+                  "category": "billing",
+                  "question": "Do you submit claims directly to pet insurance providers?",
+                  "answer": "Yes—our care team files itemized medical claims directly with Trupanion, Lemonade, Healthy Paws, Nationwide, and other major insurers."
                 },
                 {
                   "id": "q5",
-                  "category": "billing",
+                  "category": "vet",
                   "question": "Do you offer same-day urgent care if my pet gets sick suddenly?",
-                  "answer": "Yes. We reserve daily urgent slots for vomiting, limping, ear infections, lacerations, or allergic reactions, plus 24/7 phone triage with a licensed veterinary nurse."
-                },
-                {
-                  "id": "q6",
-                  "category": "billing",
-                  "question": "Can I use pet insurance alongside a Pawsen Wellness Plan?",
-                  "answer": "Yes! Wellness Plans cover predictable routine care (exams, vaccines, annual labwork, dental cleanings), while pet insurance covers unexpected accidents and illnesses."
+                  "answer": "Yes—we hold daily same-day urgent medical slots for sudden illness or minor injuries, and our nurse triage line is available 24/7."
                 }
               ]
             }
@@ -1181,13 +1635,19 @@
           "variants": {
             "PawsenCta1": {
               "label": "Ready When You Are",
-              "title": "Give your companion calmer,",
-              "titleHighlight": "closer-to-home care",
-              "text": "Reserve a same-week wellness exam, gentle spa session, or private boarding suite tour in under two minutes.",
+              "title": "Calmer care for your",
+              "titleHighlight": "best companion",
+              "text": "Reserve a same-week wellness exam, gentle spa session, or private boarding suite tour in under.",
               "image": "/images/common/cta-garden-dog.jpg",
               "imageAlt": "Smiling Australian Shepherd dog sitting in the sunlit Pawsen sanctuary garden",
-              "primaryButton": { "text": "Book Appointment", "url": "/book-appointment" },
-              "secondaryButton": { "text": "Call +1 (503) 555-0194", "url": "tel:+15035550194" }
+              "primaryButton": {
+                "text": "Book Appointment",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Call +1 0000000000",
+                "url": "tel:+10000000000"
+              }
             }
           }
         },
@@ -1195,49 +1655,33 @@
           "variants": {
             "PawsenTeam1": {
               "label": "Compassionate Leadership",
-              "title": "Meet the doctors & stylists",
-              "titleHighlight": "behind every gentle visit",
-              "text": "Every clinician and caretaker at Pawsen holds Fear-Free certification and trains yearly in low-stress animal handling.",
+              "title": "Meet the doctors",
+              "titleHighlight": "behind gentle care",
+              "text": "Every clinician and caretaker at Pawsen holds Fear-Free certification and trains yearly in.",
               "items": [
                 {
                   "id": "t1",
                   "name": "Dr. Claire Mercer",
                   "role": "Medical Director & Co-Founder",
-                  "credentials": "DVM, Fear-Free Elite",
-                  "specialty": "Internal Medicine & Preventive Care",
                   "image": "/images/team/dr-claire.jpg",
                   "imageAlt": "Portrait of Dr. Claire Mercer, Medical Director at Pawsen",
-                  "bio": "18 years leading AAHA hospitals with a focus on feline medicine, dermatology, and calm clinical architecture."
+                  "bio": "18 years leading AAHA hospitals focused on feline medicine and calm care."
                 },
                 {
                   "id": "t2",
                   "name": "Dr. Marcus Vance",
                   "role": "Chief of Surgery & Dentistry",
-                  "credentials": "DVM, DACVS",
-                  "specialty": "Soft-Tissue Surgery & Orthopedics",
                   "image": "/images/team/dr-marcus.jpg",
                   "imageAlt": "Portrait of Dr. Marcus Vance, veterinary surgeon",
-                  "bio": "Specializes in minimally invasive orthopedic repair, full-mouth digital dentistry, and hydrotherapy rehabilitation."
+                  "bio": "Specializes in minimally invasive orthopedics and digital dental surgery."
                 },
                 {
                   "id": "t3",
                   "name": "Dr. Priya Nair",
                   "role": "Exotic & Feline Lead Doctor",
-                  "credentials": "DVM, ABVP Fellow",
-                  "specialty": "Cats, Rabbits, Birds & Reptiles",
                   "image": "/images/team/dr-priya.jpg",
                   "imageAlt": "Portrait of Dr. Priya Nair, exotic and feline specialist",
-                  "bio": "Passionate advocate for quiet predator-free exam rooms, rabbit dentistry, and evidence-based avian nutrition."
-                },
-                {
-                  "id": "t4",
-                  "name": "Elena Rostova",
-                  "role": "Lead Grooming Stylist",
-                  "credentials": "Certified Master Groomer",
-                  "specialty": "Botanical Coat & Skin Therapy",
-                  "image": "/images/team/elena-groomer.jpg",
-                  "imageAlt": "Portrait of Elena Rostova, Certified Master Pet Stylist",
-                  "bio": "12 years specializing in double-coat maintenance, senior dog comfort styling, and zero-cage spa rehabilitation."
+                  "bio": "Advocates for predator-free exam rooms, rabbit dentistry, and avian care."
                 }
               ]
             }
@@ -1247,25 +1691,52 @@
           "variants": {
             "PawsenGallery1": {
               "label": "Inside Pawsen Sanctuary",
-              "title": "Calm spaces built for",
-              "titleHighlight": "curious noses & cozy naps",
+              "title": "Calm spaces built",
+              "titleHighlight": "for cozy stays",
               "text": "Take a visual walk through our sunlit exam lounges, hydro-bath spa, and garden play yards.",
               "allLabel": "All Spaces",
               "closeLabel": "Close photo",
               "prevLabel": "Previous photo",
               "nextLabel": "Next photo",
               "categories": [
-                { "id": "clinic", "label": "Hospital & Suites" },
-                { "id": "spa", "label": "Grooming Spa" },
-                { "id": "patients", "label": "Happy Patients" }
+                {
+                  "id": "clinic",
+                  "label": "Hospital & Suites"
+                },
+                {
+                  "id": "spa",
+                  "label": "Grooming Spa"
+                },
+                {
+                  "id": "patients",
+                  "label": "Happy Patients"
+                }
               ],
               "items": [
-                { "id": "g1", "category": "clinic", "image": "/images/about/clinic-lounge.jpg", "imageAlt": "Oak and travertine reception lounge with dog", "title": "Sunlit Reception Lounge", "caption": "Natural oak seating and pheromone-diffused private check-in nooks." },
-                { "id": "g2", "category": "spa", "image": "/images/hero/hero-grooming-spa.jpg", "imageAlt": "Cavalier Spaniel in oatmeal towel after spa bath", "title": "Botanical Hydro-Bath Suite", "caption": "Warm oat and chamomile soaks with gentle hand-towel drying." },
-                { "id": "g3", "category": "clinic", "image": "/images/hero/hero-cat-boarding.jpg", "imageAlt": "British Shorthair cat relaxing in luxury timber suite", "title": "Feline Timber Sunrooms", "caption": "Acoustically isolated suites with sunlit perches and indoor plants." },
-                { "id": "g4", "category": "patients", "image": "/images/hero/hero-vet-exam.jpg", "imageAlt": "Golden Retriever smiling during exam", "title": "Unhurried Exam Checkups", "caption": "40-minute appointments paced around comfort and treats." },
-                { "id": "g5", "category": "patients", "image": "/images/common/cta-garden-dog.jpg", "imageAlt": "Australian Shepherd sitting in sunlit sanctuary garden", "title": "Shaded Sanctuary Courtyard", "caption": "Turf-free natural stone and grass yards for supervised play." },
-                { "id": "g6", "category": "spa", "image": "/images/compare/grooming-after.jpg", "imageAlt": "Freshly groomed fluffy dog wearing teal scarf", "title": "Freshly Styled & Comfort Checked", "caption": "Every spa session concludes with a quick skin and ear comfort check." }
+                {
+                  "id": "g1",
+                  "category": "clinic",
+                  "image": "/images/about/clinic-lounge.jpg",
+                  "imageAlt": "Oak and travertine reception lounge with dog",
+                  "title": "Sunlit Reception Lounge",
+                  "caption": "Natural oak seating and calm private suite check-in."
+                },
+                {
+                  "id": "g2",
+                  "category": "spa",
+                  "image": "/images/hero/hero-grooming-spa.jpg",
+                  "imageAlt": "Cavalier Spaniel in oatmeal towel after spa bath",
+                  "title": "Botanical Hydro-Bath Suite",
+                  "caption": "Warm botanical baths with gentle hand-towel drying."
+                },
+                {
+                  "id": "g4",
+                  "category": "patients",
+                  "image": "/images/hero/hero-vet-exam.jpg",
+                  "imageAlt": "Golden Retriever smiling during exam",
+                  "title": "Unhurried Exam Checkups",
+                  "caption": "Unhurried 40-minute exams paced with warm treats."
+                }
               ]
             }
           }
@@ -1274,12 +1745,13 @@
           "variants": {
             "PawsenContact1": {
               "label": "Care Concierge",
-              "title": "Questions, record transfers",
-              "titleHighlight": "or urgent guidance",
-              "text": "Our Portland front-desk and veterinary nursing team responds within two business hours—or immediately by phone for urgent needs.",
+              "title": "Questions or",
+              "titleHighlight": "care support?",
+              "text": "Our team replies promptly by phone or message.",
               "formTitle": "Send a Message to Our Care Team",
               "formSubtitle": "Tell us about your companion and how we can help.",
               "submitText": "Send Message",
+              "sendingText": "Sending...",
               "successTitle": "Message Received by Pawsen Concierge",
               "successText": "Thank you! A licensed member of our care team will reply shortly via phone or email.",
               "anotherText": "Send Another Enquiry",
@@ -1287,9 +1759,9 @@
                 "nameLabel": "Your Full Name",
                 "namePlaceholder": "Hannah Gallagher",
                 "emailLabel": "Email Address",
-                "emailPlaceholder": "hannah@example.com",
+                "emailPlaceholder": "info@xyz.com",
                 "phoneLabel": "Phone Number",
-                "phonePlaceholder": "(503) 555-0142",
+                "phonePlaceholder": "+1 0000000000",
                 "petLabel": "Pet Name & Species",
                 "petPlaceholder": "Barnaby — Golden Retriever, 4 yrs",
                 "serviceLabel": "How Can We Help?",
@@ -1311,29 +1783,45 @@
           "variants": {
             "PawsenBooking1": {
               "label": "Online Reservation",
-              "title": "Book a vet visit, spa bath",
-              "titleHighlight": "or sanctuary stay",
-              "text": "Select your preferred service and time window. Our concierge confirms exact practitioner availability within 30 minutes.",
+              "title": "Book a vet visit,",
+              "titleHighlight": "spa bath, or stay",
+              "text": "Select your preferred service and time window.",
               "submitText": "Confirm Reservation Request",
+              "sendingText": "Sending...",
               "successTitle": "Reservation Request Confirmed",
               "successText": "We have reserved your preferred time window and sent a pre-visit comfort form to your inbox.",
               "anotherText": "Book Another Visit",
               "highlights": [
-                { "id": "bh1", "icon": "PiClock", "title": "Same-Day Urgent Slots", "text": "Reserved daily medical openings for sudden coughs, tummy upsets, or minor injuries." },
-                { "id": "bh2", "icon": "PiFileText", "title": "Automatic Record Transfer", "text": "We gather past vaccine and lab records from your previous clinic automatically." },
-                { "id": "bh3", "icon": "PiHeart", "title": "Fear-Free Comfort Notes", "text": "Let us know if your pet prefers catnip, warm turkey treats, or a quiet side entrance." }
+                {
+                  "id": "bh1",
+                  "icon": "PiClock",
+                  "title": "Same-Day Urgent Slots",
+                  "text": "Daily medical slots reserved for sudden coughs, tummy upsets, or injuries."
+                },
+                {
+                  "id": "bh2",
+                  "icon": "PiFileText",
+                  "title": "Automatic Record Transfer",
+                  "text": "We gather past vaccine and lab records from your prior clinic automatically."
+                }
               ],
               "fields": {
                 "ownerNameLabel": "Pet Parent Name",
                 "ownerNamePlaceholder": "Hannah Gallagher",
                 "phoneLabel": "Mobile Phone",
-                "phonePlaceholder": "(503) 555-0142",
+                "phonePlaceholder": "+1 0000000000",
                 "emailLabel": "Email Address",
-                "emailPlaceholder": "hannah@example.com",
+                "emailPlaceholder": "info@xyz.com",
                 "petNameLabel": "Pet's Name & Breed",
                 "petNamePlaceholder": "Mochi (British Shorthair)",
                 "speciesLabel": "Species",
-                "speciesOptions": ["Dog", "Cat", "Rabbit / Small Mammal", "Bird / Avian", "Reptile"],
+                "speciesOptions": [
+                  "Dog",
+                  "Cat",
+                  "Rabbit / Small Mammal",
+                  "Bird / Avian",
+                  "Reptile"
+                ],
                 "serviceLabel": "Care Category",
                 "serviceOptions": [
                   "Preventive Wellness & Vaccines",
@@ -1346,7 +1834,11 @@
                 ],
                 "dateLabel": "Preferred Date",
                 "slotLabel": "Preferred Window",
-                "slotOptions": ["Morning (8:00 AM – 11:30 AM)", "Midday (12:00 PM – 3:30 PM)", "Late Afternoon (4:00 PM – 7:30 PM)"],
+                "slotOptions": [
+                  "Morning (8:00 AM – 11:30 AM)",
+                  "Midday (12:00 PM – 3:30 PM)",
+                  "Late Afternoon (4:00 PM – 7:30 PM)"
+                ],
                 "notesLabel": "Comfort & Medical Notes",
                 "notesPlaceholder": "Favorite treats, anxious triggers, or current symptoms..."
               }
@@ -1357,10 +1849,11 @@
           "variants": {
             "PawsenCareers1": {
               "label": "Join Our Sanctuary",
-              "title": "Build a calm, sustainable career",
-              "titleHighlight": "in veterinary care",
-              "text": "We cap daily patient loads so doctors, nurses, and stylists leave on time, feel supported, and practice at their highest standard.",
+              "title": "Build a calm career",
+              "titleHighlight": "in animal care",
+              "text": "We cap daily patient loads so doctors, nurses, and stylists leave on time, feel supported, and.",
               "applyText": "Apply via Concierge",
+              "applyUrl": "/contact",
               "roles": [
                 {
                   "id": "r1",
@@ -1368,15 +1861,7 @@
                   "department": "Veterinary Medicine",
                   "type": "Full-Time • 4-Day Week",
                   "location": "Portland Sanctuary",
-                  "summary": "Lead 40-minute wellness and internal medicine consults with 2:1 technician support and zero overnight on-call requirements."
-                },
-                {
-                  "id": "r2",
-                  "title": "Certified Veterinary Technician (CVT)",
-                  "department": "Surgery & Diagnostics",
-                  "type": "Full-Time",
-                  "location": "Portland Sanctuary",
-                  "summary": "Manage anesthesia monitoring, in-house laboratory panels, and Fear-Free low-stress patient nursing."
+                  "summary": "Lead 40-minute wellness and internal medicine exams with dedicated nurse support."
                 },
                 {
                   "id": "r3",
@@ -1384,15 +1869,7 @@
                   "department": "Grooming Spa",
                   "type": "Full-Time / Part-Time",
                   "location": "Pawsen Hydro-Spa",
-                  "summary": "Provide unhurried one-on-one coat therapy and breed-standard grooming in a zero-cage-drying environment."
-                },
-                {
-                  "id": "r4",
-                  "title": "Sanctuary Guest Concierge",
-                  "department": "Boarding & Client Care",
-                  "type": "Full-Time",
-                  "location": "Front Lounge & Suites",
-                  "summary": "Welcome families, manage suite check-ins, capture daily pet photo updates, and coordinate record transfers."
+                  "summary": "Provide unhurried one-on-one coat therapy and styling in a cage-free spa suite."
                 }
               ]
             }
@@ -1402,9 +1879,9 @@
           "variants": {
             "PawsenServiceAreas1": {
               "label": "Coverage & Mobile Visits",
-              "title": "Serving Portland families in-clinic",
-              "titleHighlight": "& across home-visit zones",
-              "text": "Visit our Pearl District sanctuary hospital or schedule a calm mobile veterinary home visit within our primary metro zones.",
+              "title": "In-clinic care &",
+              "titleHighlight": "home-visit zones",
+              "text": "Visit our Pearl District sanctuary hospital or schedule a calm mobile veterinary home visit.",
               "mobileBadge": "Mobile Vet Available",
               "areas": [
                 {
@@ -1412,42 +1889,33 @@
                   "zone": "Central & Pearl District",
                   "responseTime": "10–15 min hospital access",
                   "mobileVet": true,
-                  "neighborhoods": ["Pearl District", "Nob Hill / NW 23rd", "Goose Hollow", "Slabtown"]
+                  "neighborhoods": [
+                    "Pearl District",
+                    "Nob Hill / NW 23rd",
+                    "Goose Hollow"
+                  ]
                 },
                 {
                   "id": "a2",
                   "zone": "Inner Eastside",
                   "responseTime": "15–20 min mobile dispatch",
                   "mobileVet": true,
-                  "neighborhoods": ["Laurelhurst", "Hawthorne", "Division & Richmond", "Irvington"]
-                },
-                {
-                  "id": "a3",
-                  "zone": "North & St. Johns",
-                  "responseTime": "20–25 min mobile dispatch",
-                  "mobileVet": true,
-                  "neighborhoods": ["Mississippi Ave", "Overlook", "Kenton", "Cathedral Park"]
+                  "neighborhoods": [
+                    "Laurelhurst",
+                    "Hawthorne",
+                    "Division & Richmond"
+                  ]
                 },
                 {
                   "id": "a4",
                   "zone": "West Hills & Beaverton",
                   "responseTime": "15–25 min transit",
                   "mobileVet": true,
-                  "neighborhoods": ["Council Crest", "Sylvan Highlands", "Cedar Mill", "Raleigh Hills"]
-                },
-                {
-                  "id": "a5",
-                  "zone": "Lake Oswego & Sellwood",
-                  "responseTime": "20–30 min transit",
-                  "mobileVet": true,
-                  "neighborhoods": ["Sellwood-Moreland", "Westmoreland", "First Addition", "Dunthorpe"]
-                },
-                {
-                  "id": "a6",
-                  "zone": "Greater Metro & Vancouver",
-                  "responseTime": "In-hospital & urgent referral",
-                  "mobileVet": false,
-                  "neighborhoods": ["Tigard", "Milwaukie", "Downtown Vancouver", "Happy Valley"]
+                  "neighborhoods": [
+                    "Council Crest",
+                    "Sylvan Highlands",
+                    "Cedar Mill"
+                  ]
                 }
               ]
             }
@@ -1456,376 +1924,167 @@
         "Sitemap": {
           "variants": {
             "PawsenSitemap1": {
-              "label": "All 29 Pages",
-              "title": "Explore every corner of",
+              "label": "Site Directory",
+              "title": "Explore every page of",
               "titleHighlight": "Pawsen Sanctuary",
-              "text": "Quickly jump to any medical department, boarding suite guide, adoption program, or client resource.",
+              "text": "Quickly jump to any active page, service, or resource across our website.",
               "groups": [
                 {
                   "id": "sg1",
-                  "title": "Veterinary & Medical",
-                  "icon": "PiStethoscope",
+                  "title": "Main Pages",
+                  "icon": "PiCompass",
                   "links": [
-                    { "id": "l1", "label": "Home Sanctuary", "url": "/" },
-                    { "id": "l2", "label": "All Services Directory", "url": "/services" },
-                    { "id": "l3", "label": "Preventive Veterinary Care", "url": "/veterinary-care" },
-                    { "id": "l4", "label": "24/7 Urgent & Emergency", "url": "/emergency-care" },
-                    { "id": "l5", "label": "Nutrition & Pharmacy", "url": "/nutrition-pharmacy" },
-                    { "id": "l6", "label": "Wellness Memberships", "url": "/wellness-plans" }
+                    {
+                      "id": "l1",
+                      "label": "Home",
+                      "url": "/"
+                    },
+                    {
+                      "id": "l2",
+                      "label": "About",
+                      "url": "/about"
+                    },
+                    {
+                      "id": "l3",
+                      "label": "Boarding & Spa",
+                      "url": "/boarding-spa"
+                    },
+                    {
+                      "id": "l4",
+                      "label": "Plans",
+                      "url": "/plans"
+                    },
+                    {
+                      "id": "l5",
+                      "label": "Adoption",
+                      "url": "/adoption"
+                    },
+                    {
+                      "id": "l6",
+                      "label": "Journal",
+                      "url": "/journal"
+                    },
+                    {
+                      "id": "l7",
+                      "label": "Book a Visit",
+                      "url": "/book-a-visit"
+                    },
+                    {
+                      "id": "l8",
+                      "label": "Contact",
+                      "url": "/contact"
+                    }
                   ]
                 },
                 {
                   "id": "sg2",
-                  "title": "Spa, Stay & Adoption",
-                  "icon": "PiHouseLine",
+                  "title": "Services",
+                  "icon": "PiStethoscope",
                   "links": [
-                    { "id": "l7", "label": "Fear-Free Grooming Spa", "url": "/grooming-spa" },
-                    { "id": "l8", "label": "Luxury Pet Boarding", "url": "/pet-boarding" },
-                    { "id": "l9", "label": "Behavioral & Puppy Training", "url": "/pet-training" },
-                    { "id": "l10", "label": "Ethical Pet Adoption", "url": "/pet-adoption" },
-                    { "id": "l11", "label": "Facilities & Suites Tour", "url": "/facilities" },
-                    { "id": "l12", "label": "Sanctuary Photo Gallery", "url": "/gallery" }
+                    {
+                      "id": "sl0",
+                      "label": "All Services",
+                      "url": "/services"
+                    },
+                    {
+                      "id": "sl1",
+                      "label": "Preventive Wellness",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "sl2",
+                      "label": "Dentistry & Surgery",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "sl3",
+                      "label": "Grooming & Skin Spa",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "sl4",
+                      "label": "Suites & Daycare",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "sl5",
+                      "label": "Training & Behavior",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "sl6",
+                      "label": "Exotic & Avian Care",
+                      "url": "/services/service-details"
+                    }
                   ]
                 },
                 {
                   "id": "sg3",
-                  "title": "Practice, Stories & Help",
+                  "title": "Explore & Support",
                   "icon": "PiBookOpenText",
                   "links": [
-                    { "id": "l13", "label": "About Our Sanctuary", "url": "/about-us" },
-                    { "id": "l14", "label": "Veterinary & Care Team", "url": "/team" },
-                    { "id": "l15", "label": "How Fear-Free Works", "url": "/how-it-works" },
-                    { "id": "l16", "label": "Patient Recovery Cases", "url": "/cases" },
-                    { "id": "l17", "label": "Pet Parent Testimonials", "url": "/testimonials" },
-                    { "id": "l18", "label": "Pet Health Journal", "url": "/blog" },
-                    { "id": "l19", "label": "Book Appointment", "url": "/book-appointment" },
-                    { "id": "l20", "label": "Service Areas & Mobile Vet", "url": "/service-areas" },
-                    { "id": "l21", "label": "Frequently Asked Questions", "url": "/faq" },
-                    { "id": "l22", "label": "Contact Concierge", "url": "/contact-us" },
-                    { "id": "l23", "label": "Careers at Pawsen", "url": "/careers" },
-                    { "id": "l24", "label": "Privacy Policy", "url": "/privacy-policy" },
-                    { "id": "l25", "label": "Terms & Vaccination Policy", "url": "/terms-and-conditions" }
+                    {
+                      "id": "l13",
+                      "label": "How It Works",
+                      "url": "/how-it-works"
+                    },
+                    {
+                      "id": "l14",
+                      "label": "Testimonials",
+                      "url": "/testimonials"
+                    },
+                    {
+                      "id": "l15",
+                      "label": "Gallery",
+                      "url": "/gallery"
+                    },
+                    {
+                      "id": "l16",
+                      "label": "Team",
+                      "url": "/team"
+                    },
+                    {
+                      "id": "l17",
+                      "label": "Service Areas",
+                      "url": "/service-areas"
+                    },
+                    {
+                      "id": "l18",
+                      "label": "FAQ",
+                      "url": "/faq"
+                    },
+                    {
+                      "id": "l19",
+                      "label": "Careers",
+                      "url": "/careers"
+                    },
+                    {
+                      "id": "l20",
+                      "label": "Privacy Policy",
+                      "url": "/privacy-policy"
+                    },
+                    {
+                      "id": "l21",
+                      "label": "Terms & Conditions",
+                      "url": "/terms-and-conditions"
+                    }
                   ]
                 }
               ]
             }
           }
         },
-        "Legal": {
-          "privacy": {
-            "label": "Client Trust & HIPAA-Grade Care",
-            "title": "Privacy & Pet Medical",
-            "titleHighlight": "Records Policy",
-            "text": "How Pawsen Veterinary & Pet Sanctuary collects, secures, and shares veterinary records solely with your consent.",
-            "updatedLabel": "Effective Date",
-            "updatedDate": "December 1, 2026",
-            "sections": [
-              {
-                "id": "pr1",
-                "title": "1. Medical & Contact Information",
-                "paragraphs": [
-                  "We collect pet parent contact details, pet species/breed histories, vaccination certificates, diagnostic images, and billing details strictly to deliver veterinary, grooming, and boarding care.",
-                  "Your information is never sold, rented, or disclosed to unrelated third-party marketers."
-                ]
-              },
-              {
-                "id": "pr2",
-                "title": "2. Record Transfers & Insurance Claims",
-                "paragraphs": [
-                  "Upon your request, we transfer digital medical charts, radiographs, and vaccination certificates directly to referring specialists, boarding partners, or your pet insurance provider."
-                ]
-              },
-              {
-                "id": "pr3",
-                "title": "3. Suite Camera & Photo Updates",
-                "paragraphs": [
-                  "Live suite streams and evening photo journals are encrypted and accessible only to authorized guardians listed on your pet's sanctuary account."
-                ]
-              },
-              {
-                "id": "pr4",
-                "title": "4. Data Security & Access Rights",
-                "paragraphs": [
-                  "You may request a full export or update of your pet's medical chart anytime by emailing care@pawsenpetwellness.com."
-                ]
-              }
-            ]
-          },
-          "terms": {
-            "label": "Hospital & Sanctuary Standards",
-            "title": "Care Terms, Vaccines",
-            "titleHighlight": "& Scheduling Policy",
-            "text": "Clear guidelines designed to protect the health, safety, and calm atmosphere of every animal in our care.",
-            "updatedLabel": "Effective Date",
-            "updatedDate": "December 1, 2026",
-            "sections": [
-              {
-                "id": "tr1",
-                "title": "1. Appointment & Spa Cancellations",
-                "paragraphs": [
-                  "Because we reserve dedicated 40-minute exam windows and one-on-one spa stylists, please notify us at least 24 hours ahead to reschedule without fee."
-                ]
-              },
-              {
-                "id": "tr2",
-                "title": "2. Vaccination & Parasite Standards",
-                "paragraphs": [
-                  "Boarding and grooming guests must have current core vaccinations (Rabies, DHPP, Bordetella for dogs; Rabies and FVRCP for cats) and active flea/tick prevention."
-                ]
-              },
-              {
-                "id": "tr3",
-                "title": "3. Written Medical Estimates",
-                "paragraphs": [
-                  "All diagnostic, dental, and surgical procedures include an itemized estimate reviewed with you before treatment, except during immediate life-saving stabilization."
-                ]
-              },
-              {
-                "id": "tr4",
-                "title": "4. Emergency Medical Authorization",
-                "paragraphs": [
-                  "Boarding guardians authorize our on-site veterinary team to provide immediate supportive care if an urgent medical symptom arises while unreachable."
-                ]
-              }
-            ]
-          }
-        },
-        "SpecialtyPages": {
-          "veterinaryCare": {
-            "label": "AAHA Accredited Medicine",
-            "title": "Thoughtful medicine for every",
-            "titleHighlight": "lifespan & species",
-            "text": "Our hospital combines unhurried physical examinations with on-site diagnostics, minimally invasive surgery, and gentle fear-free nursing.",
-            "image": "/images/hero/hero-vet-exam.jpg",
-            "imageAlt": "Veterinarian conducting a gentle nose-to-tail exam on a Golden Retriever",
-            "facts": [
-              { "id": "vf1", "icon": "PiClock", "label": "Exam Window", "value": "40 Mins" },
-              { "id": "vf2", "icon": "PiHeartbeat", "label": "Lab Turnaround", "value": "15 Mins" },
-              { "id": "vf3", "icon": "PiShieldCheck", "label": "Accreditation", "value": "AAHA Elite" }
-            ],
-            "highlights": [
-              { "id": "vh1", "icon": "PiStethoscope", "title": "Nose-to-Tail Wellness", "text": "Comprehensive cardiac, dental, skin, and joint screening at every age." },
-              { "id": "vh2", "icon": "PiFirstAid", "title": "Safe Surgical Suite", "text": "Multiparameter monitoring and dedicated recovery nurses for every procedure." },
-              { "id": "vh3", "icon": "PiRabbit", "title": "Feline & Exotic Wing", "text": "Predator-free quiet rooms calibrated for cats, rabbits, and birds." },
-              { "id": "vh4", "icon": "PiFileText", "title": "Transparent Estimates", "text": "Every diagnostic and treatment option explained clearly upfront." }
-            ],
-            "checklistTitle": "Core Clinical Capabilities",
-            "checklist": [
-              "Puppy, kitten & senior wellness checkups",
-              "Full-mouth digital dental X-rays & extractions",
-              "Abdominal ultrasound & echocardiograms",
-              "Laser therapy & arthritis management"
-            ],
-            "primaryButton": { "text": "Book a Vet Visit", "url": "/book-appointment" },
-            "secondaryButton": { "text": "View Wellness Plans", "url": "/wellness-plans" }
-          },
-          "emergencyCare": {
-            "label": "24/7 Urgent & Critical Triage",
-            "title": "Immediate veterinary help",
-            "titleHighlight": "when every minute matters",
-            "text": "Call our triage line before driving in so our ICU nurses prepare oxygen, stabilization beds, and your pet's digital chart ahead of arrival.",
-            "image": "/images/services/diagnostics-lab.jpg",
-            "imageAlt": "Veterinary emergency and diagnostic ultrasound care suite",
-            "facts": [
-              { "id": "ef1", "icon": "PiSiren", "label": "Nurse Triage", "value": "24 / 7" },
-              { "id": "ef2", "icon": "PiTimer", "label": "Arrival Stabilization", "value": "< 3 Mins" },
-              { "id": "ef3", "icon": "PiPhoneCall", "label": "Urgent Line", "value": "555-0194" }
-            ],
-            "highlights": [
-              { "id": "eh1", "icon": "PiWarningCircle", "title": "Toxin & Ingestion Care", "text": "Rapid decontamination for chocolate, grapes, lilies, xylitol, and medications." },
-              { "id": "eh2", "icon": "PiFirstAidKit", "title": "Trauma & Laceration Repair", "text": "Warm analgesia, sterile wound closure, and point-of-care ultrasound." },
-              { "id": "eh3", "icon": "PiHeartbeat", "title": "Oxygen & ICU Monitoring", "text": "Temperature-controlled oxygen kennels for respiratory distress." },
-              { "id": "eh4", "icon": "PiPhoneCall", "title": "Call-Ahead Nurse Prep", "text": "Direct phone guidance so you never guess whether to wait or come in." }
-            ],
-            "checklistTitle": "Seek Immediate Care For",
-            "checklist": [
-              "Labored breathing, pale gums, or collapse",
-              "Repeated vomiting, bloating, or unproductive retching",
-              "Suspected poison, human meds, or lily ingestion",
-              "Seizures, sudden paralysis, or eye injuries"
-            ],
-            "primaryButton": { "text": "Call +1 (503) 555-0194", "url": "tel:+15035550194" },
-            "secondaryButton": { "text": "Reserve Urgent Slot", "url": "/book-appointment" }
-          },
-          "groomingSpa": {
-            "label": "Botanical Hydro-Spa",
-            "title": "Calm one-on-one grooming",
-            "titleHighlight": "designed for sensitive coats",
-            "text": "Our quiet limestone spa pairs organic oatmeal baths and micro-bubble deep cleansing with zero cage drying and gentle breed styling.",
-            "image": "/images/hero/hero-grooming-spa.jpg",
-            "imageAlt": "Cavalier Spaniel wrapped in an oatmeal linen towel in grooming spa",
-            "facts": [
-              { "id": "gf1", "icon": "PiBathtub", "label": "Cage Dryers", "value": "Zero" },
-              { "id": "gf2", "icon": "PiScissors", "label": "Ratio", "value": "1-on-1" },
-              { "id": "gf3", "icon": "PiSparkle", "label": "Bath Tech", "value": "Micro-Bubble" }
-            ],
-            "highlights": [
-              { "id": "gh1", "icon": "PiLeaf", "title": "Botanical Skin Formulas", "text": "Chamomile, colloidal oat, and vet-prescribed dermatology soaks." },
-              { "id": "gh2", "icon": "PiScissors", "title": "Breed & Comfort Cuts", "text": "Hand-scissored finishes and tidy sanitary trims tailored to lifestyle." },
-              { "id": "gh3", "icon": "PiHeart", "title": "Senior & Puppy Pacing", "text": "Orthopedic grooming tables and rest breaks for arthritic seniors." },
-              { "id": "gh4", "icon": "PiCat", "title": "Quiet Cat Spa Days", "text": "Dog-free morning hours dedicated strictly to feline lion trims and de-shedding." }
-            ],
-            "checklistTitle": "Every Full Spa Package Includes",
-            "checklist": [
-              "Double botanical bath & warm conditioning mask",
-              "Low-decibel hand blow-dry & brush-out",
-              "Gentle nail filing, paw balm & ear clean",
-              "Veterinary skin & coat wellness check"
-            ],
-            "primaryButton": { "text": "Book a Spa Session", "url": "/book-appointment" },
-            "secondaryButton": { "text": "Explore Wellness Plans", "url": "/wellness-plans" }
-          },
-          "petBoarding": {
-            "label": "Boutique Suites & Daycare",
-            "title": "Restful overnight stays",
-            "titleHighlight": "watched over by vets",
-            "text": "Travel worry-free knowing your dog or cat is resting in a radiant-heated timber suite with courtyard play and licensed nurses on site.",
-            "image": "/images/hero/hero-cat-boarding.jpg",
-            "imageAlt": "British Shorthair cat lounging on cushions inside a luxury timber boarding suite",
-            "facts": [
-              { "id": "bf1", "icon": "PiHouseLine", "label": "Suite Design", "value": "Sound-Proof" },
-              { "id": "bf2", "icon": "PiCamera", "label": "Updates", "value": "Daily Photos" },
-              { "id": "bf3", "icon": "PiShieldCheck", "label": "Medical Backup", "value": "24/7 On-Site" }
-            ],
-            "highlights": [
-              { "id": "bh1", "icon": "PiDog", "title": "Private Canine Suites", "text": "Glass-front timber suites with elevated orthopedic beds—never wire cages." },
-              { "id": "bh2", "icon": "PiCat", "title": "Sunlit Cat Sunrooms", "text": "Multi-level perches overlooking planted garden greenery." },
-              { "id": "bh3", "icon": "PiPill", "title": "Medical Boarding Ready", "text": "Insulin, seizure meds, and recovery diets administered by nurses." },
-              { "id": "bh4", "icon": "PiUsersThree", "title": "Small Play Groups", "text": "Temperament-matched groups of 6 or fewer in shaded yards." }
-            ],
-            "checklistTitle": "Check-In Packing & Standards",
-            "checklist": [
-              "Bring regular labeled food to prevent tummy upset",
-              "Current Rabies, DHPP/FVRCP & Bordetella records",
-              "One familiar washable blanket or favorite toy",
-              "Optional spa bath before pickup day"
-            ],
-            "primaryButton": { "text": "Reserve a Boarding Suite", "url": "/book-appointment" },
-            "secondaryButton": { "text": "Tour Our Facilities", "url": "/facilities" }
-          },
-          "petTraining": {
-            "label": "Force-Free Behavioral Coaching",
-            "title": "Confident manners built on",
-            "titleHighlight": "trust & positive rewards",
-            "text": "From 10-week puppy socialization to cooperative veterinary handling and leash-reactivity coaching led by certified behaviorists.",
-            "image": "/images/services/puppy-training.jpg",
-            "imageAlt": "Puppy learning positive manners with a certified trainer",
-            "facts": [
-              { "id": "tf1", "icon": "PiBone", "label": "Class Cap", "value": "4 Pups Max" },
-              { "id": "tf2", "icon": "PiMedal", "label": "Methodology", "value": "100% Positive" },
-              { "id": "tf3", "icon": "PiCalendarCheck", "label": "Format", "value": "1-on-1 / Group" }
-            ],
-            "highlights": [
-              { "id": "th1", "icon": "PiSparkle", "title": "Puppy Kindergarten", "text": "Safe early socialization in a hospital-sanitized indoor training studio." },
-              { "id": "th2", "icon": "PiHandshake", "title": "Leash & Recall Mastery", "text": "Calm neighborhood walking without pulling, lunging, or prong collars." },
-              { "id": "th3", "icon": "PiStethoscope", "title": "Cooperative Vet Prep", "text": "Teach your dog to volunteer paws for nail trims and ear checks." },
-              { "id": "th4", "icon": "PiHeart", "title": "Anxiety & Reactivity Support", "text": "Joint trainer + veterinarian plans for separation or noise phobia." }
-            ],
-            "checklistTitle": "Training Programs Offered",
-            "checklist": [
-              "4-week Puppy Foundations (ages 10–20 weeks)",
-              "Adult Leash Manners & Loose-Walk Workshop",
-              "Private In-Home Behavior Consultation",
-              "Fear-Free Vet & Grooming Desensitization"
-            ],
-            "primaryButton": { "text": "Enroll in Training", "url": "/book-appointment" },
-            "secondaryButton": { "text": "Meet Our Specialists", "url": "/team" }
-          },
-          "nutritionPharmacy": {
-            "label": "Clinical Diets & Compounding",
-            "title": "Precision nutrition and",
-            "titleHighlight": "stress-free prescriptions",
-            "text": "Support gut health, skin allergies, kidney longevity, and lean mobility with tailored meal plans and flavored medications.",
-            "image": "/images/services/nutrition-bowl.jpg",
-            "imageAlt": "Balanced fresh pet nutrition bowl",
-            "facts": [
-              { "id": "nf1", "icon": "PiLeaf", "label": "Formulations", "value": "Vet-Guided" },
-              { "id": "nf2", "icon": "PiPill", "label": "Compounding", "value": "Same-Day" },
-              { "id": "nf3", "icon": "PiShieldCheck", "label": "Sourcing", "value": "FDA-Audited" }
-            ],
-            "highlights": [
-              { "id": "nh1", "icon": "PiBowlFood", "title": "Allergy Elimination Trials", "text": "Identify true food triggers systematically without guesswork." },
-              { "id": "nh2", "icon": "PiHeartbeat", "title": "Renal & Cardiac Diets", "text": "Palatable phosphorus- and sodium-balanced therapeutic recipes." },
-              { "id": "nh3", "icon": "PiPill", "title": "Flavored Liquids & Chews", "text": "Fish- or poultry-flavored doses custom sized for cats and exotics." },
-              { "id": "nh4", "icon": "PiCalendarCheck", "title": "Auto-Refill Concierge", "text": "Never run out of monthly heartworm, flea, or thyroid refills." }
-            ],
-            "checklistTitle": "Available Through Our Dispensary",
-            "checklist": [
-              "Therapeutic urinary, GI & skin-barrier diets",
-              "Board-reviewed home-cooked supplement balancers",
-              "Custom transdermal ear-gel & flavored medications",
-              "Same-day local pickup or doorstep courier"
-            ],
-            "primaryButton": { "text": "Book Nutrition Consult", "url": "/book-appointment" },
-            "secondaryButton": { "text": "Read Nutrition Guides", "url": "/blog" }
-          },
-          "petAdoption": {
-            "label": "Sanctuary Rescue Program",
-            "title": "Meet vetted, socialized pets",
-            "titleHighlight": "ready for home",
-            "text": "We partner with regional foster rescues to medically rehabilitate, spay/neuter, microchip, and thoughtfully match companions with loving families.",
-            "image": "/images/cases/case-adoption.jpg",
-            "imageAlt": "Rescued tabby cat relaxing happily with a family",
-            "facts": [
-              { "id": "af1", "icon": "PiHeart", "label": "Placed Forever", "value": "420+ Pets" },
-              { "id": "af2", "icon": "PiStethoscope", "label": "Medical Check", "value": "100% Vetted" },
-              { "id": "af3", "icon": "PiCertificate", "label": "Post-Adoption", "value": "30-Day Support" }
-            ],
-            "highlights": [
-              { "id": "ah1", "icon": "PiShieldCheck", "title": "Full Medical Clearance", "text": "Spayed/neutered, vaccinated, dewormed, and dental-checked prior to placement." },
-              { "id": "ah2", "icon": "PiUsersThree", "title": "Lifestyle Matchmaking", "text": "Foster personality profiles ensure smooth fits with kids, cats, or apartments." },
-              { "id": "ah3", "icon": "PiBone", "title": "Complimentary Trainer Session", "text": "Every adopted dog includes a private first-week settling-in coaching call." },
-              { "id": "ah4", "icon": "PiCalendarCheck", "title": "30-Day Transition Care", "text": "Free follow-up wellness check at Pawsen within your first month together." }
-            ],
-            "checklistTitle": "How Ethical Adoption Works",
-            "checklist": [
-              "Submit a short home & lifestyle profile online",
-              "Meet your matched pet in our calm courtyard lounge",
-              "Review complete veterinary & behavioral chart",
-              "Bring home starter food, leash, and 30-day wellness pass"
-            ],
-            "primaryButton": { "text": "Inquire About Adoption", "url": "/contact-us" },
-            "secondaryButton": { "text": "Read Rescue Stories", "url": "/cases" }
-          },
-          "facilities": {
-            "label": "Architectural Wellness",
-            "title": "Designed for low decibels,",
-            "titleHighlight": "fresh air & sunlit calm",
-            "text": "Every surface at our 9,500 sq ft Alderbrook Lane sanctuary was engineered to soothe animal senses and prevent hospital stress.",
-            "image": "/images/about/clinic-lounge.jpg",
-            "imageAlt": "Sunlit modern veterinary sanctuary reception and oak benches",
-            "facts": [
-              { "id": "ff1", "icon": "PiBuildings", "label": "Campus Size", "value": "9,500 sf" },
-              { "id": "ff2", "icon": "PiLeaf", "label": "Air Exchanges", "value": "12 / Hr" },
-              { "id": "ff3", "icon": "PiDoorOpen", "label": "Private Suites", "value": "18 Suites" }
-            ],
-            "highlights": [
-              { "id": "fh1", "icon": "PiDog", "title": "Acoustic Canine Wing", "text": "Sound-baffled ceilings keep boarding and exam rooms whisper-quiet." },
-              { "id": "fh2", "icon": "PiCat", "title": "Separate Feline Entrance", "text": "Cats bypass barking dogs completely with dedicated lobby and sunrooms." },
-              { "id": "fh3", "icon": "PiFirstAid", "title": "Positive-Pressure Surgery", "text": "HEPA-filtered sterile operating room and heated recovery beds." },
-              { "id": "fh4", "icon": "PiCompass", "title": "Shaded Courtyard Yards", "text": "Drain-clean natural stone and soft turf sanitized continuously." }
-            ],
-            "checklistTitle": "Tour Highlights",
-            "checklist": [
-              "Species-calibrated pheromone diffusers in every suite",
-              "Non-slip matte oak & warm travertine flooring",
-              "Dedicated infectious isolation suite with separate air",
-              "Walk-in tours welcome Tuesday–Saturday afternoons"
-            ],
-            "primaryButton": { "text": "Schedule a Campus Tour", "url": "/book-appointment" },
-            "secondaryButton": { "text": "Explore Photo Gallery", "url": "/gallery" }
-          }
-        },
         "Newsletter": {
           "variants": {
             "PawsenNewsletter1": {
               "label": "Seasonal Wellness Digest",
-              "title": "Monthly vet notes straight",
+              "title": "Monthly vet notes",
               "titleHighlight": "to your inbox",
-              "text": "Seasonal allergy alerts, tick forecasts, and balanced nutrition checklists written by Pawsen doctors—zero spam.",
+              "text": "Seasonal allergy alerts, tick forecasts, and balanced nutrition checklists written by.",
               "emailLabel": "Email address",
               "placeholder": "you@example.com",
               "buttonText": "Subscribe",
+              "sendingText": "Sending...",
               "note": "One thoughtful dispatch per month • Unsubscribe anytime.",
               "successTitle": "You Are Subscribed",
               "successText": "Look out for our next seasonal wellness guide from Dr. Claire Mercer and our care team.",
@@ -1837,14 +2096,28 @@
           "variants": {
             "PawsenTimeline1": {
               "label": "Our Sanctuary Story",
-              "title": "Eighteen years of building",
-              "titleHighlight": "kinder animal care",
-              "text": "From a two-exam neighborhood practice to Portland's integrated veterinary hospital, spa, and boarding sanctuary.",
+              "title": "Eighteen years of",
+              "titleHighlight": "kinder pet care",
+              "text": "From a two-exam neighborhood practice to an integrated veterinary hospital, spa, and sanctuary.",
               "items": [
-                { "id": "tl1", "year": "2008", "title": "Alderbrook Clinic Opens", "text": "Dr. Claire Mercer opens a two-room practice dedicated to unhurried 40-minute appointments." },
-                { "id": "tl2", "year": "2014", "title": "AAHA & Fear-Free Milestone", "text": "Expanded with species-separate dog and cat wings plus in-house digital radiology." },
-                { "id": "tl3", "year": "2020", "title": "Hydro-Spa & Suites Launch", "text": "Added acoustic timber boarding suites, micro-bubble skin spa, and 24/7 nursing triage." },
-                { "id": "tl4", "year": "2026", "title": "Exotic Wing & Rescue Hub", "text": "Opened our dedicated rabbit/avian center and 420+ rescue placements milestone." }
+                {
+                  "id": "tl1",
+                  "year": "2008",
+                  "title": "Alderbrook Clinic Opens",
+                  "text": "Dr. Claire Mercer opened a calm three-room neighborhood clinic in Portland."
+                },
+                {
+                  "id": "tl2",
+                  "year": "2014",
+                  "title": "AAHA & Fear-Free Milestone",
+                  "text": "Expanded with separate dog and cat wings plus in-house digital diagnostics."
+                },
+                {
+                  "id": "tl4",
+                  "year": "2026",
+                  "title": "Exotic Wing & Rescue Hub",
+                  "text": "Launched our dedicated exotic wing and surpassed 420 local rescue adoptions."
+                }
               ]
             }
           }
@@ -1853,14 +2126,1024 @@
           "variants": {
             "PawsenValues1": {
               "label": "Our Guiding Principles",
-              "title": "Four promises behind every",
-              "titleHighlight": "diagnosis & cuddle",
-              "text": "Every clinician, stylist, and concierge practices around these four non-negotiable standards.",
+              "title": "Three promises behind",
+              "titleHighlight": "every visit",
+              "text": "Core standards practiced by every clinician, stylist, and concierge.",
               "items": [
-                { "id": "v1", "icon": "PiHeart", "title": "Zero Force Handling", "text": "We pause, pivot, or reschedule rather than restrain an overwhelmed animal." },
-                { "id": "v2", "icon": "PiStethoscope", "title": "Evidence Over Guesswork", "text": "In-house blood, imaging, and dental X-rays ensure decisions rest on real data." },
-                { "id": "v3", "icon": "PiFileText", "title": "Radical Price Clarity", "text": "Written estimates before any diagnostic or procedure—no surprise invoices." },
-                { "id": "v4", "icon": "PiShieldCheck", "title": "Continuous Care Loop", "text": "Medical, grooming, boarding, and nutrition charts stay unified under one roof." }
+                {
+                  "id": "v1",
+                  "icon": "PiHeart",
+                  "title": "Zero Force Handling",
+                  "text": "We pause, adapt, or reschedule rather than restrain an anxious animal."
+                },
+                {
+                  "id": "v2",
+                  "icon": "PiStethoscope",
+                  "title": "Evidence Over Guesswork",
+                  "text": "In-house blood, imaging, and dental X-rays ensure care rests on clear data."
+                },
+                {
+                  "id": "v3",
+                  "icon": "PiFileText",
+                  "title": "Radical Price Clarity",
+                  "text": "Written estimates before any diagnostic or procedure mean zero surprises."
+                }
+              ]
+            }
+          }
+        },
+        "SpecialtyOverview": {
+          "variants": {
+            "PawsenVetCare1": {
+              "label": "AAHA Accredited Medicine",
+              "title": "Thoughtful care for",
+              "titleHighlight": "every life stage",
+              "text": "Our hospital pairs unhurried physical exams with on-site diagnostics, surgery, and fear-free nursing.",
+              "image": "/images/hero/hero-vet-exam.jpg",
+              "imageAlt": "Veterinarian conducting a gentle nose-to-tail exam on a Golden Retriever",
+              "facts": [
+                {
+                  "id": "vf1",
+                  "icon": "PiClock",
+                  "label": "Exam Window",
+                  "value": "40 Mins"
+                },
+                {
+                  "id": "vf2",
+                  "icon": "PiHeartbeat",
+                  "label": "Lab Turnaround",
+                  "value": "15 Mins"
+                },
+                {
+                  "id": "vf3",
+                  "icon": "PiShieldCheck",
+                  "label": "Accreditation",
+                  "value": "AAHA Elite"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "vh1",
+                  "icon": "PiStethoscope",
+                  "title": "Nose-to-Tail Wellness",
+                  "text": "Comprehensive cardiac, dental, skin, and joint screening at every age."
+                },
+                {
+                  "id": "vh2",
+                  "icon": "PiFirstAid",
+                  "title": "Safe Surgical Suite",
+                  "text": "Multiparameter monitoring and dedicated recovery nurses for every procedure."
+                }
+              ],
+              "checklistTitle": "Core Clinical Capabilities",
+              "checklist": [
+                "Puppy, kitten & senior wellness checkups",
+                "Full-mouth digital dental X-rays & extractions",
+                "Abdominal ultrasound & echocardiograms"
+              ],
+              "primaryButton": {
+                "text": "Book a Vet Visit",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "View Wellness Plans",
+                "url": "/plans"
+              }
+            },
+            "PawsenEmergencyCare1": {
+              "label": "24/7 Urgent & Critical Triage",
+              "title": "Immediate vet help",
+              "titleHighlight": "when it matters",
+              "text": "Call our triage line before arriving so ICU nurses prepare oxygen, stabilization beds, and your chart.",
+              "image": "/images/services/diagnostics-lab.jpg",
+              "imageAlt": "Veterinary emergency and diagnostic ultrasound care suite",
+              "facts": [
+                {
+                  "id": "ef1",
+                  "icon": "PiSiren",
+                  "label": "Nurse Triage",
+                  "value": "24 / 7"
+                },
+                {
+                  "id": "ef2",
+                  "icon": "PiTimer",
+                  "label": "Arrival Stabilization",
+                  "value": "< 3 Mins"
+                },
+                {
+                  "id": "ef3",
+                  "icon": "PiPhoneCall",
+                  "label": "Urgent Line",
+                  "value": "0000000000"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "eh1",
+                  "icon": "PiWarningCircle",
+                  "title": "Toxin & Ingestion Care",
+                  "text": "Rapid decontamination for chocolate, grapes, lilies, xylitol, and medications."
+                },
+                {
+                  "id": "eh2",
+                  "icon": "PiFirstAidKit",
+                  "title": "Trauma & Laceration Repair",
+                  "text": "Warm analgesia, sterile wound closure, and point-of-care ultrasound."
+                }
+              ],
+              "checklistTitle": "Seek Immediate Care For",
+              "checklist": [
+                "Labored breathing, pale gums, or collapse",
+                "Repeated vomiting, bloating, or unproductive retching",
+                "Suspected poison, human meds, or lily ingestion"
+              ],
+              "primaryButton": {
+                "text": "Call +1 0000000000",
+                "url": "tel:+10000000000"
+              },
+              "secondaryButton": {
+                "text": "Reserve Urgent Slot",
+                "url": "/book-a-visit"
+              }
+            },
+            "PawsenGroomingSpa1": {
+              "label": "Botanical Hydro-Spa",
+              "title": "Calm spa grooming",
+              "titleHighlight": "for sensitive coats",
+              "text": "Our quiet limestone spa pairs organic oatmeal baths and micro-bubble cleansing with zero cage drying.",
+              "image": "/images/hero/hero-grooming-spa.jpg",
+              "imageAlt": "Cavalier Spaniel wrapped in an oatmeal linen towel in grooming spa",
+              "facts": [
+                {
+                  "id": "gf1",
+                  "icon": "PiBathtub",
+                  "label": "Cage Dryers",
+                  "value": "Zero"
+                },
+                {
+                  "id": "gf2",
+                  "icon": "PiScissors",
+                  "label": "Ratio",
+                  "value": "1-on-1"
+                },
+                {
+                  "id": "gf3",
+                  "icon": "PiSparkle",
+                  "label": "Bath Tech",
+                  "value": "Micro-Bubble"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "gh1",
+                  "icon": "PiLeaf",
+                  "title": "Botanical Skin Formulas",
+                  "text": "Chamomile, colloidal oat, and vet-prescribed dermatology soaks."
+                },
+                {
+                  "id": "gh2",
+                  "icon": "PiScissors",
+                  "title": "Breed & Comfort Cuts",
+                  "text": "Hand-scissored finishes and tidy sanitary trims tailored to lifestyle."
+                }
+              ],
+              "checklistTitle": "Every Full Spa Package Includes",
+              "checklist": [
+                "Double botanical bath & warm conditioning mask",
+                "Low-decibel hand blow-dry & brush-out",
+                "Gentle nail filing, paw balm & ear clean"
+              ],
+              "primaryButton": {
+                "text": "Book a Spa Session",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Explore Wellness Plans",
+                "url": "/plans"
+              }
+            },
+            "PawsenPetBoarding1": {
+              "label": "Boutique Suites & Daycare",
+              "title": "Restful stays",
+              "titleHighlight": "watched by vets",
+              "text": "Travel worry-free knowing your dog or cat rests in a radiant-heated suite with supervised courtyard play.",
+              "image": "/images/hero/hero-cat-boarding.jpg",
+              "imageAlt": "British Shorthair cat lounging on cushions inside a luxury timber boarding suite",
+              "facts": [
+                {
+                  "id": "bf1",
+                  "icon": "PiHouseLine",
+                  "label": "Suite Design",
+                  "value": "Sound-Proof"
+                },
+                {
+                  "id": "bf2",
+                  "icon": "PiCamera",
+                  "label": "Updates",
+                  "value": "Daily Photos"
+                },
+                {
+                  "id": "bf3",
+                  "icon": "PiShieldCheck",
+                  "label": "Medical Backup",
+                  "value": "24/7 On-Site"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "bh1",
+                  "icon": "PiDog",
+                  "title": "Private Canine Suites",
+                  "text": "Glass-front timber suites with elevated orthopedic beds—never wire cages."
+                },
+                {
+                  "id": "bh2",
+                  "icon": "PiCat",
+                  "title": "Sunlit Cat Sunrooms",
+                  "text": "Multi-level perches overlooking planted garden greenery."
+                }
+              ],
+              "checklistTitle": "Check-In Packing & Standards",
+              "checklist": [
+                "Bring regular labeled food to prevent tummy upset",
+                "Current Rabies, DHPP/FVRCP & Bordetella records",
+                "One familiar washable blanket or favorite toy"
+              ],
+              "primaryButton": {
+                "text": "Reserve a Boarding Suite",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Explore Services",
+                "url": "/services"
+              }
+            },
+            "PawsenPetTraining1": {
+              "label": "Force-Free Behavioral Coaching",
+              "title": "Confident manners",
+              "titleHighlight": "built on trust",
+              "text": "From puppy socialization to leash-reactivity coaching led by certified fear-free trainers.",
+              "image": "/images/services/puppy-training.jpg",
+              "imageAlt": "Puppy learning positive manners with a certified trainer",
+              "facts": [
+                {
+                  "id": "tf1",
+                  "icon": "PiBone",
+                  "label": "Class Cap",
+                  "value": "4 Pups Max"
+                },
+                {
+                  "id": "tf2",
+                  "icon": "PiMedal",
+                  "label": "Methodology",
+                  "value": "100% Positive"
+                },
+                {
+                  "id": "tf3",
+                  "icon": "PiCalendarCheck",
+                  "label": "Format",
+                  "value": "1-on-1 / Group"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "th1",
+                  "icon": "PiSparkle",
+                  "title": "Puppy Kindergarten",
+                  "text": "Safe early socialization in a hospital-sanitized indoor training studio."
+                },
+                {
+                  "id": "th2",
+                  "icon": "PiHandshake",
+                  "title": "Leash & Recall Mastery",
+                  "text": "Calm neighborhood walking without pulling, lunging, or prong collars."
+                }
+              ],
+              "checklistTitle": "Training Programs Offered",
+              "checklist": [
+                "4-week Puppy Foundations (ages 10–20 weeks)",
+                "Adult Leash Manners & Loose-Walk Workshop",
+                "Private In-Home Behavior Consultation"
+              ],
+              "primaryButton": {
+                "text": "Enroll in Training",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Meet Our Specialists",
+                "url": "/team"
+              }
+            },
+            "PawsenNutritionPharmacy1": {
+              "label": "Clinical Diets & Compounding",
+              "title": "Precision nutrition",
+              "titleHighlight": "& gentle pharmacy",
+              "text": "Support gut health, skin allergies, and mobility with tailored meal plans and our on-site pharmacy.",
+              "image": "/images/services/nutrition-bowl.jpg",
+              "imageAlt": "Balanced fresh pet nutrition bowl",
+              "facts": [
+                {
+                  "id": "nf1",
+                  "icon": "PiLeaf",
+                  "label": "Formulations",
+                  "value": "Vet-Guided"
+                },
+                {
+                  "id": "nf2",
+                  "icon": "PiPill",
+                  "label": "Compounding",
+                  "value": "Same-Day"
+                },
+                {
+                  "id": "nf3",
+                  "icon": "PiShieldCheck",
+                  "label": "Sourcing",
+                  "value": "FDA-Audited"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "nh1",
+                  "icon": "PiBowlFood",
+                  "title": "Allergy Elimination Trials",
+                  "text": "Identify true food triggers systematically without guesswork."
+                },
+                {
+                  "id": "nh2",
+                  "icon": "PiHeartbeat",
+                  "title": "Renal & Cardiac Diets",
+                  "text": "Palatable phosphorus- and sodium-balanced therapeutic recipes."
+                }
+              ],
+              "checklistTitle": "Available Through Our Dispensary",
+              "checklist": [
+                "Therapeutic urinary, GI & skin-barrier diets",
+                "Board-reviewed home-cooked supplement balancers",
+                "Custom transdermal ear-gel & flavored medications"
+              ],
+              "primaryButton": {
+                "text": "Book Nutrition Consult",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Read Nutrition Guides",
+                "url": "/journal"
+              }
+            },
+            "PawsenPetAdoption1": {
+              "label": "Sanctuary Rescue Program",
+              "title": "Meet vetted pets",
+              "titleHighlight": "ready for home",
+              "text": "We partner with regional foster rescues to medically rehabilitate and match rescued pets with families.",
+              "image": "/images/cases/case-adoption.jpg",
+              "imageAlt": "Rescued tabby cat relaxing happily with a family",
+              "facts": [
+                {
+                  "id": "af1",
+                  "icon": "PiHeart",
+                  "label": "Placed Forever",
+                  "value": "420+ Pets"
+                },
+                {
+                  "id": "af2",
+                  "icon": "PiStethoscope",
+                  "label": "Medical Check",
+                  "value": "100% Vetted"
+                },
+                {
+                  "id": "af3",
+                  "icon": "PiCertificate",
+                  "label": "Post-Adoption",
+                  "value": "30-Day Support"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "ah1",
+                  "icon": "PiShieldCheck",
+                  "title": "Full Medical Clearance",
+                  "text": "Spayed/neutered, vaccinated, dewormed, and dental-checked prior to placement."
+                },
+                {
+                  "id": "ah2",
+                  "icon": "PiUsersThree",
+                  "title": "Lifestyle Matchmaking",
+                  "text": "Foster personality profiles ensure smooth fits with kids, cats, or apartments."
+                }
+              ],
+              "checklistTitle": "How Ethical Adoption Works",
+              "checklist": [
+                "Submit a short home & lifestyle profile online",
+                "Meet your matched pet in our calm courtyard lounge",
+                "Review complete veterinary & behavioral chart"
+              ],
+              "primaryButton": {
+                "text": "Inquire About Adoption",
+                "url": "/contact"
+              },
+              "secondaryButton": {
+                "text": "Read Rescue Stories",
+                "url": "/adoption"
+              }
+            },
+            "PawsenFacilities1": {
+              "label": "Architectural Wellness",
+              "title": "Designed for quiet,",
+              "titleHighlight": "sunlit comfort",
+              "text": "Every surface at our Alderbrook Lane sanctuary is engineered to soothe senses and protect air quality.",
+              "image": "/images/about/clinic-lounge.jpg",
+              "imageAlt": "Sunlit modern veterinary sanctuary reception and oak benches",
+              "facts": [
+                {
+                  "id": "ff1",
+                  "icon": "PiBuildings",
+                  "label": "Campus Size",
+                  "value": "9,500 sf"
+                },
+                {
+                  "id": "ff2",
+                  "icon": "PiLeaf",
+                  "label": "Air Exchanges",
+                  "value": "12 / Hr"
+                },
+                {
+                  "id": "ff3",
+                  "icon": "PiDoorOpen",
+                  "label": "Private Suites",
+                  "value": "18 Suites"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "fh1",
+                  "icon": "PiDog",
+                  "title": "Acoustic Canine Wing",
+                  "text": "Sound-baffled ceilings keep boarding and exam rooms whisper-quiet."
+                },
+                {
+                  "id": "fh2",
+                  "icon": "PiCat",
+                  "title": "Separate Feline Entrance",
+                  "text": "Cats bypass barking dogs completely with dedicated lobby and sunrooms."
+                }
+              ],
+              "checklistTitle": "Tour Highlights",
+              "checklist": [
+                "Species-calibrated pheromone diffusers in every suite",
+                "Non-slip matte oak & warm travertine flooring",
+                "Dedicated infectious isolation suite with separate air"
+              ],
+              "primaryButton": {
+                "text": "Schedule a Campus Tour",
+                "url": "/book-a-visit"
+              },
+              "secondaryButton": {
+                "text": "Explore Photo Gallery",
+                "url": "/gallery"
+              }
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "PawsenPrivacy1": {
+              "label": "Client Trust & HIPAA-Grade Care",
+              "title": "Privacy & Pet Medical",
+              "titleHighlight": "Records Policy",
+              "text": "How Pawsen Veterinary & Pet Sanctuary collects, secures, and shares records only with your consent.",
+              "sections": [
+                {
+                  "id": "pr1",
+                  "title": "What we collect",
+                  "paragraphs": [
+                    "We keep the details you provide when booking a visit or stay: your name, contact info, pet medical history, vaccination records, and billing details.",
+                    "When you browse our website, we also receive basic technical information such as browser type and the pages you open."
+                  ]
+                },
+                {
+                  "id": "pr2",
+                  "title": "How we use & share it",
+                  "paragraphs": [
+                    "We use your details to coordinate veterinary visits, spa care, boarding updates, and appointment reminders.",
+                    "Upon your request, we transfer digital medical charts, radiographs, and vaccination certificates directly to specialists or pet insurers."
+                  ]
+                },
+                {
+                  "id": "pr3",
+                  "title": "Suite cameras & access",
+                  "paragraphs": [
+                    "Live boarding suite streams and evening photo journals are encrypted and accessible only to authorized guardians listed on your pet's account.",
+                    "You may request a full export or update of your pet's records anytime by writing to info@xyz.com."
+                  ]
+                }
+              ]
+            },
+            "PawsenTerms1": {
+              "label": "Hospital & Sanctuary Standards",
+              "title": "Care Terms, Vaccines",
+              "titleHighlight": "& Policy",
+              "text": "Clear guidelines designed to protect the health, safety, and calm atmosphere of every animal in our care.",
+              "sections": [
+                {
+                  "id": "tr1",
+                  "title": "Appointments & cancellations",
+                  "paragraphs": [
+                    "Because we reserve dedicated 40-minute exam windows and one-on-one spa stylists, please notify us at least 24 hours ahead to reschedule without a fee.",
+                    "Same-day urgent openings remain available for sudden illness or injury—please call +1 0000000000 before arriving."
+                  ]
+                },
+                {
+                  "id": "tr2",
+                  "title": "Vaccination standards",
+                  "paragraphs": [
+                    "Boarding and grooming guests must have current core vaccinations (Rabies, DHPP, Bordetella for dogs; Rabies and FVRCP for cats) plus active flea/tick prevention.",
+                    "Our concierge verifies records automatically with your prior clinic before check-in."
+                  ]
+                },
+                {
+                  "id": "tr3",
+                  "title": "Written medical estimates",
+                  "paragraphs": [
+                    "All diagnostic, dental, and surgical procedures include an itemized written estimate reviewed with you before treatment begins.",
+                    "Boarding guardians authorize our on-site veterinary team to provide supportive stabilization if an urgent symptom arises while unreachable."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NotFound": {
+          "variants": {
+            "PawsenNotFound1": {
+              "code": "404",
+              "label": "Page Not Found",
+              "title": "This trail wandered off the leash",
+              "text": "The page you are looking for may have moved or been retired. Return home or book directly with our care concierge.",
+              "buttonText": "Return Home",
+              "buttonUrl": "/",
+              "image": "/images/common/cta-garden-dog.jpg",
+              "imageAlt": "Smiling Australian Shepherd waiting in the sunlit sanctuary courtyard"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "PawsenHeader1",
+            "Footer": "Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "PawsenHero1"
+                },
+                {
+                  "key": "AboutUs",
+                  "component": "PawsenAboutUs1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "PawsenStats1"
+                },
+                {
+                  "key": "Services",
+                  "component": "PawsenServices1"
+                },
+                {
+                  "key": "BeforeAfter",
+                  "component": "PawsenBeforeAfter1"
+                },
+                {
+                  "key": "Plans",
+                  "component": "PawsenPlans1"
+                },
+                {
+                  "key": "Cases",
+                  "component": "PawsenCases1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "PawsenTestimonials1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "PawsenBlogs1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "about": {
+              "components": [
+                {
+                  "key": "AboutUs",
+                  "component": "PawsenAboutUs1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "PawsenStats1"
+                },
+                {
+                  "key": "Timeline",
+                  "component": "PawsenTimeline1"
+                },
+                {
+                  "key": "Values",
+                  "component": "PawsenValues1"
+                },
+                {
+                  "key": "Team",
+                  "component": "PawsenTeam1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "Services",
+                  "component": "PawsenServices1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "services/[slug]": {
+              "components": [
+                {
+                  "key": "ServiceOverview",
+                  "component": "PawsenServices1"
+                },
+                {
+                  "key": "RelatedServices",
+                  "component": "PawsenServices1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "veterinary-care": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenVetCare1"
+                },
+                {
+                  "key": "Services",
+                  "component": "PawsenServices1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "emergency-care": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenEmergencyCare1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "PawsenFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "grooming-spa": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenGroomingSpa1"
+                },
+                {
+                  "key": "BeforeAfter",
+                  "component": "PawsenBeforeAfter1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "boarding-spa": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenPetBoarding1"
+                },
+                {
+                  "key": "BeforeAfter",
+                  "component": "PawsenBeforeAfter1"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "PawsenGallery1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "pet-training": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenPetTraining1"
+                },
+                {
+                  "key": "Process",
+                  "component": "PawsenProcess1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "nutrition-pharmacy": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenNutritionPharmacy1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "PawsenFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "adoption": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenPetAdoption1"
+                },
+                {
+                  "key": "Cases",
+                  "component": "PawsenCases1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "adoption/[slug]": {
+              "components": [
+                {
+                  "key": "CaseDetail",
+                  "component": "PawsenCases1"
+                },
+                {
+                  "key": "Cases",
+                  "component": "PawsenCases1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "plans": {
+              "components": [
+                {
+                  "key": "Plans",
+                  "component": "PawsenPlans1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "PawsenFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "how-it-works": {
+              "components": [
+                {
+                  "key": "Process",
+                  "component": "PawsenProcess1"
+                },
+                {
+                  "key": "Why",
+                  "component": "PawsenWhy1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "facilities": {
+              "components": [
+                {
+                  "key": "SpecialtyOverview",
+                  "component": "PawsenFacilities1"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "PawsenGallery1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "team": {
+              "components": [
+                {
+                  "key": "Team",
+                  "component": "PawsenTeam1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "Gallery",
+                  "component": "PawsenGallery1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "testimonials": {
+              "components": [
+                {
+                  "key": "Testimonials",
+                  "component": "PawsenTestimonials1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "PawsenStats1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "service-areas": {
+              "components": [
+                {
+                  "key": "ServiceAreas",
+                  "component": "PawsenServiceAreas1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "Faq",
+                  "component": "PawsenFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "journal": {
+              "components": [
+                {
+                  "key": "Blogs",
+                  "component": "PawsenBlogs1"
+                },
+                {
+                  "key": "Newsletter",
+                  "component": "PawsenNewsletter1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "blog/[slug]": {
+              "components": [
+                {
+                  "key": "BlogDetail",
+                  "component": "PawsenBlogs1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "PawsenBlogs1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "book-a-visit": {
+              "components": [
+                {
+                  "key": "Booking",
+                  "component": "PawsenBooking1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "PawsenFaq1"
+                }
+              ]
+            },
+            "contact": {
+              "components": [
+                {
+                  "key": "Contact",
+                  "component": "PawsenContact1"
+                },
+                {
+                  "key": "ServiceAreas",
+                  "component": "PawsenServiceAreas1"
+                }
+              ]
+            },
+            "careers": {
+              "components": [
+                {
+                  "key": "Careers",
+                  "component": "PawsenCareers1"
+                },
+                {
+                  "key": "Values",
+                  "component": "PawsenValues1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "PawsenPrivacy1"
+                }
+              ]
+            },
+            "terms-and-conditions": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "PawsenTerms1"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "Sitemap",
+                  "component": "PawsenSitemap1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "PawsenCta1"
+                }
+              ]
+            },
+            "not-found": {
+              "components": [
+                {
+                  "key": "NotFound",
+                  "component": "PawsenNotFound1"
+                }
               ]
             }
           }
