@@ -16,7 +16,7 @@ export const Sitemap = ({ data }: Props) => {
       <div className={container}>
         <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} align="center" />
 
-        <ul className="mt-7 grid gap-5 sm:grid-cols-2 lg:mt-[2.8rem] lg:grid-cols-3 lg:gap-[2rem]">
+        <ul className={`mt-7 grid gap-5 sm:grid-cols-2 lg:mt-[2.8rem] lg:gap-[2rem] ${data.groups.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {data.groups.map((group) => (
             <li key={group.id} className={`${cardClass} min-w-0 p-5 sm:p-6 lg:p-[2.2rem]`}>
               <div className="flex items-center gap-3 border-b border-[var(--color-border)] pb-3.5 lg:gap-[1.2rem] lg:pb-[1.4rem]">

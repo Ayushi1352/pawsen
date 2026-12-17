@@ -882,7 +882,7 @@
               "label": "Our Sanctuary Philosophy",
               "title": "Clinical precision,",
               "titleHighlight": "gentle companionship",
-              "text": "Pawsen was founded to replace cold, hurried clinic visits with warm architectural spaces, quiet acoustic design,.",
+              "text": "Pawsen was founded to replace cold, hurried clinic visits with warm architectural spaces, quiet acoustic design, and unhurried fear-free care.",
               "primaryImage": "/images/about/clinic-lounge.jpg",
               "primaryImageAlt": "Sunlit modern veterinary reception lounge with oak seating and Australian Shepherd",
               "secondaryImage": "/images/about/vet-kitten-portrait.jpg",
@@ -1062,7 +1062,7 @@
                   "category": "specialty",
                   "icon": "PiBone",
                   "image": "/images/services/puppy-training.jpg",
-                  "imageAlt": "Happy puppy learning positive reinforcement cues with a certified trainer",
+                  "imageAlt": "Certified trainer kneeling on a woven mat offering a reward treat to an attentive golden puppy",
                   "title": "Positive Training & Behavior",
                   "summary": "Puppy classes, leash manners, separation coaching, and calm vet handling sessions.",
                   "duration": "60 Mins",
@@ -1087,7 +1087,7 @@
                   "category": "specialty",
                   "icon": "PiRabbit",
                   "image": "/images/services/exotic-pets.jpg",
-                  "imageAlt": "Gentle exotic veterinarian checking a lop-eared bunny in a quiet consultation room",
+                  "imageAlt": "Veterinarian in sage scrubs gently examining a calm lop-eared rabbit on a clean linen mat",
                   "title": "Rabbit, Avian & Exotic Care",
                   "summary": "Specialized wellness, dental trimming, wing and beak care, and habitat nutrition plans.",
                   "duration": "45 Mins",
@@ -1117,7 +1117,7 @@
               "label": "Coat & Comfort Restoration",
               "title": "Gentle spa care for",
               "titleHighlight": "healthy coats",
-              "text": "Drag the handle to compare a tangled, overgrown double coat before our 90-minute botanical micro-bubble.",
+              "text": "Drag the handle to compare a tangled, overgrown double coat before and after our 90-minute botanical micro-bubble bath and gentle hand-brush finish.",
               "beforeLabel": "Arrival",
               "afterLabel": "After Spa",
               "beforeImage": "/images/compare/grooming-before.jpg",
@@ -1297,7 +1297,7 @@
               "label": "Clinical & Rescue Outcomes",
               "title": "Real recovery stories",
               "titleHighlight": "from our suites",
-              "text": "Explore how integrated diagnostics, gentle rehabilitation, and patient foster care change animal.",
+              "text": "Explore how integrated diagnostics, gentle rehabilitation, and patient foster care transform animal lives.",
               "allLabel": "All Stories",
               "readMoreLabel": "Read Full Case",
               "viewAllText": "Explore Adoption",
@@ -1336,7 +1336,7 @@
                   "species": "Dog",
                   "patientName": "Milo (7y Golden)",
                   "image": "/images/cases/case-mobility.jpg",
-                  "imageAlt": "Golden Retriever joyfully trotting on grass during physical therapy recovery",
+                  "imageAlt": "Happy Golden Retriever trotting across a sunlit green sanctuary courtyard lawn during physical therapy recovery",
                   "title": "Post-Cruciate Hydrotherapy Recovery",
                   "summary": "Restoring full mobility in 10 weeks with underwater treadmills and cold laser therapy.",
                   "outcome": "Full Gait Restored",
@@ -1357,7 +1357,7 @@
                   "species": "Cat",
                   "patientName": "Maple (2y Tabby)",
                   "image": "/images/cases/case-adoption.jpg",
-                  "imageAlt": "Rescued tabby cat curled happily with a family after rehabilitation",
+                  "imageAlt": "Rescued silver tabby cat curled happily on a cream linen cushion beside a smiling family",
                   "title": "Shy Rescue Cat Socialization & Care",
                   "summary": "Helping an anxious shelter cat recover from dental pain into a confident companion.",
                   "outcome": "Adopted Forever",
@@ -1372,19 +1372,19 @@
                   ]
                 },
                 {
-                  "id": "barnaby-allergy",
+                  "id": "oliver-allergy",
                   "slug": "adoption-details",
                   "category": "dental",
                   "species": "Dog",
-                  "patientName": "Barnaby (4y Frenchie)",
+                  "patientName": "Oliver (4y Spaniel)",
                   "image": "/images/hero/hero-grooming-spa.jpg",
-                  "imageAlt": "Small spaniel relaxing after dermatological soothing bath",
+                  "imageAlt": "Cavalier King Charles Spaniel relaxing in an oatmeal towel after a soothing dermatological bath",
                   "title": "Chronic Skin Allergy & Spa Relief",
                   "summary": "Ending seasonal paw licking and ear flares with targeted dermatology and oat baths.",
                   "outcome": "Itch-Free Coat",
                   "duration": "6 Weeks",
                   "url": "/adoption/adoption-details",
-                  "challenge": "Barnaby endured recurring red paws and chronic ear yeast flares every spring and fall.",
+                  "challenge": "Oliver endured recurring red paws and chronic ear yeast flares every spring and fall.",
                   "treatment": "Targeted allergy therapy paired with bi-weekly micro-bubble oat baths calmed his skin barrier.",
                   "result": "His coat grew back thick and glossy with zero ear infections over the following year.",
                   "highlights": [
@@ -1509,7 +1509,7 @@
                   "slug": "blog-details",
                   "category": "nutrition",
                   "image": "/images/services/nutrition-bowl.jpg",
-                  "imageAlt": "Healthy balanced dog food bowl with salmon and fresh vegetables",
+                  "imageAlt": "Cream ceramic bowl with flaked salmon, sweet potato, green beans, and blueberries on an oak counter",
                   "title": "Whole-Food Diet Transition Guide",
                   "excerpt": "A vet-approved 10-day diet transition plan with hydration tips and label-reading advice.",
                   "date": "Dec 04, 2026",
@@ -1637,7 +1637,7 @@
               "label": "Ready When You Are",
               "title": "Calmer care for your",
               "titleHighlight": "best companion",
-              "text": "Reserve a same-week wellness exam, gentle spa session, or private boarding suite tour in under.",
+              "text": "Reserve a same-week wellness exam, gentle spa session, or private boarding suite tour in under two minutes.",
               "image": "/images/common/cta-garden-dog.jpg",
               "imageAlt": "Smiling Australian Shepherd dog sitting in the sunlit Pawsen sanctuary garden",
               "primaryButton": {
@@ -1657,7 +1657,7 @@
               "label": "Compassionate Leadership",
               "title": "Meet the doctors",
               "titleHighlight": "behind gentle care",
-              "text": "Every clinician and caretaker at Pawsen holds Fear-Free certification and trains yearly in.",
+              "text": "Every clinician and caretaker at Pawsen holds Fear-Free certification and trains yearly in gentle low-stress animal handling.",
               "items": [
                 {
                   "id": "t1",
@@ -1680,7 +1680,7 @@
                   "name": "Dr. Priya Nair",
                   "role": "Exotic & Feline Lead Doctor",
                   "image": "/images/team/dr-priya.jpg",
-                  "imageAlt": "Portrait of Dr. Priya Nair, exotic and feline specialist",
+                  "imageAlt": "Portrait of Dr. Priya Nair in slate-teal scrubs cradling a calm lop-eared rabbit",
                   "bio": "Advocates for predator-free exam rooms, rabbit dentistry, and avian care."
                 }
               ]
@@ -1717,25 +1717,49 @@
                   "id": "g1",
                   "category": "clinic",
                   "image": "/images/about/clinic-lounge.jpg",
-                  "imageAlt": "Oak and travertine reception lounge with dog",
+                  "imageAlt": "Oak and travertine reception lounge with Australian Shepherd",
                   "title": "Sunlit Reception Lounge",
                   "caption": "Natural oak seating and calm private suite check-in."
                 },
                 {
                   "id": "g2",
+                  "category": "clinic",
+                  "image": "/images/hero/hero-cat-boarding.jpg",
+                  "imageAlt": "British Shorthair cat relaxing on cushions inside a luxury timber boarding suite",
+                  "title": "Feline Timber Sunrooms",
+                  "caption": "Sound-insulated cat suites with garden views and perches."
+                },
+                {
+                  "id": "g3",
                   "category": "spa",
                   "image": "/images/hero/hero-grooming-spa.jpg",
-                  "imageAlt": "Cavalier Spaniel in oatmeal towel after spa bath",
+                  "imageAlt": "Cavalier Spaniel wrapped in an oatmeal towel after spa bath",
                   "title": "Botanical Hydro-Bath Suite",
                   "caption": "Warm botanical baths with gentle hand-towel drying."
                 },
                 {
                   "id": "g4",
+                  "category": "spa",
+                  "image": "/images/compare/grooming-after.jpg",
+                  "imageAlt": "Freshly groomed fluffy dog wearing a sage-teal scarf after coat care",
+                  "title": "Hand-Scissored Coat Styling",
+                  "caption": "Zero cage drying with soothing chamomile coat conditioning."
+                },
+                {
+                  "id": "g5",
                   "category": "patients",
                   "image": "/images/hero/hero-vet-exam.jpg",
-                  "imageAlt": "Golden Retriever smiling during exam",
+                  "imageAlt": "Golden Retriever smiling during calm cardiac exam",
                   "title": "Unhurried Exam Checkups",
                   "caption": "Unhurried 40-minute exams paced with warm treats."
+                },
+                {
+                  "id": "g6",
+                  "category": "patients",
+                  "image": "/images/services/puppy-training.jpg",
+                  "imageAlt": "Golden puppy practicing positive-reinforcement cues with a trainer",
+                  "title": "Puppy Confidence Studio",
+                  "caption": "Positive-reinforcement socialization in a calm studio."
                 }
               ]
             }
@@ -1851,7 +1875,7 @@
               "label": "Join Our Sanctuary",
               "title": "Build a calm career",
               "titleHighlight": "in animal care",
-              "text": "We cap daily patient loads so doctors, nurses, and stylists leave on time, feel supported, and.",
+              "text": "We cap daily patient loads so doctors, nurses, and stylists leave on time, feel supported, and deliver unhurried care.",
               "applyText": "Apply via Concierge",
               "applyUrl": "/contact",
               "roles": [
@@ -2019,6 +2043,43 @@
                   ]
                 },
                 {
+                  "id": "sg4",
+                  "title": "Specialty Departments",
+                  "icon": "PiPawPrint",
+                  "links": [
+                    {
+                      "id": "sp1",
+                      "label": "Veterinary Care",
+                      "url": "/veterinary-care"
+                    },
+                    {
+                      "id": "sp2",
+                      "label": "24/7 Emergency Care",
+                      "url": "/emergency-care"
+                    },
+                    {
+                      "id": "sp3",
+                      "label": "Botanical Grooming Spa",
+                      "url": "/grooming-spa"
+                    },
+                    {
+                      "id": "sp4",
+                      "label": "Pet Training Studio",
+                      "url": "/pet-training"
+                    },
+                    {
+                      "id": "sp5",
+                      "label": "Nutrition & Pharmacy",
+                      "url": "/nutrition-pharmacy"
+                    },
+                    {
+                      "id": "sp6",
+                      "label": "Sanctuary Facilities",
+                      "url": "/facilities"
+                    }
+                  ]
+                },
+                {
                   "id": "sg3",
                   "title": "Explore & Support",
                   "icon": "PiBookOpenText",
@@ -2080,7 +2141,7 @@
               "label": "Seasonal Wellness Digest",
               "title": "Monthly vet notes",
               "titleHighlight": "to your inbox",
-              "text": "Seasonal allergy alerts, tick forecasts, and balanced nutrition checklists written by.",
+              "text": "Seasonal allergy alerts, tick forecasts, and balanced nutrition checklists written by our veterinary doctors.",
               "emailLabel": "Email address",
               "placeholder": "you@example.com",
               "buttonText": "Subscribe",
@@ -2384,7 +2445,7 @@
               "titleHighlight": "built on trust",
               "text": "From puppy socialization to leash-reactivity coaching led by certified fear-free trainers.",
               "image": "/images/services/puppy-training.jpg",
-              "imageAlt": "Puppy learning positive manners with a certified trainer",
+              "imageAlt": "Certified trainer kneeling on a woven mat rewarding an attentive golden puppy",
               "facts": [
                 {
                   "id": "tf1",
@@ -2440,7 +2501,7 @@
               "titleHighlight": "& gentle pharmacy",
               "text": "Support gut health, skin allergies, and mobility with tailored meal plans and our on-site pharmacy.",
               "image": "/images/services/nutrition-bowl.jpg",
-              "imageAlt": "Balanced fresh pet nutrition bowl",
+              "imageAlt": "Cream ceramic bowl with flaked salmon, sweet potato, green beans, and blueberries",
               "facts": [
                 {
                   "id": "nf1",
@@ -2496,7 +2557,7 @@
               "titleHighlight": "ready for home",
               "text": "We partner with regional foster rescues to medically rehabilitate and match rescued pets with families.",
               "image": "/images/cases/case-adoption.jpg",
-              "imageAlt": "Rescued tabby cat relaxing happily with a family",
+              "imageAlt": "Rescued silver tabby cat relaxing happily on a cushion with an adoptive family",
               "facts": [
                 {
                   "id": "af1",
@@ -2633,7 +2694,7 @@
                   "title": "Suite cameras & access",
                   "paragraphs": [
                     "Live boarding suite streams and evening photo journals are encrypted and accessible only to authorized guardians listed on your pet's account.",
-                    "You may request a full export or update of your pet's records anytime by writing to info@xyz.com."
+                    "You may request a full export or update of your pet's records anytime by writing to care@pawsensanctuary.com."
                   ]
                 }
               ]
@@ -2649,7 +2710,7 @@
                   "title": "Appointments & cancellations",
                   "paragraphs": [
                     "Because we reserve dedicated 40-minute exam windows and one-on-one spa stylists, please notify us at least 24 hours ahead to reschedule without a fee.",
-                    "Same-day urgent openings remain available for sudden illness or injury—please call +1 0000000000 before arriving."
+                    "Same-day urgent openings remain available for sudden illness or injury—please call +1 (503) 555-0194 before arriving."
                   ]
                 },
                 {
