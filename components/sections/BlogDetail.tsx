@@ -24,10 +24,6 @@ export const BlogDetail = ({ post, data }: Props) => (
           <span>{post.date}</span>
           <span>•</span>
           <span>{post.readTime}</span>
-          <span>•</span>
-          <span className="text-[var(--color-ink)]">
-            {post.author} ({post.authorRole})
-          </span>
         </div>
 
         <h2 className="mt-4 font-display text-[clamp(1.4rem,4.9vw,1.7rem)] font-semibold leading-tight text-[var(--color-ink)] sm:text-[2.05rem] lg:mt-[1.4rem] lg:text-[3.15rem]">

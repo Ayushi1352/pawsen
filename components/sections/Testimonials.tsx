@@ -23,7 +23,7 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
           {items.map((item, index) => (
             <li key={item.id} data-reveal data-reveal-delay={(index % 3) * 80} className={`${cardClass} flex min-w-0 flex-col p-5 lg:p-[2.2rem]`}>
               <div className="flex items-center justify-between gap-2">
-                <Stars rating={item.rating} />
+                <Stars rating={item.stars} />
                 <Icon name="PiQuotesFill" className="size-6 text-[var(--color-brand-soft)] lg:size-[2.4rem]" />
               </div>
 
@@ -36,9 +36,6 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
                   <p className="font-display text-[1.04rem] font-semibold text-[var(--color-ink)] sm:text-[1.12rem] lg:text-[1.46rem]">{item.name}</p>
                   <p className="font-sans text-[0.82rem] text-[var(--color-text-muted)] sm:text-[0.88rem] lg:text-[1.1rem]">{item.petInfo}</p>
                 </div>
-                <span className="shrink-0 whitespace-nowrap rounded-full bg-[var(--color-brand-soft)] px-2.5 py-1 font-sans text-[0.8rem] font-bold text-[var(--color-brand)] lg:px-[1rem] lg:py-[0.35rem] lg:text-[1.02rem]">
-                  {item.service}
-                </span>
               </div>
             </li>
           ))}

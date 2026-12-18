@@ -44,16 +44,21 @@ export interface IconCardItem {
   text: string;
 }
 
+export interface PaginationData {
+  label: string;
+  previousLabel: string;
+  nextLabel: string;
+}
+
+export interface TextCardItem {
+  id: string;
+  title: string;
+  text: string;
+}
+
 export interface OptionItem {
   id: string;
   label: string;
-}
-
-export interface FactItem {
-  id: string;
-  icon: string;
-  label: string;
-  value: string;
 }
 
 export interface ContactItem {
@@ -99,9 +104,6 @@ export interface HeaderData {
   buttonUrl: string;
   topBar: {
     items: TopBarItem[];
-    urgentText: string;
-    urgentIcon: string;
-    urgentUrl: string;
   };
 }
 
@@ -150,7 +152,6 @@ export interface GlobalUIData {
 
 export interface HeroSlide {
   id: string;
-  tag: string;
   image: string;
   imageAlt: string;
   title: string;
@@ -158,25 +159,16 @@ export interface HeroSlide {
   text: string;
 }
 
-export interface HeroTrustItem {
-  id: string;
-  icon: string;
-  value: string;
-  label: string;
-}
-
 export interface HeroData {
-  label: string;
   previousLabel: string;
   nextLabel: string;
   showLabel: string;
   primaryButton: ButtonData;
   secondaryButton: ButtonData;
-  trustItems: HeroTrustItem[];
   slides: HeroSlide[];
 }
 
-export type AboutFeatureItem = IconCardItem;
+export type AboutFeatureItem = TextCardItem;
 
 export interface AboutUsData extends HeadingData {
   id?: string;
@@ -184,16 +176,10 @@ export interface AboutUsData extends HeadingData {
   primaryImageAlt: string;
   secondaryImage: string;
   secondaryImageAlt: string;
-  badge: {
-    value: string;
-    label: string;
-  };
   features: AboutFeatureItem[];
-  points: string[];
   buttonText: string;
   buttonUrl: string;
   founder: {
-    initials: string;
     name: string;
     role: string;
   };
@@ -234,6 +220,7 @@ export interface ServicesData extends HeadingData {
   speciesLabel: string;
   categories: OptionItem[];
   items: ServiceItem[];
+  pagination: PaginationData;
 }
 
 export interface BeforeAfterData extends HeadingData {
@@ -245,7 +232,10 @@ export interface BeforeAfterData extends HeadingData {
   afterImageAlt: string;
   sliderLabel: string;
   caption: string;
-  metrics: { id: string; label: string; value: string }[];
+  quote: string;
+  quoteAuthor: string;
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface StatItem {
@@ -262,13 +252,12 @@ export interface StatsData {
 
 export interface ProcessStep {
   id: string;
-  step: string;
-  icon: string;
   title: string;
   text: string;
 }
 
 export interface ProcessData extends HeadingData {
+  stepLabel: string;
   steps: ProcessStep[];
 }
 
@@ -336,25 +325,24 @@ export interface CasesData extends HeadingData {
   };
   categories: OptionItem[];
   items: CaseItem[];
+  pagination: PaginationData;
 }
 
 export interface WhyData extends HeadingData {
   image: string;
   imageAlt: string;
-  chip: string;
   badge: {
     value: string;
     label: string;
   };
-  items: IconCardItem[];
+  items: TextCardItem[];
 }
 
 export interface ReviewItem {
   id: string;
   name: string;
   petInfo: string;
-  service: string;
-  rating: number;
+  stars: number;
   quote: string;
 }
 
@@ -372,8 +360,6 @@ export interface BlogPost {
   excerpt: string;
   date: string;
   readTime: string;
-  author: string;
-  authorRole: string;
   url: string;
   body: string[];
   takeaways: string[];
@@ -389,6 +375,7 @@ export interface BlogsData extends HeadingData {
   buttonUrl: string;
   categories: OptionItem[];
   items: BlogPost[];
+  pagination: PaginationData;
 }
 
 export interface FaqItem {
@@ -436,7 +423,7 @@ export interface GalleryItem {
 export interface GalleryData extends HeadingData {
   allLabel: string;
   closeLabel: string;
-  prevLabel: string;
+  previousLabel: string;
   nextLabel: string;
   categories: OptionItem[];
   items: GalleryItem[];
@@ -495,14 +482,13 @@ export interface BookingPageData extends HeadingData {
 }
 
 export interface FeaturePageSectionData extends HeadingData {
+  note: string;
   image: string;
   imageAlt: string;
-  highlights: IconCardItem[];
+  highlights: TextCardItem[];
   checklistTitle: string;
   checklist: string[];
-  facts: FactItem[];
   primaryButton: ButtonData;
-  secondaryButton?: ButtonData;
 }
 
 export interface CareerRole {
@@ -577,7 +563,7 @@ export interface TimelineData extends HeadingData {
 }
 
 export interface ValuesData extends HeadingData {
-  items: IconCardItem[];
+  items: TextCardItem[];
 }
 
 export interface NotFoundData {

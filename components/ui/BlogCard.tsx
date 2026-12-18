@@ -43,8 +43,7 @@ export const BlogCard = ({ post, readMoreLabel, featured = false }: Props) => (
           {post.excerpt}
         </p>
 
-        <div className="mt-4 flex items-center justify-between gap-3 border-t border-[var(--color-border)] pt-3.5 lg:mt-[1.6rem] lg:pt-[1.2rem]">
-          <span className="min-w-0 font-sans text-[0.85rem] font-semibold text-[var(--color-ink)] sm:text-[0.9rem] lg:text-[1.14rem]">{post.author}</span>
+        <div className="mt-4 flex items-center justify-end gap-3 border-t border-[var(--color-border)] pt-3.5 lg:mt-[1.6rem] lg:pt-[1.2rem]">
           <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap font-sans text-[0.88rem] font-bold text-[var(--color-brand)] transition-colors group-hover:text-[var(--color-ink)] sm:text-[0.94rem] lg:gap-[0.5rem] lg:text-[1.2rem]">
             {readMoreLabel}
             <Icon name="PiArrowRightBold" className={`${buttonArrow} size-3.5 lg:size-[1.15rem]`} />

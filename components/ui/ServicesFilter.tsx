@@ -23,7 +23,7 @@ export const ServicesFilter = ({ data }: Props) => {
           </li>
         ))}
       </ul>
-      <Pagination page={page} totalPages={totalPages} onChange={setPage} />
+      <Pagination data={data.pagination} page={page} totalPages={totalPages} onChange={setPage} />
     </div>
   );
 };

@@ -23,7 +23,7 @@ export const SectionHeading = ({ label, title, titleHighlight, text, align = "le
         }`}
       >
         {title}{" "}
-        <span className={dark ? "text-[var(--color-brand-light)]" : "text-[var(--color-brand)]"}>{titleHighlight}</span>
+        {titleHighlight}
       </h2>
       {text && (
         <p

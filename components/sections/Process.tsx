@@ -1,7 +1,7 @@
 import type { ProcessData } from "@/types/templates.types";
-import { Icon } from "@/components/ui/Icon";
+import { fill } from "@/components/ui/text";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { cardClass, container, sectionSpace, toneClass } from "@/components/ui/classes";
+import { container, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
   data?: ProcessData;
@@ -14,16 +14,13 @@ export const Process = ({ data, tone = "main" }: Props) => {
   return (
     <section className={`${toneClass(tone)} ${sectionSpace}`}>
       <div className={container}>
-        <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} align="center" />
+        <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
         <ol className="mt-7 grid gap-4 sm:grid-cols-2 lg:mt-[2.8rem] lg:grid-cols-4 lg:gap-[1.8rem]">
           {data.steps.map((step, index) => (
-            <li key={step.id} data-reveal data-reveal-delay={index * 70} className={`${cardClass} relative flex min-w-0 flex-col p-5 lg:p-[2rem]`}>
+            <li key={step.id} data-reveal data-reveal-delay={index * 70} className="flex min-w-0 flex-col border-t-2 border-[var(--color-ink)] pt-4 lg:pt-[1.6rem]">
               <div className="flex items-center justify-between gap-3">
-                <span className="grid size-11 place-items-center rounded-xl bg-[var(--color-brand-soft)] text-[var(--color-brand)] lg:size-[4.2rem]">
-                  <Icon name={step.icon} className="size-5 lg:size-[2rem]" />
-                </span>
-                <span className="font-display text-[1.45rem] font-bold text-[var(--color-coral)] sm:text-[1.65rem] lg:text-[2.65rem]">{step.step}</span>
+                <span className="font-sans text-[0.9rem] font-semibold text-[var(--color-text-muted)] lg:text-[1.2rem]">{fill(data.stepLabel, { number: index + 1 })}</span>
               </div>
               <h3 className="mt-4 font-display text-[1.15rem] font-semibold text-[var(--color-ink)] sm:text-[1.26rem] lg:mt-[1.4rem] lg:text-[1.75rem]">
                 {step.title}

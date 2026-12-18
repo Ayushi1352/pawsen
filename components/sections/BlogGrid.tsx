@@ -34,7 +34,7 @@ export const BlogGrid = ({ data, tone = "main" }: Props) => {
           ))}
         </ul>
 
-        <Pagination page={page} totalPages={totalPages} onChange={setPage} />
+        <Pagination data={data.pagination} page={page} totalPages={totalPages} onChange={setPage} />
       </div>
     </section>
   );

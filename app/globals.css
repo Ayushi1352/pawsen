@@ -8,7 +8,6 @@
 
   /* Pawsen theme: Warm ivory cream, soft almond linen, deep espresso charcoal, rich terracotta & burnished amber */
   --color-ink: #1e1c1a;
-  --color-ink-deep: #141210;
   --color-ink-card: #2a2724;
   --color-ink-line: #3d3833;
 
@@ -53,7 +52,13 @@
   --color-shadow: rgba(30, 28, 26, 0.12);
   --color-overlay: rgba(20, 18, 16, 0.65);
   --color-brand-12: rgba(196, 81, 59, 0.13);
+  --color-brand-28: rgba(196, 81, 59, 0.28);
   --color-glass: rgba(252, 249, 244, 0.94);
   --color-ink-92: rgba(30, 28, 26, 0.92);
   --color-ink-deep-95: rgba(20, 18, 16, 0.95);
+  --color-ink-deep-72: rgba(20, 18, 16, 0.72);
+  --color-ink-deep-68: rgba(20, 18, 16, 0.68);
+  --color-ink-deep-32: rgba(20, 18, 16, 0.32);
+  --color-ink-deep-18: rgba(20, 18, 16, 0.18);
+  --color-ink-deep-06: rgba(20, 18, 16, 0.06);
 }

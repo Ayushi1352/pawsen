@@ -87,7 +87,7 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    aria-label={data.prevLabel}
+                    aria-label={data.previousLabel}
                     onClick={() => setActiveIndex((activeIndex - 1 + items.length) % items.length)}
                     className="grid size-10 place-items-center rounded-full border border-[var(--color-chalk-30)] text-[var(--color-white)] transition-colors hover:border-[var(--color-brand)] hover:bg-[var(--color-brand)]"
                   >

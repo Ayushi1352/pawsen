@@ -71,14 +71,6 @@ export const Header = ({ data, company }: Props) => {
               </span>
             );
           })}
-          <Link
-            href={data.topBar.urgentUrl}
-            className="ml-auto flex items-center gap-[0.65rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-brand-light)]"
-          >
-            <span aria-hidden="true" className="size-[0.55rem] rounded-full bg-[var(--color-brand-light)]" />
-            <Icon name={data.topBar.urgentIcon} className="size-[1.3rem] text-[var(--color-brand-light)]" />
-            {data.topBar.urgentText}
-          </Link>
         </div>
       </div>
 
@@ -187,14 +179,6 @@ export const Header = ({ data, company }: Props) => {
           <Link href={data.buttonUrl} onClick={close} className={`${buttonClass} h-11 w-full gap-2 rounded-full text-[0.94rem]`}>
             {data.buttonText}
             <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4`} />
-          </Link>
-          <Link
-            href={data.topBar.urgentUrl}
-            onClick={close}
-            className="flex items-center justify-center gap-2 font-sans text-[0.88rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-brand-light)]"
-          >
-            <Icon name={data.topBar.urgentIcon} className="size-4 text-[var(--color-brand-light)]" />
-            {data.topBar.urgentText}
           </Link>
         </div>
       </nav>

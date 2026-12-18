@@ -24,7 +24,7 @@ export const Breadcrumb = ({ data, globalUI }: Props) => {
       />
       <span
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(20,18,16,0.18)_0%,rgba(20,18,16,0.68)_100%)] lg:bg-[linear-gradient(90deg,rgba(20,18,16,0.72)_0%,rgba(20,18,16,0.32)_46%,rgba(20,18,16,0.06)_100%)]"
+        className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,var(--color-ink-deep-18)_0%,var(--color-ink-deep-68)_100%)] lg:bg-[linear-gradient(90deg,var(--color-ink-deep-72)_0%,var(--color-ink-deep-32)_46%,var(--color-ink-deep-06)_100%)]"
       />
       <div className={`${container} relative flex min-h-[19.5rem] flex-col justify-end pb-[var(--section-gap)] pt-32 sm:min-h-[22rem] lg:min-h-[38rem] lg:pt-[15.5rem]`}>
         <h1

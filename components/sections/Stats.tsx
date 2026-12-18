@@ -45,10 +45,6 @@ export const Stats = ({ data }: Props) => {
 
   return (
     <section className={`relative isolate overflow-hidden bg-[var(--color-ink)] ${sectionSpace}`}>
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_left,rgba(196,81,59,0.32),transparent_55%),radial-gradient(ellipse_at_bottom_right,rgba(168,93,36,0.28),transparent_55%)]"
-      />
       <div className={container}>
         <dl className="grid grid-cols-2 lg:grid-cols-4">
           {data.items.map((item, index) => (

@@ -20,7 +20,7 @@ export const Footer = ({ data, company, links }: Props) => {
     <footer className="relative isolate overflow-hidden bg-[var(--color-ink)] text-[var(--color-chalk-75)]">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 -z-10 size-[28rem] rounded-full bg-[radial-gradient(circle,rgba(196,81,59,0.28),transparent_70%)]"
+        className="pointer-events-none absolute -right-24 -top-24 -z-10 size-[28rem] rounded-full bg-[radial-gradient(circle,var(--color-brand-28),transparent_70%)]"
       />
       <div className={container}>
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 py-[var(--section-gap)] sm:grid-cols-3 lg:flex lg:items-start lg:justify-between lg:gap-[2.4rem]">
